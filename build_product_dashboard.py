@@ -82,6 +82,8 @@ component_overrides = {}
 for row in product_rows:
     if 'catalog_component_parent_index' in row:
         component_overrides.setdefault(row['catalog_component_parent_index'], []).append(row)
+catalog_report['component_source_rows'] = len(component_overrides)
+catalog_report['product_unresolved'] = sum(row.get('catalog_status') == 'unresolved' for row in product_rows)
 product_rows_json = json.dumps(component_overrides, **JSON_KWARGS)
 historical_daily_json = json.dumps(historical_daily, **JSON_KWARGS)
 manual_sales_json = json.dumps(manual_sales_updates, **JSON_KWARGS)
@@ -810,7 +812,7 @@ tr:last-child td{{border-bottom:none;}} tr:hover td{{background:#fafbfd;}}
 
   <!-- DETAIL TAB -->
   <div id="detail" class="tab-panel">
-    <div role="status" style="margin-bottom:12px;color:var(--ink3)">재고 기준 연결 {catalog_report.get('matched', 0):,}행 · 연결 대기 {catalog_report.get('unresolved', 0):,}행 · 복수 옵션 분리 {catalog_report.get('option_source_rows', 0):,}행</div>
+    <div role="status" style="margin-bottom:12px;color:var(--ink3)">단품 연결 대기 {catalog_report.get('product_unresolved', 0):,}행 · 세트·팩 구성품 분리 {catalog_report.get('component_source_rows', 0):,}행 · 복수 옵션 분리 {catalog_report.get('option_source_rows', 0):,}행</div>
     <div class="panel">
       <div class="panel-hd"><span class="panel-title">상품별 매출</span><span class="panel-meta" id="detailPeriodMeta">전체 기간</span></div>
       <div class="toolbar">
