@@ -27737,9 +27737,9 @@
     "match_sku": "PB1PLM02BLK00XL",
     "standard_name": "ICE LITE 벌룬 조거",
     "received_qty": 0,
-    "stock_qty": 0,
-    "stock_barcode": "",
-    "stock_name": "",
+    "stock_qty": 404,
+    "stock_barcode": "PB1PLM02BLK00XL",
+    "stock_name": "ICE LITE 벌룬 조거_BLACK_XL",
     "season": "1",
     "category_large": "P",
     "category_small": "L",
@@ -27747,9 +27747,72 @@
     "payment_sales": -65600,
     "avg_unit_price": -8200,
     "discount_rate": 0,
-    "stock_match_exact": false,
-    "catalog_status": "unresolved",
-    "catalog_reason": "원본 사이즈 미기재"
+    "stock_match_exact": true,
+    "catalog_verified_identity": {
+      "name": "ICE LITE 벌룬 조거",
+      "color": "BLACK",
+      "size": "XL",
+      "evidence": [
+        {
+          "file": "자사몰 주문건(1월~6월).xlsx",
+          "row": 445,
+          "date": "2026-04-10",
+          "order": "20260410-0000054",
+          "option": "ICE LITE 벌룬 조거(색상=블랙, 사이즈=XL)"
+        },
+        {
+          "file": "자사몰 주문건(1월~6월).xlsx",
+          "row": 490,
+          "date": "2026-04-15",
+          "order": "20260415-0000110",
+          "option": "ICE LITE 벌룬 조거(색상=블랙, 사이즈=XL)"
+        },
+        {
+          "file": "자사몰 주문건(1월~6월).xlsx",
+          "row": 508,
+          "date": "2026-04-15",
+          "order": "20260415-0000110",
+          "option": "ICE LITE 벌룬 조거(색상=블랙, 사이즈=XL)"
+        },
+        {
+          "file": "자사몰 주문건(1월~6월).xlsx",
+          "row": 542,
+          "date": "2026-04-15",
+          "order": "20260415-0000110",
+          "option": "ICE LITE 벌룬 조거(색상=블랙, 사이즈=XL)"
+        },
+        {
+          "file": "자사몰 주문건(1월~6월).xlsx",
+          "row": 500,
+          "date": "2026-04-16",
+          "order": "20260416-0000052",
+          "option": "ICE LITE 벌룬 조거(색상=블랙, 사이즈=XL)"
+        },
+        {
+          "file": "자사몰 주문건(1월~6월).xlsx",
+          "row": 660,
+          "date": "2026-05-12",
+          "order": "20260512-0000053",
+          "option": "ICE LITE 벌룬 조거(색상=블랙, 사이즈=XL)"
+        },
+        {
+          "file": "자사몰 주문건(1월~6월).xlsx",
+          "row": 727,
+          "date": "2026-05-21",
+          "order": "20260521-0000029",
+          "option": "ICE LITE 벌룬 조거(색상=블랙, 사이즈=XL)"
+        }
+      ]
+    },
+    "catalog_status": "matched",
+    "catalog_key": "code:S00211",
+    "catalog_name": "ICE LITE 벌룬 조거_BLACK_XL",
+    "catalog_keys": [
+      "code:S00211"
+    ],
+    "catalog_product": "ICE LITE 벌룬 조거_BLACK",
+    "catalog_size": "XL",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -54959,18 +55022,26 @@
       }
     ],
     "match_status": "매칭됨",
-    "match_sku": "PB2PSM01BLK000L",
+    "match_sku": "PC4PLM01DCH000L",
     "standard_name": "TECH SWEAT 벌룬 쇼츠_BLACK_L",
     "received_qty": 0,
-    "stock_qty": 0,
-    "stock_barcode": "",
-    "stock_name": "",
+    "stock_qty": 54,
+    "stock_barcode": "PC4PLM01DCH000L",
+    "stock_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL_L",
     "season": "2",
     "category_large": "P",
     "category_small": "S",
-    "stock_match_exact": false,
-    "catalog_status": "unresolved",
-    "catalog_reason": "재고 원본 대응 품목 없음"
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_key": "code:S01622",
+    "catalog_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL_L",
+    "catalog_keys": [
+      "code:S01622"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL",
+    "catalog_size": "L",
+    "catalog_method": "name_option",
+    "previous_match_sku": "PB2PSM01BLK000L"
   },
   {
     "retailer": "자사몰",
@@ -65228,18 +65299,26 @@
       }
     ],
     "match_status": "매칭됨",
-    "match_sku": "PB2PSM01BLK000L",
+    "match_sku": "PC4PLM01VKH000L",
     "standard_name": "TECH SWEAT 벌룬 쇼츠_BLACK_L",
     "received_qty": 0,
-    "stock_qty": 0,
-    "stock_barcode": "",
-    "stock_name": "",
+    "stock_qty": 33,
+    "stock_barcode": "PC4PLM01VKH000L",
+    "stock_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI_L",
     "season": "2",
     "category_large": "P",
     "category_small": "S",
-    "stock_match_exact": false,
-    "catalog_status": "unresolved",
-    "catalog_reason": "재고 원본 대응 품목 없음"
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_key": "code:S01626",
+    "catalog_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI_L",
+    "catalog_keys": [
+      "code:S01626"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI",
+    "catalog_size": "L",
+    "catalog_method": "name_option",
+    "previous_match_sku": "PB2PSM01BLK000L"
   },
   {
     "retailer": "자사몰",
@@ -66643,22 +66722,41 @@
     "match_sku": "PD4TLM01BLK000L",
     "standard_name": "QUICKDRY 러닝 롱슬리브 블랙 L",
     "received_qty": 0,
-    "stock_qty": 90,
-    "stock_barcode": "PD4TLM01BLK000L",
-    "stock_name": "QUICKDRY 러닝 롱슬리브 블랙 L",
+    "stock_qty": 0,
+    "stock_barcode": "",
+    "stock_name": "",
     "season": "4",
     "category_large": "T",
     "category_small": "L",
-    "stock_match_exact": true,
-    "catalog_status": "matched",
-    "catalog_key": "code:SKU0000008850",
-    "catalog_name": "QUICKDRY 러닝 롱슬리브 블랙 L",
-    "catalog_keys": [
-      "code:SKU0000008850"
+    "stock_match_exact": false,
+    "catalog_requires_source_options": true,
+    "catalog_component_plan": [
+      {
+        "date": "2026-03-16",
+        "evidence": {
+          "file": "자사몰 주문건(1월~6월).xlsx",
+          "row": 322,
+          "order": "20260316-0000040",
+          "option": "[1+1] QUICKDRY 러닝 롱슬리브(사이즈=L, 컬러=블랙 웜그레이)"
+        },
+        "components": [
+          {
+            "name": "QUICKDRY 러닝 롱슬리브",
+            "color": "BLACK",
+            "size": "L",
+            "qty": 1
+          },
+          {
+            "name": "QUICKDRY 러닝 롱슬리브",
+            "color": "WARMGREY",
+            "size": "L",
+            "qty": 1
+          }
+        ]
+      }
     ],
-    "catalog_product": "QUICKDRY 러닝 롱슬리브 블랙",
-    "catalog_size": "L",
-    "catalog_method": "name_option"
+    "catalog_status": "unresolved",
+    "catalog_reason": "원본 색상 미기재"
   },
   {
     "retailer": "자사몰",
@@ -67788,18 +67886,26 @@
       }
     ],
     "match_status": "매칭됨",
-    "match_sku": "PB2PSM01BLK00XL",
+    "match_sku": "PC4PLM01DCH00XL",
     "standard_name": "TECH SWEAT 벌룬 쇼츠_BLACK_XL",
     "received_qty": 0,
-    "stock_qty": 0,
-    "stock_barcode": "",
-    "stock_name": "",
+    "stock_qty": 63,
+    "stock_barcode": "PC4PLM01DCH00XL",
+    "stock_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL_XL",
     "season": "2",
     "category_large": "P",
     "category_small": "S",
-    "stock_match_exact": false,
-    "catalog_status": "unresolved",
-    "catalog_reason": "재고 원본 대응 품목 없음"
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_key": "code:S01623",
+    "catalog_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL_XL",
+    "catalog_keys": [
+      "code:S01623"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL",
+    "catalog_size": "XL",
+    "catalog_method": "name_option",
+    "previous_match_sku": "PB2PSM01BLK00XL"
   },
   {
     "retailer": "자사몰",
@@ -72031,6 +72137,32 @@
     "category_large": "T",
     "category_small": "L",
     "stock_match_exact": false,
+    "catalog_requires_source_options": true,
+    "catalog_component_plan": [
+      {
+        "date": "2026-01-15",
+        "evidence": {
+          "file": "자사몰 주문건(1월~6월).xlsx",
+          "row": 104,
+          "order": "20260115-0000213",
+          "option": "[1+1] QUICKDRY 러닝 롱슬리브(사이즈=2XL, 컬러=블랙 블랙)"
+        },
+        "components": [
+          {
+            "name": "QUICKDRY 러닝 롱슬리브",
+            "color": "BLACK",
+            "size": "2XL",
+            "qty": 1
+          },
+          {
+            "name": "QUICKDRY 러닝 롱슬리브",
+            "color": "BLACK",
+            "size": "2XL",
+            "qty": 1
+          }
+        ]
+      }
+    ],
     "catalog_status": "unresolved",
     "catalog_reason": "원본 색상 미기재"
   },
@@ -80139,6 +80271,7 @@
       },
       "reason": "색상 칸의 단독 사이즈를 이동하고 상품명 컬러와 대조."
     },
+    "previous_match_sku": "PC2STM01BLK000L",
     "catalog_status": "matched",
     "catalog_key": "code:SKU0000099916",
     "catalog_name": "퀵드라이 RUNNER'S FEET 티셔츠 코발트 2XL",
@@ -80147,8 +80280,7 @@
     ],
     "catalog_product": "퀵드라이 RUNNER'S FEET 티셔츠 코발트",
     "catalog_size": "2XL",
-    "catalog_method": "name_option",
-    "previous_match_sku": "PC2STM01BLK000L"
+    "catalog_method": "name_option"
   },
   {
     "retailer": "무신사",
@@ -81703,6 +81835,32 @@
     "category_large": "T",
     "category_small": "Z",
     "stock_match_exact": false,
+    "catalog_requires_source_options": true,
+    "catalog_component_plan": [
+      {
+        "date": "2026-02-02",
+        "evidence": {
+          "file": "자사몰 주문건(1월~6월).xlsx",
+          "row": 176,
+          "order": "20260202-0000051",
+          "option": "[1+1] ESSENTIAL HEAT 기모 러닝 하프집(컬러=블랙, 사이즈=L 2XL)"
+        },
+        "components": [
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝 하프집",
+            "color": "BLACK",
+            "size": "L",
+            "qty": 1
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝 하프집",
+            "color": "BLACK",
+            "size": "2XL",
+            "qty": 1
+          }
+        ]
+      }
+    ],
     "catalog_status": "unresolved",
     "catalog_reason": "복수 사이즈 원본 확인 필요"
   },
@@ -83508,6 +83666,7 @@
     "category_large": "T",
     "category_small": "L",
     "stock_match_exact": false,
+    "catalog_requires_source_options": true,
     "catalog_status": "unresolved",
     "catalog_reason": "원본 색상 미기재"
   },
@@ -84269,6 +84428,32 @@
     "category_large": "T",
     "category_small": "Z",
     "stock_match_exact": true,
+    "catalog_requires_source_options": true,
+    "catalog_component_plan": [
+      {
+        "date": "2026-02-12",
+        "evidence": {
+          "file": "자사몰 주문건(1월~6월).xlsx",
+          "row": 222,
+          "order": "20260212-0000074",
+          "option": "[1+1] ESSENTIAL HEAT 기모 러닝 하프집(컬러=블랙, 사이즈=L L)"
+        },
+        "components": [
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝 하프집",
+            "color": "BLACK",
+            "size": "L",
+            "qty": 1
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝 하프집",
+            "color": "BLACK",
+            "size": "L",
+            "qty": 1
+          }
+        ]
+      }
+    ],
     "catalog_status": "matched",
     "catalog_key": "code:SKU0000008846",
     "catalog_name": "ESSENTIAL HEAT 기모 러닝 하프집 L",
@@ -87814,18 +87999,26 @@
       }
     ],
     "match_status": "매칭완료",
-    "match_sku": "PB2PSM01BLK00XL",
+    "match_sku": "PC4PLM01VKH00XL",
     "standard_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠 빈티지카키-XL",
     "received_qty": 0,
-    "stock_qty": 0,
-    "stock_barcode": "",
-    "stock_name": "",
+    "stock_qty": 26,
+    "stock_barcode": "PC4PLM01VKH00XL",
+    "stock_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI_XL",
     "season": "2",
     "category_large": "P",
     "category_small": "S",
-    "stock_match_exact": false,
-    "catalog_status": "unresolved",
-    "catalog_reason": "재고 원본 대응 품목 없음"
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_key": "code:S01627",
+    "catalog_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI_XL",
+    "catalog_keys": [
+      "code:S01627"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI",
+    "catalog_size": "XL",
+    "catalog_method": "name_option",
+    "previous_match_sku": "PB2PSM01BLK00XL"
   },
   {
     "retailer": "자사몰",
@@ -90503,6 +90696,32 @@
     "category_large": "T",
     "category_small": "Z",
     "stock_match_exact": false,
+    "catalog_requires_source_options": true,
+    "catalog_component_plan": [
+      {
+        "date": "2026-02-11",
+        "evidence": {
+          "file": "자사몰 주문건(1월~6월).xlsx",
+          "row": 211,
+          "order": "20260211-0000019",
+          "option": "[1+1] ESSENTIAL HEAT 기모 러닝 하프집(컬러=블랙, 사이즈=M XL)"
+        },
+        "components": [
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝 하프집",
+            "color": "BLACK",
+            "size": "M",
+            "qty": 1
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝 하프집",
+            "color": "BLACK",
+            "size": "XL",
+            "qty": 1
+          }
+        ]
+      }
+    ],
     "catalog_status": "unresolved",
     "catalog_reason": "복수 사이즈 원본 확인 필요"
   },
@@ -96657,6 +96876,7 @@
     "category_large": "T",
     "category_small": "Z",
     "stock_match_exact": false,
+    "catalog_requires_source_options": true,
     "catalog_status": "unresolved",
     "catalog_reason": "복수 사이즈 원본 확인 필요"
   },
@@ -103141,6 +103361,7 @@
     "category_large": "T",
     "category_small": "L",
     "stock_match_exact": false,
+    "catalog_requires_source_options": true,
     "catalog_status": "unresolved",
     "catalog_reason": "원본 색상 미기재"
   },
@@ -119459,15 +119680,22 @@
       }
     ],
     "match_status": "매칭완료",
-    "match_sku": "",
+    "match_sku": "PD4PLM01BLK000L",
     "standard_name": "ESSENTIAL HEAT 기모 러닝팬츠_블랙-L",
     "received_qty": 0,
-    "stock_qty": 0,
-    "stock_barcode": "",
-    "stock_name": "",
-    "stock_match_exact": false,
-    "catalog_status": "unresolved",
-    "catalog_reason": "재고 원본 대응 품목 없음"
+    "stock_qty": 54,
+    "stock_barcode": "PD4PLM01BLK000L",
+    "stock_name": "ESSENTIAL HEAT 기모 러닝팬츠 L",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_key": "code:SKU0000008866",
+    "catalog_name": "ESSENTIAL HEAT 기모 러닝팬츠 L",
+    "catalog_keys": [
+      "code:SKU0000008866"
+    ],
+    "catalog_product": "ESSENTIAL HEAT 기모 러닝팬츠",
+    "catalog_size": "L",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "글로리어스워커",
@@ -160707,15 +160935,22 @@
       }
     ],
     "match_status": "미매칭",
-    "match_sku": "",
+    "match_sku": "PC4PLM01VKH000M",
     "standard_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠 빈티지카키-M",
     "received_qty": 0,
-    "stock_qty": 0,
-    "stock_barcode": "",
-    "stock_name": "",
-    "stock_match_exact": false,
-    "catalog_status": "unresolved",
-    "catalog_reason": "재고 원본 대응 품목 없음"
+    "stock_qty": 26,
+    "stock_barcode": "PC4PLM01VKH000M",
+    "stock_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI_M",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_key": "code:S01625",
+    "catalog_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI_M",
+    "catalog_keys": [
+      "code:S01625"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI",
+    "catalog_size": "M",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -161469,15 +161704,22 @@
       }
     ],
     "match_status": "미매칭",
-    "match_sku": "",
+    "match_sku": "PC4PLM01DCH000L",
     "standard_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠_딥차콜-L",
     "received_qty": 0,
-    "stock_qty": 0,
-    "stock_barcode": "",
-    "stock_name": "",
-    "stock_match_exact": false,
-    "catalog_status": "unresolved",
-    "catalog_reason": "재고 원본 대응 품목 없음"
+    "stock_qty": 54,
+    "stock_barcode": "PC4PLM01DCH000L",
+    "stock_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL_L",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_key": "code:S01622",
+    "catalog_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL_L",
+    "catalog_keys": [
+      "code:S01622"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL",
+    "catalog_size": "L",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -169709,16 +169951,23 @@
     ],
     "source_type": "상품",
     "match_status": "? 검토필요",
-    "match_sku": "",
+    "match_sku": "PC4PLM01DCH000L",
     "standard_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠 딥차콜_딥차콜-L",
     "received_qty": 0,
-    "stock_qty": 0,
+    "stock_qty": 54,
     "avg_unit": 77184,
-    "stock_barcode": "",
-    "stock_name": "",
-    "stock_match_exact": false,
-    "catalog_status": "unresolved",
-    "catalog_reason": "재고 원본 대응 품목 없음"
+    "stock_barcode": "PC4PLM01DCH000L",
+    "stock_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL_L",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_key": "code:S01622",
+    "catalog_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL_L",
+    "catalog_keys": [
+      "code:S01622"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL",
+    "catalog_size": "L",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -170601,16 +170850,23 @@
     ],
     "source_type": "상품",
     "match_status": "? 검토필요",
-    "match_sku": "",
+    "match_sku": "PC4PLM01DCH02XL",
     "standard_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠 딥차콜_딥차콜-2XL",
     "received_qty": 0,
-    "stock_qty": 0,
+    "stock_qty": 21,
     "avg_unit": 33300,
-    "stock_barcode": "",
-    "stock_name": "",
-    "stock_match_exact": false,
-    "catalog_status": "unresolved",
-    "catalog_reason": "재고 원본 대응 품목 없음"
+    "stock_barcode": "PC4PLM01DCH02XL",
+    "stock_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL_2XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_key": "code:S01624",
+    "catalog_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL_2XL",
+    "catalog_keys": [
+      "code:S01624"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL",
+    "catalog_size": "2XL",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -172237,16 +172493,23 @@
     ],
     "source_type": "상품",
     "match_status": "? 검토필요",
-    "match_sku": "",
+    "match_sku": "PC4PLM01VKH02XL",
     "standard_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠 빈티지카키_빈티지카키-2XL",
     "received_qty": 0,
-    "stock_qty": 0,
+    "stock_qty": 8,
     "avg_unit": 32450,
-    "stock_barcode": "",
-    "stock_name": "",
-    "stock_match_exact": false,
-    "catalog_status": "unresolved",
-    "catalog_reason": "재고 원본 대응 품목 없음"
+    "stock_barcode": "PC4PLM01VKH02XL",
+    "stock_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI_2XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_key": "code:S01628",
+    "catalog_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI_2XL",
+    "catalog_keys": [
+      "code:S01628"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI",
+    "catalog_size": "2XL",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -173855,16 +174118,23 @@
     ],
     "source_type": "상품",
     "match_status": "? 검토필요",
-    "match_sku": "",
+    "match_sku": "PC4PLM01DCH000L",
     "standard_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠 딥차콜_딥차콜-L",
     "received_qty": 0,
-    "stock_qty": 0,
+    "stock_qty": 54,
     "avg_unit": 29900,
-    "stock_barcode": "",
-    "stock_name": "",
-    "stock_match_exact": false,
-    "catalog_status": "unresolved",
-    "catalog_reason": "재고 원본 대응 품목 없음"
+    "stock_barcode": "PC4PLM01DCH000L",
+    "stock_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL_L",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_key": "code:S01622",
+    "catalog_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL_L",
+    "catalog_keys": [
+      "code:S01622"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL",
+    "catalog_size": "L",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -173887,16 +174157,23 @@
     ],
     "source_type": "상품",
     "match_status": "? 검토필요",
-    "match_sku": "",
+    "match_sku": "PC4PLM01VKH000L",
     "standard_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠 빈티지카키_빈티지카키-L",
     "received_qty": 0,
-    "stock_qty": 0,
+    "stock_qty": 33,
     "avg_unit": 29900,
-    "stock_barcode": "",
-    "stock_name": "",
-    "stock_match_exact": false,
-    "catalog_status": "unresolved",
-    "catalog_reason": "재고 원본 대응 품목 없음"
+    "stock_barcode": "PC4PLM01VKH000L",
+    "stock_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI_L",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_key": "code:S01626",
+    "catalog_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI_L",
+    "catalog_keys": [
+      "code:S01626"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI",
+    "catalog_size": "L",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -174344,16 +174621,23 @@
     ],
     "source_type": "상품",
     "match_status": "? 검토필요",
-    "match_sku": "",
+    "match_sku": "PC4PLM01DCH00XL",
     "standard_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠 딥차콜_딥차콜-XL",
     "received_qty": 0,
-    "stock_qty": 0,
+    "stock_qty": 63,
     "avg_unit": 29900,
-    "stock_barcode": "",
-    "stock_name": "",
-    "stock_match_exact": false,
-    "catalog_status": "unresolved",
-    "catalog_reason": "재고 원본 대응 품목 없음"
+    "stock_barcode": "PC4PLM01DCH00XL",
+    "stock_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL_XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_key": "code:S01623",
+    "catalog_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL_XL",
+    "catalog_keys": [
+      "code:S01623"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL",
+    "catalog_size": "XL",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "무신사",
@@ -177900,16 +178184,23 @@
     ],
     "source_type": "상품",
     "match_status": "? 검토필요",
-    "match_sku": "",
+    "match_sku": "PC4PLM01VKH02XL",
     "standard_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠 빈티지카키_2XL",
     "received_qty": 0,
-    "stock_qty": 0,
+    "stock_qty": 8,
     "avg_unit": 35000,
-    "stock_barcode": "",
-    "stock_name": "",
-    "stock_match_exact": false,
-    "catalog_status": "unresolved",
-    "catalog_reason": "재고 원본 대응 품목 없음"
+    "stock_barcode": "PC4PLM01VKH02XL",
+    "stock_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI_2XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_key": "code:S01628",
+    "catalog_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI_2XL",
+    "catalog_keys": [
+      "code:S01628"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI",
+    "catalog_size": "2XL",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -177932,16 +178223,23 @@
     ],
     "source_type": "상품",
     "match_status": "? 검토필요",
-    "match_sku": "",
+    "match_sku": "PC4PLM01DCH02XL",
     "standard_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠 딥차콜_2XL",
     "received_qty": 0,
-    "stock_qty": 0,
+    "stock_qty": 21,
     "avg_unit": 35000,
-    "stock_barcode": "",
-    "stock_name": "",
-    "stock_match_exact": false,
-    "catalog_status": "unresolved",
-    "catalog_reason": "재고 원본 대응 품목 없음"
+    "stock_barcode": "PC4PLM01DCH02XL",
+    "stock_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL_2XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_key": "code:S01624",
+    "catalog_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL_2XL",
+    "catalog_keys": [
+      "code:S01624"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL",
+    "catalog_size": "2XL",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -190399,8 +190697,8 @@
     "color": "블랙",
     "size": "2XL",
     "mall_no": "",
-    "match_sku": "",
-    "stock_qty": 0,
+    "match_sku": "PE4OAM01BLK02XL",
+    "stock_qty": 36,
     "received_qty": 0,
     "avg_unit": 0,
     "match_status": "검토필요",
@@ -190429,10 +190727,17 @@
     "order_ids": [
       "2026112921056"
     ],
-    "stock_name": "",
-    "stock_barcode": "",
-    "stock_match_exact": false,
-    "catalog_status": "unresolved",
-    "catalog_reason": "재고 원본 대응 품목 없음"
+    "stock_name": "ESSENTIAL HEAT 올인원 러닝탑 2XL",
+    "stock_barcode": "PE4OAM01BLK02XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_key": "code:SKU0000200347",
+    "catalog_name": "ESSENTIAL HEAT 올인원 러닝탑 2XL",
+    "catalog_keys": [
+      "code:SKU0000200347"
+    ],
+    "catalog_product": "ESSENTIAL HEAT 올인원 러닝탑",
+    "catalog_size": "2XL",
+    "catalog_method": "name_option"
   }
 ]

@@ -30,7 +30,7 @@ def update_inventory(source):
     for index, (old, linked_row) in enumerate(zip(original, linked)):
         r = copy.deepcopy(old)
         for k in list(r):
-            if k.startswith('catalog_'):
+            if k.startswith('catalog_') and k not in ('catalog_component_plan','catalog_verified_identity','catalog_requires_source_options'):
                 del r[k]
         if linked_row.get('catalog_status') == 'matched':
             r.update({k:v for k,v in linked_row.items() if k.startswith('catalog_') or k in ('stock_qty','stock_barcode','stock_name','stock_match_exact')})

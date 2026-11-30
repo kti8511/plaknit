@@ -3,6 +3,50 @@ import unittest
 from product_catalog import canonicalize
 
 class CatalogTests(unittest.TestCase):
+    def test_soft_jogger_is_not_regular_and_basic_qualifier_is_optional(self):
+        snapshot={'products':[dict(key='soft',name='TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL_L',barcode='s',stock=7),
+                              dict(key='regular',name='TECH SWEAT 피그먼트 빈티지 조거팬츠 (베이직)_DEEP CHARCOAL_L',barcode='r',stock=2)]}
+        row=dict(name='TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠 딥차콜',color='',size='L',qty=1)
+        out,_=canonicalize([row],snapshot,[])
+        self.assertEqual(out[0]['catalog_key'],'soft')
+
+    def test_bundle_components_preserve_money_return_sign_and_physical_stock(self):
+        from product_catalog import inventory_sales_view
+        row=dict(name='[2PACK] 셔츠',color='블랙, 화이트',size='2XL',retailer='A',qty=-1,payment=-100,
+                 daily=[dict(date='2026-11-01',qty=-1,payment=-100,orders=-1)])
+        snapshot={'products':[dict(key='b',name='셔츠_BLACK_XXL',barcode='b',stock=7),
+                              dict(key='w',name='셔츠_WHITE_XXL',barcode='w',stock=8)]}
+        original=copy.deepcopy(row)
+        out,audit=inventory_sales_view([row],snapshot,[])
+        self.assertEqual(row,original)
+        self.assertEqual(sum(r['qty'] for r in out),-2)
+        self.assertEqual(sum(r['payment'] for r in out),-100)
+        self.assertEqual([c['qty'] for c in audit[0]['components']],[-1,-1])
+        self.assertEqual(snapshot['products'][0]['stock'],7)
+        row['source_type']='팩분해'
+        self.assertEqual(inventory_sales_view([row],snapshot,[])[1],[])
+
+    def test_explicit_quantities_split_without_pack_multiplication(self):
+        from product_catalog import inventory_sales_view
+        row=self.row()
+        row.update(size='L 1개 / XXL 1개')
+        out,audit=inventory_sales_view([row],self.snapshot,[])
+        self.assertEqual(len(audit),1)
+        self.assertEqual(sum(r['qty'] for r in out),2)
+        self.assertEqual({r['catalog_size'] for r in out if r.get('catalog_bundle_component')},{'L','2XL'})
+
+    def test_verified_one_plus_one_different_sizes(self):
+        from product_catalog import inventory_sales_view
+        snapshot={'products':[dict(key='l',name='하프집 L',barcode='PD4TZM01BLK000L',stock=7),
+                              dict(key='x',name='하프집 2XL',barcode='PD4TZM01BLK02XL',stock=8)]}
+        row=dict(name='하프집',color='',size='L 2XL',qty=1,payment=80,retailer='A',
+                 daily=[dict(date='2026-02-02',qty=1,payment=80)],catalog_component_plan=[dict(date='2026-02-02',components=[
+                     dict(name='하프집',color='BLACK',size=s,qty=1) for s in ('L','2XL')])])
+        out,audit=inventory_sales_view([row],snapshot,[])
+        self.assertEqual(len(audit),1)
+        self.assertEqual(sum(r['qty'] for r in out),2)
+        self.assertEqual(sum(r['payment'] for r in out),80)
+
     def test_different_sizes_never_fall_back_to_old_standard(self):
         r=dict(name='셔츠',color='블랙',size='L 2XL',standard_name='셔츠_BLACK_L',qty=1,payment=100)
         out,_=canonicalize([r],{'products':[dict(key='L',name='셔츠_BLACK_L',barcode='L',stock=5)]},[])

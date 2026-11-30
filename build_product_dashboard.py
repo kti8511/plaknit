@@ -28,7 +28,7 @@ data.json 구조:
 ]
 """
 import json, datetime, os, pathlib, html, shutil
-from product_catalog import load_catalog
+from product_catalog import load_catalog, inventory_sales_view
 
 DATA_FILE = pathlib.Path("data.json")
 HISTORICAL_DAILY_FILE = pathlib.Path("historical_daily.json")
@@ -59,6 +59,10 @@ TODO_SUPABASE_BUCKET = os.environ.get("PLAKNIT_SUPABASE_BUCKET") or os.environ.g
 with DATA_FILE.open(encoding="utf-8-sig") as f:
     rows = json.load(f)
 rows, catalog_report = load_catalog(rows)
+product_rows, component_audit = (inventory_sales_view(rows,
+    json.loads(pathlib.Path('inventory_snapshot.json').read_text(encoding='utf-8-sig')),
+    json.loads(pathlib.Path('stock_option_matches.json').read_text(encoding='utf-8-sig')))
+    if pathlib.Path('inventory_snapshot.json').exists() else (rows, []))
 
 historical_daily = {}
 if HISTORICAL_DAILY_FILE.exists():
@@ -74,6 +78,11 @@ now = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
 JSON_KWARGS = {"ensure_ascii": False, "separators": (",", ":")}
 
 rows_json = json.dumps(rows, **JSON_KWARGS)
+component_overrides = {}
+for row in product_rows:
+    if 'catalog_component_parent_index' in row:
+        component_overrides.setdefault(row['catalog_component_parent_index'], []).append(row)
+product_rows_json = json.dumps(component_overrides, **JSON_KWARGS)
 historical_daily_json = json.dumps(historical_daily, **JSON_KWARGS)
 manual_sales_json = json.dumps(manual_sales_updates, **JSON_KWARGS)
 pending_sales = [day for day in manual_sales_updates if day.get("excluded_retailers")]
@@ -818,7 +827,7 @@ tr:last-child td{{border-bottom:none;}} tr:hover td{{background:#fafbfd;}}
         <select id="sortBy"><option value="payment">금액순</option><option value="qty">수량순</option><option value="weeklyRate">판매율순</option><option value="name">상품명순</option></select>
       </div>
       <div class="sum-strip detail-period-summary">
-        <div class="sum-card"><div class="sum-label">기간 판매수량</div><div class="sum-value" id="detailPeriodQty">0</div></div>
+        <div class="sum-card"><div class="sum-label">기간 단품 판매수량</div><div class="sum-value" id="detailPeriodQty">0</div></div>
         <div class="sum-card"><div class="sum-label">기간 실판매금액</div><div class="sum-value" id="detailPeriodPayment">0</div></div>
         <div class="sum-card"><div class="sum-label">조회 상품 재고</div><div class="sum-value" id="detailStockQty">0</div></div>
         <div class="sum-card"><div class="sum-label">기간 재고 소진율</div><div class="sum-value" id="detailPeriodStockRate">-</div></div>
@@ -835,8 +844,8 @@ tr:last-child td{{border-bottom:none;}} tr:hover td{{background:#fafbfd;}}
             <tr>
               <th class="sortable-th" data-detail-sort="alert" style="width:72px">알림</th><th class="sortable-th" data-detail-sort="sku" style="width:120px">바코드</th><th class="sortable-th resizable-th" data-detail-sort="name" id="standardNameHeader">표준상품명<span class="col-resizer" id="standardNameResizer"></span></th>
               <th class="sortable-th" data-detail-sort="year">연도</th><th class="sortable-th" data-detail-sort="season">시즌</th><th class="sortable-th" data-detail-sort="category">복종</th>
-              <th class="sortable-th num" data-detail-sort="qty">기간 판매수량</th>
-              <th class="sortable-th num" data-detail-sort="weeklyQty">주간 판매수량</th>
+              <th class="sortable-th num" data-detail-sort="qty">기간 단품 판매수량</th>
+              <th class="sortable-th num" data-detail-sort="weeklyQty">주간 단품 판매수량</th>
               <th class="sortable-th num" data-detail-sort="weeklyRate">주간 판매율</th>
               <th class="sortable-th num" data-detail-sort="stockQty">현재고</th>
               <th class="sortable-th num" data-detail-sort="periodStockRate">기간 재고 소진율</th>
@@ -876,6 +885,8 @@ tr:last-child td{{border-bottom:none;}} tr:hover td{{background:#fafbfd;}}
 
 <script>
 const rawRows = {rows_json};
+const COMPONENT_ROWS = {product_rows_json};
+const inventorySalesRows = rawRows.flatMap((row,index) => COMPONENT_ROWS[index] || [row]);
 const RETAILERS = {json.dumps(RETAILERS, **JSON_KWARGS)};
 const PREV_YEAR_MONTHLY = {prev_year_monthly_json};
 const HISTORICAL_MONTHLY = {historical_monthly_json};
@@ -1935,7 +1946,7 @@ function renderDetail() {{
   const categorySmallFilter = document.getElementById('categorySmallFilter').value;
   const sb  = document.getElementById('sortBy').value;
 
-  let baseRows = [...rawRows];
+  let baseRows = [...inventorySalesRows];
   if (seasonFilter) baseRows = baseRows.filter(r=>r.season===seasonFilter);
   if (categoryLargeFilter) baseRows = baseRows.filter(r=>r.category_large===categoryLargeFilter);
   if (categorySmallFilter) baseRows = baseRows.filter(r=>r.category_small===categorySmallFilter);

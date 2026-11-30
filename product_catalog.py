@@ -51,7 +51,7 @@ def norm(value):
         text = text.replace('스포츠', '')
         if '베이직' in text and '릴렉스' in text and '롱슬리브' in text:
             text = re.sub(r'퀵\s*드라이', '', text)
-    text = text.replace('(이너내장)', '').replace('(롱 슬리브)', '').replace('(롱슬리브)', '')
+    text = text.replace('(이너내장)', '').replace('(롱 슬리브)', '').replace('(롱슬리브)', '').replace('(베이직)', '')
     aliases = {
         'ICELITE SEMI OVERFIT SHIRT JACKET':'ICE LITE 세미오버핏 셔켓',
         'QUICKDRY VENTILATION RUNNING TOP':'퀵드라이 벤틸레이션 러닝탑',
@@ -128,7 +128,10 @@ def canonicalize(rows, snapshot, rules):
         by_name[norm(p['name'])].append(p)
         if p.get('barcode'):
             by_barcode[norm(p['barcode'])].append(p)
-        by_option[parse(p['name'])].append(p)
+        parsed = parse(p['name'])
+        by_option[parsed].append(p)
+        if not parsed[1] and re.fullmatch(r'P[A-Z0-9]{7}BLK[A-Z0-9]+',str(p.get('barcode','')).upper()):
+            by_option[(parsed[0],'BLACK',parsed[2])].append(p)
     explicit = collections.defaultdict(list)
     for r in rules:
         explicit[(norm(r['name']), norm(r.get('color')), size(r.get('size')))].extend(by_name[norm(r['stock_name'])])
@@ -152,10 +155,13 @@ def canonicalize(rows, snapshot, rules):
         if isinstance(opts, list) and len(opts) == 1:
             color, option = opts[0].get('color', ''), opts[0].get('size', '')
         identity = parse(r['name'], color, option)
+        verified = r.get('catalog_verified_identity')
+        if verified and verified.get('evidence'):
+            identity = parse(verified['name'],verified['color'],verified['size'])
         standard = parse(r.get('standard_name', ''))
         # Older imports kept the original options in standard_name, not separate fields.
         # Use those options only if the product itself agrees and explicit options do not conflict.
-        if standard[0] == identity[0] and standard[2] and (not identity[2] or standard[2] == identity[2]) and (not identity[1] or standard[1] == identity[1]):
+        if not r.get('catalog_requires_source_options') and standard[0] == identity[0] and standard[2] and (not identity[2] or standard[2] == identity[2]) and (not identity[1] or standard[1] == identity[1]):
             identity = (identity[0], identity[1] or standard[1], identity[2] or standard[2])
         candidates = explicit.get((norm(r['name']), norm(color), size(option)), [])
         candidates = [p for p in candidates if not identity[2] or parse(p['name'])[2] == identity[2]]
@@ -228,6 +234,8 @@ def canonicalize(rows, snapshot, rules):
                 product_ids[ident].add(parse(r['catalog_name'])[0])
     for r in output:
         if r.get('catalog_status') != 'unresolved':
+            continue
+        if r.get('catalog_requires_source_options') and not r.get('catalog_verified_identity'):
             continue
         roots = set().union(*(product_ids[k] for k in ids(r) if len(product_ids[k]) == 1))
         if len(roots) != 1:
@@ -323,3 +331,132 @@ def load_catalog(rows, root=Path('.'), *, snapshot=None):
     report['source_rows'] = len(rows)
     report['inventory_only_rows'] = len(stock_only)
     return result, report
+
+
+def color_sequence(text):
+    found = []
+    value = str(text or '').upper()
+    for alias in sorted(COLORS, key=lambda a: len(norm(a)), reverse=True):
+        pattern = r'(?<![A-Z가-힣])' + re.escape(alias).replace(r'\ ', r'\s*') + r'(?![A-Z가-힣])'
+        for m in re.finditer(pattern, value):
+            if not any(m.start() < b and a < m.end() for a,b,_ in found):
+                found.append((m.start(),m.end(),COLORS[alias]))
+    return [c for _,_,c in sorted(found)]
+
+
+def bundle_options(row):
+    """Only expand explicit component options; already decomposed source units stay intact."""
+    if row.get('source_type') in ('팩분해','세트분해','정산조정') or row.get('catalog_quantity_component'):
+        return None
+    name = re.sub(r'^(?:\[[^\]]*(?:리오더|헤비[쭈쮸]리)[^\]]*\]\s*)+', '', row['name'])
+    pack = re.match(r'^\[(2PACK|1\+1)\]\s*(.+)$', name, re.I)
+    if pack:
+        colors = color_sequence(row.get('color',''))
+        sizes = [size(s) for s in re.findall(r'(?:^|[^A-Z0-9])(' + SIZES + r')(?=$|[^A-Z0-9])',str(row.get('size','')).upper())]
+        # One repeated size is explicit for a common-size pack; two colors must be present.
+        if len(colors) == 2 and len(sizes) in (1,2):
+            sizes = sizes * 2 if len(sizes) == 1 else sizes
+            return [dict(name=pack[2],color=c,size=s,factor=1) for c,s in zip(colors,sizes)]
+    if name.upper().startswith('[SET]'):
+        names = [x.strip() for x in name[5:].split('+')]
+        if len(names) != 2:
+            return None
+        if names[0].startswith('TECH SWEAT') and names[1].startswith('피그먼트'):
+            names[1] = 'TECH SWEAT ' + names[1]
+        if names[0].startswith('ESSENTIAL HEAT') and names[1] == '팬츠':
+            names[1] = 'ESSENTIAL HEAT 기모 러닝팬츠'
+        parts = str(row.get('color','')) + ' / ' + str(row.get('size',''))
+        colors = color_sequence(row.get('color','') or row.get('size',''))
+        # Shared set color is safe only when both components independently match the WMS catalog.
+        if len(colors) == 1:
+            colors *= 2
+        sizes = [size(s) for s in re.findall(r'(?:^|[^A-Z0-9])(' + SIZES + r')(?=$|[^A-Z0-9])',parts.upper())]
+        if len(colors) == 2 and len(sizes) == 2:
+            return [dict(name=n,color=c,size=s,factor=1) for n,c,s in zip(names,colors,sizes)]
+    return None
+
+
+def inventory_sales_view(rows, snapshot, rules):
+    """Separate original order/pack counts from single-SKU inventory consumption units."""
+    output, audit = [], []
+    for index, original in enumerate(rows):
+        if original.get('catalog_inventory_only') or original.get('source_type') == '정산조정':
+            output.append(original)
+            continue
+        plans = original.get('catalog_component_plan', [])
+        automatic = bundle_options(original)
+        # Counts written next to each option are exact quantities, not pack multipliers.
+        if not plans and not automatic and len(original.get('daily',[])) == 1 and not original.get('catalog_quantity_component'):
+            segments = str(original.get('size','')).split('/')
+            parts = []
+            for segment in segments:
+                m = re.fullmatch(r'\s*(.*?)\s+(\d+)개\s*',segment)
+                if not m:
+                    break
+                colors = color_sequence(m[1])
+                col = colors[0] if len(colors) == 1 else original.get('color','')
+                sz = size(m[1])
+                if not sz or not col:
+                    break
+                parts.append(dict(name=original['name'],color=col,size=sz,qty=int(m[2])))
+            else:
+                if len(parts)>1 and sum(c['qty'] for c in parts) == float(original.get('qty',0)):
+                    plans = [dict(date=original['daily'][0]['date'],components=parts)]
+        if not plans and automatic:
+            plans = [dict(date=d['date'],components=[dict(c,qty=float(d.get('qty',0))*c['factor']) for c in automatic])
+                     for d in original.get('daily',[]) if d.get('qty')]
+        parent = copy.deepcopy(original)
+        children = []
+        resolved = set()
+        for plan in plans:
+            date = plan['date']
+            days = [d for d in original.get('daily',[]) if d['date'] == date]
+            if len(days) != 1 or date in resolved:
+                continue
+            mapped = []
+            for component in plan['components']:
+                child = dict(original, name=component['name'],color=component['color'],size=component['size'],
+                             standard_name='',option_quantities=[],source_type='구성품',
+                             qty=component['qty'],payment=0,gross=0,orders=0,
+                             catalog_quantity_component=True,catalog_bundle_component=True,
+                             catalog_parent_name=original['name'],payment_verified=False,
+                             daily=[dict(date=date,qty=component['qty'],payment=0,gross=0,orders=0)])
+                child.pop('catalog_component_plan',None)
+                child.pop('catalog_verified_identity',None)
+                child.pop('catalog_requires_source_options',None)
+                c = canonicalize([child],snapshot,rules)[0][0]
+                mapped.append(c)
+            # No partial set allocation: every component must be a verified physical SKU.
+            if not mapped or any(c.get('catalog_status') != 'matched' for c in mapped):
+                continue
+            children.extend(mapped)
+            resolved.add(date)
+            audit.append(dict(source_index=index,date=date,parent=original['name'],
+                              source_qty=days[0].get('qty',0),
+                              components=[dict(name=c['catalog_name'],qty=c['qty'],key=c['catalog_key']) for c in mapped]))
+        if not children:
+            output.append(original)
+            continue
+        for d in parent.get('daily',[]):
+            if d['date'] in resolved:
+                d['qty'] = 0
+        parent['catalog_component_parent_index'] = index
+        for child in children:
+            child['catalog_component_parent_index'] = index
+        parent['qty'] = sum(float(d.get('qty',0)) for d in parent.get('daily',[]))
+        if not parent['qty']:
+            parent.update(source_type='정산조정',match_status='비상품',catalog_status='adjustment',
+                          name=original['name']+' 구성품 합산 결제액 (금액 배분 제외)',stock_qty=0)
+        elif original.get('catalog_requires_source_options'):
+            parent.update(catalog_status='unresolved',stock_qty=0)
+        output.append(parent)
+        output.extend(children)
+    for field in ('payment','gross','orders'):
+        def totals(rr):
+            result = collections.defaultdict(float)
+            for r in rr:
+                for d in r.get('daily',[]):
+                    result[(r.get('retailer'),d['date'])] += float(d.get(field,0) or 0)
+            return dict(result)
+        assert totals(rows) == totals(output), 'Component view changed financial totals'
+    return output, audit
