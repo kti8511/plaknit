@@ -65,6 +65,9 @@ def size(value):
 
 @lru_cache(maxsize=32768)
 def parse(name, color='', option=''):
+    # Older retailer imports sometimes put a bare size in the color column.
+    if not str(option or '').strip() and re.fullmatch(SIZES, str(color or '').strip(), re.I):
+        option, color = color, ''
     text = re.sub(r'^\[(?:\d+차 리오더|헤비[쮸쭈]리|\d+/\d+[^\]]*(?:발송|출고))\]\s*', '', str(name or ''))
     text = text.replace('(싱글렛)', '').replace(' (싱글렛)', '')
     text = re.sub(r'\s+단품$', '', text)

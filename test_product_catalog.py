@@ -3,6 +3,17 @@ import unittest
 from product_catalog import canonicalize
 
 class CatalogTests(unittest.TestCase):
+    def test_size_in_color_column_wins_over_old_wrong_standard(self):
+        r=dict(name='TECH SWEAT 피그먼트 후드집업 차콜',color='2XL',size='',
+               standard_name='TECH SWEAT 피그먼트 후드집업 차콜 L',qty=1,payment=127136)
+        snapshot={'products':[
+            dict(key='L',name='TECH SWEAT 피그먼트 후드집업 차콜 L',barcode='L',stock=8),
+            dict(key='2XL',name='TECH SWEAT 피그먼트 후드집업 차콜 2XL',barcode='2XL',stock=5)]}
+        out,_=canonicalize([r],snapshot,[])
+        self.assertEqual(out[0]['catalog_key'],'2XL')
+        self.assertEqual(out[0]['qty'],1)
+        self.assertEqual(out[0]['payment'],127136)
+
     def setUp(self):
         self.snapshot = {'products': [
             dict(key='L', name='셔츠_BLACK_L', barcode='S1', stock=8),

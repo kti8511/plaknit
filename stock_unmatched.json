@@ -5,7 +5,7 @@
   "source_sha256": "057ee66d6f94d3495b3c77335e66f424484e87b14c194193335d4ebb39c1204f",
   "data_rows": 2284,
   "stock_rows": 1297,
-  "matched_data_rows": 1805,
+  "matched_data_rows": 1806,
   "unmatched_data_rows": [
     {
       "source_index": 16,
@@ -141,15 +141,6 @@
       "size": "2XL",
       "standard_name": "TECH SWEAT 벌룬 트레이닝 팬츠_블랙-2XL",
       "reason": "재고 원본 대응 품목 없음"
-    },
-    {
-      "source_index": 192,
-      "retailer": "4XR",
-      "name": "TECH SWEAT 피그먼트 후드집업 차콜",
-      "color": "2XL",
-      "size": "",
-      "standard_name": "TECH SWEAT 피그먼트 후드집업 차콜 L",
-      "reason": "원본 사이즈 미기재"
     },
     {
       "source_index": 198,
@@ -4025,14 +4016,32 @@
   "inventory_without_sales_rows": 440,
   "physical_stock": 179858,
   "physical_stock_groups": 1285,
-  "corrected_legacy_sku_rows": 335,
+  "corrected_legacy_sku_rows": 336,
   "unresolved_reasons": {
-    "원본 사이즈 미기재": 158,
+    "원본 사이즈 미기재": 157,
     "재고 원본 대응 품목 없음": 145,
     "세트·팩 구성 확인": 89,
     "원본 색상 미기재": 19
   },
-  "sales_facts_sha256": "cba4923ad46fb6948c3831cfa7b9a25d532216a77ca1c70dbe4f5262cb8a1456",
-  "sales_facts_unchanged": true,
-  "channel_date_totals_unchanged": true
+  "sales_facts_sha256": "aa898f147f9a8be595277af3605df1e08e2ee5a455ccdd338dbf8d87307713dc",
+  "sales_facts_unchanged": false,
+  "channel_date_totals_unchanged": true,
+  "sales_metrics_unchanged": true,
+  "previous_sales_facts_sha256": "cba4923ad46fb6948c3831cfa7b9a25d532216a77ca1c70dbe4f5262cb8a1456",
+  "confirmed_option_corrections": [
+    {
+      "source_index": 192,
+      "previous": {
+        "color": "2XL",
+        "size": "",
+        "standard_name": "TECH SWEAT 피그먼트 후드집업 차콜 L",
+        "match_sku": "PE1OJM02CHA000L"
+      },
+      "color": "차콜",
+      "size": "2XL",
+      "sku": "PE1OJM02CHA02XL",
+      "qty": 1,
+      "date": "2026-03-17"
+    }
+  ]
 }

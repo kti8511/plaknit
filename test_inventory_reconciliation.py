@@ -33,7 +33,8 @@ def main():
     keys = [key for r in groups.values() for key in r['catalog_keys']]
     assert len(keys) == len(set(keys)) == len(source)
     assert sum(r['stock_qty'] for r in groups.values()) == sum(p['stock'] for p in snapshot['products']) == report['physical_stock']
-    assert report['sales_facts_unchanged'] and report['channel_date_totals_unchanged']
+    assert report['sales_facts_unchanged'] or (report.get('sales_metrics_unchanged') and report.get('confirmed_option_corrections'))
+    assert report['channel_date_totals_unchanged']
     assert all(x['verified'] for x in report['multiple_option_rows'])
     print('PASS: all WMS names/barcodes/7 quantity columns, unique physical stock coverage, split-option links and sales invariants')
     print(json.dumps(counts,ensure_ascii=False))

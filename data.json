@@ -57313,8 +57313,8 @@
     "retailer": "4XR",
     "mall_no": "",
     "name": "TECH SWEAT 피그먼트 후드집업 차콜",
-    "color": "2XL",
-    "size": "",
+    "color": "차콜",
+    "size": "2XL",
     "qty": 1,
     "gross": 119000,
     "payment": 127136,
@@ -57331,18 +57331,38 @@
       }
     ],
     "match_status": "매칭됨",
-    "match_sku": "PE1OJM02CHA000L",
-    "standard_name": "TECH SWEAT 피그먼트 후드집업 차콜 L",
+    "match_sku": "PE1OJM02CHA02XL",
+    "standard_name": "TECH SWEAT 피그먼트 후드집업 차콜 2XL",
     "received_qty": 39,
-    "stock_qty": 0,
-    "stock_barcode": "",
-    "stock_name": "",
+    "stock_qty": 12,
+    "stock_barcode": "PE1OJM02CHA02XL",
+    "stock_name": "TECH SWEAT 피그먼트 후드집업 차콜 2XL",
     "season": "1",
     "category_large": "O",
     "category_small": "J",
-    "stock_match_exact": false,
-    "catalog_status": "unresolved",
-    "catalog_reason": "원본 사이즈 미기재"
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "원본 사이즈 미기재",
+    "catalog_key": "code:SKU0000098692",
+    "catalog_name": "TECH SWEAT 피그먼트 후드집업 차콜 2XL",
+    "catalog_keys": [
+      "code:SKU0000098692"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 후드집업 차콜",
+    "catalog_size": "2XL",
+    "catalog_method": "name_option",
+    "previous_match_sku": "PE1OJM02CHA000L",
+    "option_correction": {
+      "confirmed_by": "대표님",
+      "confirmed_on": "2026-11-30",
+      "previous": {
+        "color": "2XL",
+        "size": "",
+        "standard_name": "TECH SWEAT 피그먼트 후드집업 차콜 L",
+        "match_sku": "PE1OJM02CHA000L"
+      },
+      "reason": "색상 칸에 저장된 2XL을 사이즈로 이동. 상품명에서 차콜 확인."
+    }
   },
   {
     "retailer": "무신사",
