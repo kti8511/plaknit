@@ -48,9 +48,11 @@ async function main(){
     if(!/src=|application\/json|module/.test(m[1]))new vm.Script(m[2]);
   }
   const actual=JSON.parse(fs.readFileSync('inventory_snapshot.json','utf8'));
-  assert.equal(actual.products.length,1297);
-  assert.equal(new Set(actual.products.map(p=>p.key)).size,1297);
-  assert.equal(actual.products.reduce((s,p)=>s+p.stock,0),179875);
+  const control=JSON.parse(fs.readFileSync('stock_unmatched.json','utf8'));
+  assert.equal(actual.products.length,control.stock_rows);
+  assert.equal(new Set(actual.products.map(p=>p.key)).size,control.stock_rows);
+  assert.equal(actual.products.reduce((s,p)=>s+p.stock,0),control.physical_stock);
+  assert.equal(actual.source,control.stock_file.split(/[\\/]/).pop());
   assert.equal(actual.basis,'총재고');
   console.log('PASS: inventory selection, dates, refunds, confirmation, duplicate SKUs, XSS, zero stock, snapshot totals, HTML and scripts');
 }

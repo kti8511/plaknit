@@ -22,7 +22,8 @@
       return;
     }
     const key = selected.key;
-    const moves = ledger.rows.filter(r => r.sku === key && within(r.date, from, to));
+    const stockKeys = selected.source_keys || [key];
+    const moves = ledger.rows.filter(r => stockKeys.includes(r.sku) && within(r.date, from, to));
     const coverage = ledger.coverage;
     const covered = Boolean(coverage && from && to && from >= coverage.from && to <= coverage.to);
     const units = kind => {
@@ -33,7 +34,7 @@
     const marketing = moves.filter(r => r.type === 'marketing' && r.confirmed === true && r.approved_by);
     const marketingQty = marketing.reduce((a, r) => a + Number(r.qty), 0);
     const duplicateBarcode = selected.barcode && snapshot.products.filter(p => clean(p.barcode) === clean(selected.barcode)).length > 1;
-    const candidates = rawRows.filter(r => r.source_type !== '정산조정' && (
+    const candidates = rawRows.filter(r => !r.catalog_inventory_only && r.source_type !== '정산조정' && (
       r.catalog_status ? r.catalog_status === 'matched' && r.catalog_key === selected.key :
         !duplicateBarcode && selected.barcode && clean(r.stock_barcode || r.match_sku) === clean(selected.barcode)));
     const ambiguous = r => (r.stock_barcode && r.match_sku && clean(r.stock_barcode) !== clean(r.match_sku)) ||
@@ -59,6 +60,18 @@
       if (responses.some(r => !r.ok)) throw new Error('inventory source unavailable');
       [snapshot, ledger] = await Promise.all(responses.map(r => r.json()));
       if (!Array.isArray(snapshot.products) || !Array.isArray(ledger.rows)) throw new Error('invalid inventory source');
+      const groups = new Map();
+      snapshot.products.forEach(p => {
+        const key = p.group_key || p.key;
+        if (!groups.has(key)) groups.set(key, {...p,key,source_keys:[p.key]});
+        else {
+          const g = groups.get(key);
+          g.source_keys.push(p.key);
+          for (const field of ['stock','available','instructed','processing']) g[field] += Number(p[field] || 0);
+          g.code += ', ' + p.code;
+        }
+      });
+      snapshot.products = Array.from(groups.values());
       $('flowOptions').innerHTML = snapshot.products.map(p => '<option value="' + escape(label(p)) + '"></option>').join('');
       $('flowAsOf').textContent = 'WMS 총재고 ' + number(snapshot.products.reduce((n,p)=>n+p.stock,0)) + ' · ' + number(snapshot.products.length) + '개 상품 · ' + snapshot.captured_at.replace('T',' ').replace('+09:00','') + ' 기준';
       $('flowSource').textContent = snapshot.source;

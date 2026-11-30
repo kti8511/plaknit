@@ -6,11 +6,13 @@ from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 from openpyxl import load_workbook
+from collections import Counter
+from product_catalog import norm
 
 ROOT = Path(__file__).resolve().parent
 
 
-def export_snapshot(source):
+def export_snapshot(source, write=True):
     source = Path(source)
     book = load_workbook(source, read_only=True, data_only=True)
     records = book.active.iter_rows(values_only=True)
@@ -39,14 +41,19 @@ def export_snapshot(source):
             customer_return=number('고객반품'), defective=number('불량'),
             last_in=str(r.get('최근입고') or ''), last_out=str(r.get('최근출고') or '')))
     book.close()
+    names = Counter(norm(p['name']) for p in products)
+    for p in products:
+        p['group_key'] = 'name:' + norm(p['name']) if names[norm(p['name'])] > 1 else p['key']
     stamp = re.search(r'(\d{4}-\d{2}-\d{2})_(\d{6})', source.stem)
     captured = datetime.strptime(''.join(stamp.groups()), '%Y-%m-%d%H%M%S').replace(tzinfo=ZoneInfo('Asia/Seoul')) if stamp else datetime.fromtimestamp(source.stat().st_mtime,ZoneInfo('Asia/Seoul'))
     payload = dict(source=source.name, basis='총재고',
         captured_at=captured.isoformat(timespec='seconds'),
         products=products)
-    (ROOT/'inventory_snapshot.json').write_text(
-        json.dumps(payload, ensure_ascii=False, indent=2), encoding='utf8')
+    if write:
+        (ROOT/'inventory_snapshot.json').write_text(
+            json.dumps(payload, ensure_ascii=False, indent=2), encoding='utf8')
     print(json.dumps(dict(products=len(products), source=source.name, basis='총재고'), ensure_ascii=False))
+    return payload
 
 
 if __name__ == '__main__':

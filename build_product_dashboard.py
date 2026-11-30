@@ -801,7 +801,7 @@ tr:last-child td{{border-bottom:none;}} tr:hover td{{background:#fafbfd;}}
 
   <!-- DETAIL TAB -->
   <div id="detail" class="tab-panel">
-    <div role="status" style="margin-bottom:12px;color:var(--ink3)">재고 기준 연결 {catalog_report.get('matched', 0):,}행 · 연결 대기 {catalog_report.get('unresolved', 0):,}행 · 복수 옵션 {catalog_report.get('multiple_options', 0):,}행</div>
+    <div role="status" style="margin-bottom:12px;color:var(--ink3)">재고 기준 연결 {catalog_report.get('matched', 0):,}행 · 연결 대기 {catalog_report.get('unresolved', 0):,}행 · 복수 옵션 분리 {catalog_report.get('option_source_rows', 0):,}행</div>
     <div class="panel">
       <div class="panel-hd"><span class="panel-title">상품별 매출</span><span class="panel-meta" id="detailPeriodMeta">전체 기간</span></div>
       <div class="toolbar">
@@ -1347,7 +1347,7 @@ const scl  = {{x:{{grid:{{color:'#e2e6ed'}},ticks:{{maxRotation:0}}}},y:{{grid:{
   const cutoff   = allDates.length >= 7 ? allDates[allDates.length-7] : allDates[0];
   const payMap   = {{}};
   rawRows.forEach(r => {{
-    if (r.source_type === '정산조정' || r.match_status === '비상품' || r.items_verified === false) return;
+    if (r.catalog_inventory_only || r.source_type === '정산조정' || r.match_status === '비상품' || r.items_verified === false) return;
     (r.daily||[]).forEach(d => {{
       if (d.date >= cutoff) {{
         const label = detailGroupInfo(r).label;
