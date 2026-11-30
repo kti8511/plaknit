@@ -2,14 +2,18 @@
 import argparse
 import json
 import re
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from zoneinfo import ZoneInfo
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 from openpyxl import load_workbook
 from collections import Counter
 from product_catalog import norm
 
 ROOT = Path(__file__).resolve().parent
+try:
+    KST = ZoneInfo('Asia/Seoul')
+except ZoneInfoNotFoundError:
+    KST = timezone(timedelta(hours=9), 'Asia/Seoul')
 
 
 def export_snapshot(source, write=True):
@@ -45,7 +49,7 @@ def export_snapshot(source, write=True):
     for p in products:
         p['group_key'] = 'name:' + norm(p['name']) if names[norm(p['name'])] > 1 else p['key']
     stamp = re.search(r'(\d{4}-\d{2}-\d{2})_(\d{6})', source.stem)
-    captured = datetime.strptime(''.join(stamp.groups()), '%Y-%m-%d%H%M%S').replace(tzinfo=ZoneInfo('Asia/Seoul')) if stamp else datetime.fromtimestamp(source.stat().st_mtime,ZoneInfo('Asia/Seoul'))
+    captured = datetime.strptime(''.join(stamp.groups()), '%Y-%m-%d%H%M%S').replace(tzinfo=KST) if stamp else datetime.fromtimestamp(source.stat().st_mtime,KST)
     payload = dict(source=source.name, basis='총재고',
         captured_at=captured.isoformat(timespec='seconds'),
         products=products)

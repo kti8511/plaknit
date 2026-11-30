@@ -3,6 +3,21 @@ import unittest
 from product_catalog import canonicalize
 
 class CatalogTests(unittest.TestCase):
+    def test_different_sizes_never_fall_back_to_old_standard(self):
+        r=dict(name='셔츠',color='블랙',size='L 2XL',standard_name='셔츠_BLACK_L',qty=1,payment=100)
+        out,_=canonicalize([r],{'products':[dict(key='L',name='셔츠_BLACK_L',barcode='L',stock=5)]},[])
+        self.assertEqual(out[0]['catalog_status'],'unresolved')
+        self.assertEqual(out[0]['catalog_reason'],'복수 사이즈 원본 확인 필요')
+
+    def test_joined_korean_color_and_apostrophe(self):
+        r=dict(name='퀵드라이 RUNNERS FEET 티셔츠 코발트',color='2XL',size='',qty=1,payment=100)
+        s={'products':[dict(key='P',name="퀵드라이 RUNNER'S FEET 티셔츠 코발트 2XL",barcode='P',stock=5)]}
+        out,_=canonicalize([r],s,[])
+        self.assertEqual(out[0]['catalog_key'],'P')
+        r=dict(name='트래블러티셔츠',color='',size='',standard_name='트래블러티셔츠블랙-L',qty=1)
+        s={'products':[dict(key='T',name='트래블러티셔츠_BLACK_L',barcode='T',stock=3)]}
+        out,_=canonicalize([r],s,[])
+        self.assertEqual(out[0]['catalog_key'],'T')
     def test_size_in_color_column_wins_over_old_wrong_standard(self):
         r=dict(name='TECH SWEAT 피그먼트 후드집업 차콜',color='2XL',size='',
                standard_name='TECH SWEAT 피그먼트 후드집업 차콜 L',qty=1,payment=127136)

@@ -25,6 +25,7 @@ COLORS = {
     'DARKGREY': 'DARKGREY', '다크그레이': 'DARKGREY',
 }
 COLORS.update({
+    'MINT BLUE':'MINTBLUE','민트블루':'MINTBLUE',
     'RED':'RED','레드':'RED','MINT':'MINT','민트':'MINT','ORANGE':'ORANGE','오렌지':'ORANGE',
     'GREEN':'GREEN','그린':'GREEN','DARK GREEN':'DARKGREEN','다크그린':'DARKGREEN',
     'DARK BROWN':'DARKBROWN','다크브라운':'DARKBROWN','LIGHT BLUE':'LIGHTBLUE','라이트블루':'LIGHTBLUE',
@@ -44,6 +45,7 @@ COLORS.update({
 
 def norm(value):
     text = str(value or '').upper().replace('`', "'").replace('세비오버핏', '세미오버핏')
+    text = re.sub(r"RUNNER['’]?S", "RUNNER'S", text)
     text = text.replace('7인치', '7"')
     if text.startswith('KINTERRA'):
         text = text.replace('스포츠', '')
@@ -63,14 +65,20 @@ def size(value):
     found = set({'XXL': '2XL', 'XXXL': '3XL', 'XXXXL':'4XL', 'F': 'FREE'}.get(x, x) for x in found)
     return next(iter(found)) if len(found) == 1 else ''
 
+def size_tokens(value):
+    tokens = re.findall(r'(?:^|[^A-Z0-9])(' + SIZES + r')(?=$|[^A-Z0-9])', str(value or '').upper())
+    return {size(t) for t in tokens}
+
 @lru_cache(maxsize=32768)
 def parse(name, color='', option=''):
     # Older retailer imports sometimes put a bare size in the color column.
-    if not str(option or '').strip() and re.fullmatch(SIZES, str(color or '').strip(), re.I):
-        option, color = color, ''
+    if not size_tokens(option) and re.fullmatch(SIZES, str(color or '').strip(), re.I):
+        option, color = color, option
     text = re.sub(r'^\[(?:\d+차 리오더|헤비[쮸쭈]리|\d+/\d+[^\]]*(?:발송|출고))\]\s*', '', str(name or ''))
     text = text.replace('(싱글렛)', '').replace(' (싱글렛)', '')
     text = re.sub(r'\s+단품$', '', text)
+    if len(size_tokens(option)) > 1:
+        return norm(text), '', 'MULTIPLE'
     sz = size(option)
     suffix = re.search(r'(?:[_\s-])(' + SIZES + r')$', text, re.I)
     if suffix:
@@ -96,6 +104,14 @@ def parse(name, color='', option=''):
             extracted = color_map.get(norm(text[m.end():].rstrip(')')))
             if extracted and (not col or col == extracted):
                 suffixes.append((m.start(), extracted))
+        if not suffixes:
+            # Korean source names may join the product and color without a separator.
+            for alias in sorted(COLORS,key=lambda a:len(norm(a)),reverse=True):
+                if not re.search('[가-힣]',alias):
+                    continue
+                if text.endswith(alias) and len(text) > len(alias) + 6 and (not col or col == COLORS[alias]):
+                    suffixes.append((len(text)-len(alias),COLORS[alias]))
+                    break
         if not suffixes:
             break
         pos, extracted = min(suffixes)
@@ -175,9 +191,12 @@ def canonicalize(rows, snapshot, rules):
             p['stock'] = sum(x['stock'] for x in physical)
             unique = {p['key']: p}
         if len(unique) != 1:
+            for field in ('catalog_key','catalog_keys','catalog_name','catalog_product','catalog_size','catalog_method'):
+                r.pop(field,None)
             r['catalog_status'] = 'unresolved'
             r['catalog_identity'] = dict(product=identity[0], color=identity[1], size=identity[2])
-            r['catalog_reason'] = ('재고 원본 중복 정의' if unique else
+            r['catalog_reason'] = ('복수 사이즈 원본 확인 필요' if identity[2] == 'MULTIPLE' else
+                                   '재고 원본 중복 정의' if unique else
                                    '세트·팩 구성 확인' if re.search(r'\[(?:SET|\d+PACK|1\+1)\]', r['name'], re.I) or 'PACK' in r['name'] else
                                    '원본 사이즈 미기재' if not identity[2] else
                                    '원본 색상 미기재' if not identity[1] else '재고 원본 대응 품목 없음')
@@ -185,6 +204,8 @@ def canonicalize(rows, snapshot, rules):
             report['unresolved'] += 1
         else:
             p = next(iter(unique.values()))
+            r.pop('catalog_reason',None)
+            r.pop('catalog_identity',None)
             sz = parse(p['name'])[2]
             base = re.sub(r'(?:[_\s-])(' + SIZES + r')$', '', p['name'], flags=re.I)
             r.update(catalog_status='matched', catalog_key=p['key'], catalog_name=p['name'],

@@ -5,7 +5,7 @@
   "source_sha256": "057ee66d6f94d3495b3c77335e66f424484e87b14c194193335d4ebb39c1204f",
   "data_rows": 2284,
   "stock_rows": 1297,
-  "matched_data_rows": 1806,
+  "matched_data_rows": 1810,
   "unmatched_data_rows": [
     {
       "source_index": 16,
@@ -86,15 +86,6 @@
       "color": "",
       "size": "",
       "standard_name": "ICE LITE 오버핏 맨투맨",
-      "reason": "원본 사이즈 미기재"
-    },
-    {
-      "source_index": 160,
-      "retailer": "무신사",
-      "name": "채코제에디션 초냉감 트래블러티셔츠",
-      "color": "",
-      "size": "",
-      "standard_name": "채코제에디션 초냉감 트래블러티셔츠블랙-L",
       "reason": "원본 사이즈 미기재"
     },
     {
@@ -332,13 +323,13 @@
       "reason": "재고 원본 대응 품목 없음"
     },
     {
-      "source_index": 388,
-      "retailer": "4XR",
-      "name": "퀵드라이 RUNNERS FEET 티셔츠 코발트",
-      "color": "2XL",
-      "size": "",
-      "standard_name": "퀵드라이 9 탱크_BLACK_L",
-      "reason": "원본 사이즈 미기재"
+      "source_index": 395,
+      "retailer": "자사몰",
+      "name": "ESSENTIAL HEAT 기모 러닝 하프집",
+      "color": "",
+      "size": "L 2XL",
+      "standard_name": "ESSENTIAL HEAT 기모 러닝 하프집 L",
+      "reason": "복수 사이즈 원본 확인 필요"
     },
     {
       "source_index": 405,
@@ -413,15 +404,6 @@
       "reason": "재고 원본 대응 품목 없음"
     },
     {
-      "source_index": 491,
-      "retailer": "무신사",
-      "name": "퀵드라이 피그먼트 오버핏 반팔티",
-      "color": "",
-      "size": "",
-      "standard_name": "퀵드라이 피그먼트 오버핏 반팔티_민트블루-L",
-      "reason": "원본 사이즈 미기재"
-    },
-    {
       "source_index": 495,
       "retailer": "4XR",
       "name": "퀵드라이 피그먼트 세미오버핏 반팔티",
@@ -429,6 +411,15 @@
       "size": "4XL",
       "standard_name": "퀵드라이 피그먼트 세미오버핏 반팔티_민트블루-L",
       "reason": "재고 원본 대응 품목 없음"
+    },
+    {
+      "source_index": 496,
+      "retailer": "자사몰",
+      "name": "ESSENTIAL HEAT 기모 러닝 하프집",
+      "color": "",
+      "size": "M XL",
+      "standard_name": "ESSENTIAL HEAT 기모 러닝 하프집 L",
+      "reason": "복수 사이즈 원본 확인 필요"
     },
     {
       "source_index": 498,
@@ -483,6 +474,15 @@
       "size": "",
       "standard_name": "퀵드라이 우먼즈 베이직 티셔츠 라벤더",
       "reason": "원본 사이즈 미기재"
+    },
+    {
+      "source_index": 544,
+      "retailer": "자사몰",
+      "name": "ESSENTIAL HEAT 기모 러닝 하프집",
+      "color": "",
+      "size": "L XL",
+      "standard_name": "ESSENTIAL HEAT 기모 러닝 하프집 L",
+      "reason": "복수 사이즈 원본 확인 필요"
     },
     {
       "source_index": 555,
@@ -2618,15 +2618,6 @@
       "reason": "세트·팩 구성 확인"
     },
     {
-      "source_index": 1702,
-      "retailer": "29cm",
-      "name": "퀵드라이 RUNNERS FEET 티셔츠",
-      "color": "차콜",
-      "size": "M",
-      "standard_name": "퀵드라이 RUNNERS FEET 티셔츠_차콜-M",
-      "reason": "재고 원본 대응 품목 없음"
-    },
-    {
       "source_index": 1708,
       "retailer": "자사몰",
       "name": "KINTERRA 퀵드라이 스포츠 머슬핏 반팔티",
@@ -2705,7 +2696,7 @@
       "color": "차콜 / 라이트카키",
       "size": "XXL 1개 / XXXL 1개",
       "standard_name": "ICE LITE 오버핏 맨투맨_차콜 / 라이트카키-XXL 1개 / XXXL 1개",
-      "reason": "원본 사이즈 미기재"
+      "reason": "복수 사이즈 원본 확인 필요"
     },
     {
       "source_index": 1767,
@@ -2786,7 +2777,7 @@
       "color": "빈티지차콜",
       "size": "L 1개 / XXL 1개 / XL 1개",
       "standard_name": "[헤비쮸리] TECH SWEAT 피그먼트 빈티지 조거팬츠 (베이직)_빈티지차콜-L 1개 / XXL 1개 / XL 1개",
-      "reason": "원본 사이즈 미기재"
+      "reason": "복수 사이즈 원본 확인 필요"
     },
     {
       "source_index": 1789,
@@ -2795,7 +2786,7 @@
       "color": "차콜 / 라이트카키",
       "size": "XL 1개 / XXL 1개",
       "standard_name": "ICE LITE 오버핏 맨투맨_차콜 / 라이트카키-XL 1개 / XXL 1개",
-      "reason": "원본 사이즈 미기재"
+      "reason": "복수 사이즈 원본 확인 필요"
     },
     {
       "source_index": 1790,
@@ -2831,7 +2822,7 @@
       "color": "",
       "size": "후드 M 팬츠 L",
       "standard_name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠_후드 M 팬츠 L",
-      "reason": "세트·팩 구성 확인"
+      "reason": "복수 사이즈 원본 확인 필요"
     },
     {
       "source_index": 1814,
@@ -2840,7 +2831,7 @@
       "color": "",
       "size": "M 1개 / XL 1개 / 2XL 1개",
       "standard_name": "ESSENTIAL HEAT 기모 러닝팬츠_M 1개 / XL 1개 / 2XL 1개",
-      "reason": "원본 사이즈 미기재"
+      "reason": "복수 사이즈 원본 확인 필요"
     },
     {
       "source_index": 1818,
@@ -2876,16 +2867,7 @@
       "color": "딥차콜",
       "size": "상의 3XL / 하의 2XL",
       "standard_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠_딥차콜-상의 3XL / 하의 2XL",
-      "reason": "세트·팩 구성 확인"
-    },
-    {
-      "source_index": 1830,
-      "retailer": "29cm",
-      "name": "퀵드라이 RUNNERS FEET 티셔츠 코발트",
-      "color": "코발트",
-      "size": "L",
-      "standard_name": "퀵드라이 RUNNERS FEET 티셔츠 코발트_코발트-L",
-      "reason": "재고 원본 대응 품목 없음"
+      "reason": "복수 사이즈 원본 확인 필요"
     },
     {
       "source_index": 1831,
@@ -2930,7 +2912,7 @@
       "color": "블랙 / 차콜",
       "size": "블랙 XL 1개 / 차콜 L 1개 / 블랙 L 2개",
       "standard_name": "ICE LITE 세미오버핏 맨투맨_블랙 / 차콜-블랙 XL 1개 / 차콜 L 1개 / 블랙 L 2개",
-      "reason": "원본 사이즈 미기재"
+      "reason": "복수 사이즈 원본 확인 필요"
     },
     {
       "source_index": 1847,
@@ -3029,7 +3011,7 @@
       "color": "화이트 / 차콜",
       "size": "2XL / XL",
       "standard_name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브_화이트 / 차콜-2XL / XL",
-      "reason": "세트·팩 구성 확인"
+      "reason": "복수 사이즈 원본 확인 필요"
     },
     {
       "source_index": 1893,
@@ -3176,15 +3158,6 @@
       "reason": "원본 사이즈 미기재"
     },
     {
-      "source_index": 1930,
-      "retailer": "29cm",
-      "name": "퀵드라이 RUNNERS FEET 티셔츠 코발트",
-      "color": "",
-      "size": "XL",
-      "standard_name": "퀵드라이 RUNNERS FEET 티셔츠 코발트_XL",
-      "reason": "재고 원본 대응 품목 없음"
-    },
-    {
       "source_index": 1931,
       "retailer": "29cm",
       "name": "ICE LITE 데일리 쇼츠",
@@ -3200,7 +3173,7 @@
       "color": "브라운",
       "size": "상의 XL / 하의 L",
       "standard_name": "[SET] 퀵드라이 벤틸레이션 러닝탑 + 투인원 러닝쇼츠_브라운-상의 XL / 하의 L",
-      "reason": "세트·팩 구성 확인"
+      "reason": "복수 사이즈 원본 확인 필요"
     },
     {
       "source_index": 1940,
@@ -3254,15 +3227,6 @@
       "color": "차콜그레이",
       "size": "XXL",
       "standard_name": "KINTERRA 퀵드라이 스포츠 머슬핏 반팔티_차콜그레이-XXL",
-      "reason": "재고 원본 대응 품목 없음"
-    },
-    {
-      "source_index": 1987,
-      "retailer": "29cm",
-      "name": "퀵드라이 RUNNERS FEET 티셔츠 코발트",
-      "color": "코발트",
-      "size": "L",
-      "standard_name": "퀵드라이 RUNNERS FEET 티셔츠 코발트_코발트-L",
       "reason": "재고 원본 대응 품목 없음"
     },
     {
@@ -3326,7 +3290,7 @@
       "color": "블랙",
       "size": "L(1개) / XL(1개)",
       "standard_name": "ICE LITE 카고 조거_블랙-L(1개) / XL(1개)",
-      "reason": "원본 사이즈 미기재"
+      "reason": "복수 사이즈 원본 확인 필요"
     },
     {
       "source_index": 2059,
@@ -3389,7 +3353,7 @@
       "color": "",
       "size": "후드 L 팬츠 M",
       "standard_name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠_후드 L 팬츠 M",
-      "reason": "세트·팩 구성 확인"
+      "reason": "복수 사이즈 원본 확인 필요"
     },
     {
       "source_index": 2098,
@@ -3605,7 +3569,7 @@
       "color": "",
       "size": "후드 XL 팬츠 L",
       "standard_name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠 후드 XL 팬츠 L",
-      "reason": "세트·팩 구성 확인"
+      "reason": "복수 사이즈 원본 확인 필요"
     },
     {
       "source_index": 2188,
@@ -3677,7 +3641,7 @@
       "color": "",
       "size": "상의 빈티지카키 L / 하의 빈티지카키 M",
       "standard_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠 상의 빈티지카키 L / 하의 빈티지카키 M",
-      "reason": "세트·팩 구성 확인"
+      "reason": "복수 사이즈 원본 확인 필요"
     },
     {
       "source_index": 2264,
@@ -4013,21 +3977,20 @@
       ]
     }
   ],
-  "inventory_without_sales_rows": 440,
+  "inventory_without_sales_rows": 439,
   "physical_stock": 179858,
   "physical_stock_groups": 1285,
-  "corrected_legacy_sku_rows": 336,
+  "corrected_legacy_sku_rows": 337,
   "unresolved_reasons": {
-    "원본 사이즈 미기재": 157,
-    "재고 원본 대응 품목 없음": 145,
-    "세트·팩 구성 확인": 89,
-    "원본 색상 미기재": 19
+    "원본 사이즈 미기재": 148,
+    "재고 원본 대응 품목 없음": 141,
+    "세트·팩 구성 확인": 82,
+    "원본 색상 미기재": 19,
+    "복수 사이즈 원본 확인 필요": 16
   },
-  "sales_facts_sha256": "aa898f147f9a8be595277af3605df1e08e2ee5a455ccdd338dbf8d87307713dc",
+  "sales_facts_sha256": "15c5da93984a9f2beccbf9f9809cab01b3d254907a2a670e178191e545375eb8",
   "sales_facts_unchanged": false,
   "channel_date_totals_unchanged": true,
-  "sales_metrics_unchanged": true,
-  "previous_sales_facts_sha256": "cba4923ad46fb6948c3831cfa7b9a25d532216a77ca1c70dbe4f5262cb8a1456",
   "confirmed_option_corrections": [
     {
       "source_index": 192,
@@ -4042,6 +4005,197 @@
       "sku": "PE1OJM02CHA02XL",
       "qty": 1,
       "date": "2026-03-17"
+    },
+    {
+      "source_index": 388,
+      "previous": {
+        "color": "2XL",
+        "size": "",
+        "standard_name": "퀵드라이 9 탱크_BLACK_L",
+        "match_sku": "PC2STM01BLK000L"
+      },
+      "color": "코발트",
+      "size": "2XL",
+      "sku": "PE2TSM03CBT02XL",
+      "qty": 1
     }
-  ]
+  ],
+  "sales_metrics_unchanged": true,
+  "previous_sales_facts_sha256": "aa898f147f9a8be595277af3605df1e08e2ee5a455ccdd338dbf8d87307713dc",
+  "last_option_rematch": {
+    "source_rows": 2284,
+    "recovered": [
+      {
+        "source_index": 160,
+        "retailer": "무신사",
+        "name": "채코제에디션 초냉감 트래블러티셔츠",
+        "color": "",
+        "size": "",
+        "qty": 8,
+        "previous_target": null,
+        "target": "_채코제에디션 초냉감 트래블러티셔츠_블랙-L",
+        "reason": null,
+        "dates": [
+          "2026-03-12",
+          "2026-03-16",
+          "2026-03-18",
+          "2026-03-31",
+          "2026-06-21"
+        ]
+      },
+      {
+        "source_index": 388,
+        "retailer": "4XR",
+        "name": "퀵드라이 RUNNERS FEET 티셔츠 코발트",
+        "color": "2XL",
+        "size": "",
+        "qty": 1,
+        "previous_target": null,
+        "target": "퀵드라이 RUNNER'S FEET 티셔츠 코발트 2XL",
+        "reason": null,
+        "dates": [
+          "2026-04-02"
+        ]
+      },
+      {
+        "source_index": 491,
+        "retailer": "무신사",
+        "name": "퀵드라이 피그먼트 오버핏 반팔티",
+        "color": "",
+        "size": "",
+        "qty": 7,
+        "previous_target": null,
+        "target": "퀵드라이 피그먼트 오버핏 반팔티_민트블루-L",
+        "reason": null,
+        "dates": [
+          "2026-03-01",
+          "2026-05-05",
+          "2026-05-19",
+          "2026-06-09",
+          "2026-06-18",
+          "2026-06-23",
+          "2026-08-04",
+          "2026-08-13",
+          "2026-08-14",
+          "2026-08-19",
+          "2026-08-31"
+        ]
+      },
+      {
+        "source_index": 1702,
+        "retailer": "29cm",
+        "name": "퀵드라이 RUNNERS FEET 티셔츠",
+        "color": "차콜",
+        "size": "M",
+        "qty": -1,
+        "previous_target": null,
+        "target": "퀵드라이 RUNNER'S FEET 티셔츠 차콜 M",
+        "reason": null,
+        "dates": [
+          "2026-10-20"
+        ]
+      },
+      {
+        "source_index": 1830,
+        "retailer": "29cm",
+        "name": "퀵드라이 RUNNERS FEET 티셔츠 코발트",
+        "color": "코발트",
+        "size": "L",
+        "qty": 1,
+        "previous_target": null,
+        "target": "퀵드라이 RUNNER'S FEET 티셔츠 코발트 L",
+        "reason": null,
+        "dates": [
+          "2026-11-01"
+        ]
+      },
+      {
+        "source_index": 1930,
+        "retailer": "29cm",
+        "name": "퀵드라이 RUNNERS FEET 티셔츠 코발트",
+        "color": "",
+        "size": "XL",
+        "qty": 1,
+        "previous_target": null,
+        "target": "퀵드라이 RUNNER'S FEET 티셔츠 코발트 XL",
+        "reason": null,
+        "dates": [
+          "2026-11-15"
+        ]
+      },
+      {
+        "source_index": 1987,
+        "retailer": "29cm",
+        "name": "퀵드라이 RUNNERS FEET 티셔츠 코발트",
+        "color": "코발트",
+        "size": "L",
+        "qty": -1,
+        "previous_target": null,
+        "target": "퀵드라이 RUNNER'S FEET 티셔츠 코발트 L",
+        "reason": null,
+        "dates": [
+          "2026-11-16"
+        ]
+      }
+    ],
+    "quarantined": [
+      {
+        "source_index": 395,
+        "retailer": "자사몰",
+        "name": "ESSENTIAL HEAT 기모 러닝 하프집",
+        "color": "",
+        "size": "L 2XL",
+        "qty": 1,
+        "previous_target": "ESSENTIAL HEAT 기모 러닝 하프집 L",
+        "target": null,
+        "reason": "복수 사이즈 원본 확인 필요",
+        "dates": [
+          "2026-02-02"
+        ]
+      },
+      {
+        "source_index": 496,
+        "retailer": "자사몰",
+        "name": "ESSENTIAL HEAT 기모 러닝 하프집",
+        "color": "",
+        "size": "M XL",
+        "qty": 1,
+        "previous_target": "ESSENTIAL HEAT 기모 러닝 하프집 L",
+        "target": null,
+        "reason": "복수 사이즈 원본 확인 필요",
+        "dates": [
+          "2026-02-11"
+        ]
+      },
+      {
+        "source_index": 544,
+        "retailer": "자사몰",
+        "name": "ESSENTIAL HEAT 기모 러닝 하프집",
+        "color": "",
+        "size": "L XL",
+        "qty": 1,
+        "previous_target": "ESSENTIAL HEAT 기모 러닝 하프집 L",
+        "target": null,
+        "reason": "복수 사이즈 원본 확인 필요",
+        "dates": [
+          "2026-02-13"
+        ]
+      }
+    ],
+    "corrected_columns": [
+      {
+        "source_index": 388,
+        "previous": {
+          "color": "2XL",
+          "size": "",
+          "standard_name": "퀵드라이 9 탱크_BLACK_L",
+          "match_sku": "PC2STM01BLK000L"
+        },
+        "color": "코발트",
+        "size": "2XL",
+        "sku": "PE2TSM03CBT02XL",
+        "qty": 1
+      }
+    ]
+  }
 }
