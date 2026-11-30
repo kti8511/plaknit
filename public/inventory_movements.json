@@ -1,4 +1,80 @@
 {
   "coverage": null,
-  "rows": []
+  "rows": [
+    {
+      "id": "confirmed-balloon-jogger-2026-04-10",
+      "sku": "code:S00211",
+      "date": "2026-04-11",
+      "order_date": "2026-04-10",
+      "type": "out",
+      "qty": 1,
+      "basis": "user_dispatch_rule",
+      "confirmed": true,
+      "approved_by": "대표님",
+      "physical_stock_applied": false,
+      "source": "대표님 확인: 해당 과거 판매분 출고 완료, 지정 출고일 규칙 적용"
+    },
+    {
+      "id": "confirmed-balloon-jogger-2026-04-15",
+      "sku": "code:S00211",
+      "date": "2026-04-16",
+      "order_date": "2026-04-15",
+      "type": "out",
+      "qty": 3,
+      "basis": "user_dispatch_rule",
+      "confirmed": true,
+      "approved_by": "대표님",
+      "physical_stock_applied": false,
+      "source": "대표님 확인: 해당 과거 판매분 출고 완료, 지정 출고일 규칙 적용"
+    },
+    {
+      "id": "confirmed-balloon-jogger-2026-04-16",
+      "sku": "code:S00211",
+      "date": "2026-04-17",
+      "order_date": "2026-04-16",
+      "type": "out",
+      "qty": 2,
+      "basis": "user_dispatch_rule",
+      "confirmed": true,
+      "approved_by": "대표님",
+      "physical_stock_applied": false,
+      "source": "대표님 확인: 해당 과거 판매분 출고 완료, 지정 출고일 규칙 적용"
+    },
+    {
+      "id": "confirmed-balloon-jogger-2026-05-12",
+      "sku": "code:S00211",
+      "date": "2026-05-13",
+      "order_date": "2026-05-12",
+      "type": "out",
+      "qty": 1,
+      "basis": "user_dispatch_rule",
+      "confirmed": true,
+      "approved_by": "대표님",
+      "physical_stock_applied": false,
+      "source": "대표님 확인: 해당 과거 판매분 출고 완료, 지정 출고일 규칙 적용"
+    },
+    {
+      "id": "confirmed-balloon-jogger-2026-05-21",
+      "sku": "code:S00211",
+      "date": "2026-05-22",
+      "order_date": "2026-05-21",
+      "type": "out",
+      "qty": 4,
+      "basis": "user_dispatch_rule",
+      "confirmed": true,
+      "approved_by": "대표님",
+      "physical_stock_applied": false,
+      "source": "대표님 확인: 해당 과거 판매분 출고 완료, 지정 출고일 규칙 적용"
+    }
+  ],
+  "dispatch_rule": {
+    "approved_by": "대표님",
+    "approved_on": "2026-11-30",
+    "timezone": "Asia/Seoul",
+    "weekdays": "주문일 + 1일",
+    "weekends": "다음 월요일",
+    "basis": "user_dispatch_rule",
+    "scope": "확인된 자사몰 ICE LITE 벌룬 조거 블랙 XL 2026년 4~5월 판매분",
+    "affects_physical_stock": false
+  }
 }

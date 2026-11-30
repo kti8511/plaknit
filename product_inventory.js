@@ -29,7 +29,9 @@
     const units = kind => {
       const list = moves.filter(r => r.type === kind);
       const sum = list.reduce((a, r) => a + Number(r.qty), 0);
-      return list.length ? number(sum) + (covered ? '' : ' (일부)') : covered ? '0' : '미수집';
+      const calculated = list.some(r => r.basis === 'user_dispatch_rule');
+      const notes = [calculated ? '기준계산' : '', covered ? '' : '일부'].filter(Boolean);
+      return list.length ? number(sum) + (notes.length ? ' (' + notes.join('·') + ')' : '') : covered ? '0' : '미수집';
     };
     const marketing = moves.filter(r => r.type === 'marketing' && r.confirmed === true && r.approved_by);
     const marketingQty = marketing.reduce((a, r) => a + Number(r.qty), 0);

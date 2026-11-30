@@ -33,6 +33,10 @@ async function main(){
   assert.match(el('flowRows').innerHTML,/<td>4<\/td><td>2<\/td><td>1<\/td><td>-1<\/td>/);
   assert.match(el('flowRows').innerHTML,/flow-stock">10/);
   assert.equal(snapshot.products[0].stock,10,'Sales must not decrement physical stock');
+  ledger.rows.push({sku:'code:A',date:'2026-11-26',type:'out',qty:1,basis:'user_dispatch_rule'});
+  render();
+  assert.match(el('flowRows').innerHTML,/3 \(기준계산\)/);
+  assert.equal(snapshot.products[0].stock,10);
   ledger.coverage=null;ledger.rows=[];render();
   assert.match(el('flowRows').innerHTML,/미수집/);
   assert.match(el('flowRows').innerHTML,/확인 필요/);
