@@ -29,7 +29,7 @@ for (const retailer of ['', ...new Set(context.rawRows.map(r => r.retailer))]) {
 const weekend = check('', '2026-10-16', '2026-10-18');
 assert.equal(sum(weekend, 'qty'), 36);
 assert.equal(sum(weekend, 'payment'), 1023180);
-assert.ok(weekend.some(r => r.size === 'XXL' && r.qty < 0));
+assert.ok(weekend.some(r => ['XXL', '2XL'].includes(r.size) && r.qty < 0));
 assert.ok(weekend.some(r => r.retailer === '무신사' && !r.size));
 assert.ok(weekend.some(r => r.kind === 'adjustment' && r.qty === 0));
 assert.equal(context.buildDailyItemRows('', '', '', '2025').length, 0);

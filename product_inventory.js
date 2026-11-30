@@ -33,7 +33,9 @@
     const marketing = moves.filter(r => r.type === 'marketing' && r.confirmed === true && r.approved_by);
     const marketingQty = marketing.reduce((a, r) => a + Number(r.qty), 0);
     const duplicateBarcode = selected.barcode && snapshot.products.filter(p => clean(p.barcode) === clean(selected.barcode)).length > 1;
-    const candidates = rawRows.filter(r => !duplicateBarcode && selected.barcode && clean(r.stock_barcode || r.match_sku) === clean(selected.barcode) && r.source_type !== '정산조정');
+    const candidates = rawRows.filter(r => r.source_type !== '정산조정' && (
+      r.catalog_status ? r.catalog_status === 'matched' && r.catalog_key === selected.key :
+        !duplicateBarcode && selected.barcode && clean(r.stock_barcode || r.match_sku) === clean(selected.barcode)));
     const ambiguous = r => (r.stock_barcode && r.match_sku && clean(r.stock_barcode) !== clean(r.match_sku)) ||
       (r.option_quantities && Object.keys(r.option_quantities).length > 1);
     const sales = candidates.filter(r => !ambiguous(r));

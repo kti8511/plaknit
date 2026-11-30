@@ -28,6 +28,7 @@ data.json 구조:
 ]
 """
 import json, datetime, os, pathlib, html, shutil
+from product_catalog import load_catalog
 
 DATA_FILE = pathlib.Path("data.json")
 HISTORICAL_DAILY_FILE = pathlib.Path("historical_daily.json")
@@ -57,6 +58,7 @@ TODO_SUPABASE_BUCKET = os.environ.get("PLAKNIT_SUPABASE_BUCKET") or os.environ.g
 
 with DATA_FILE.open(encoding="utf-8-sig") as f:
     rows = json.load(f)
+rows, catalog_report = load_catalog(rows)
 
 historical_daily = {}
 if HISTORICAL_DAILY_FILE.exists():
@@ -799,6 +801,7 @@ tr:last-child td{{border-bottom:none;}} tr:hover td{{background:#fafbfd;}}
 
   <!-- DETAIL TAB -->
   <div id="detail" class="tab-panel">
+    <div role="status" style="margin-bottom:12px;color:var(--ink3)">재고 기준 연결 {catalog_report.get('matched', 0):,}행 · 연결 대기 {catalog_report.get('unresolved', 0):,}행 · 복수 옵션 {catalog_report.get('multiple_options', 0):,}행</div>
     <div class="panel">
       <div class="panel-hd"><span class="panel-title">상품별 매출</span><span class="panel-meta" id="detailPeriodMeta">전체 기간</span></div>
       <div class="toolbar">
@@ -1007,6 +1010,16 @@ function detailGroupKeyText(value) {{
   return cleanDetailText(value).replace(/\\s+/g, '').toUpperCase();
 }}
 function detailGroupInfo(row) {{
+  if (row.catalog_status === 'matched') return {{
+    key: 'catalog:' + row.catalog_key,
+    label: row.catalog_name,
+    product: row.catalog_product,
+    size: row.catalog_size
+  }};
+  if (row.catalog_status === 'unresolved' || row.catalog_status === 'multiple_options') {{
+    const label = [row.name, row.color, row.size].filter(Boolean).join(' ');
+    return {{key:'unresolved:' + JSON.stringify([row.name,row.color,row.size]),label,product:row.name,size:row.size || ''}};
+  }}
   const product = detailProductName(row);
   const size = detailSize(row);
   return {{
@@ -1023,6 +1036,7 @@ function detailStockKey(row, groupKey) {{
     `${{groupKey}}|${{cleanDetailText(row.standard_name || row.name)}}|${{cleanDetailText(row.color)}}|${{cleanDetailText(row.size)}}|${{Number(row.stock_qty || 0)}}`;
 }}
 function detailStockMatchesGroup(row, groupInfo) {{
+  if (row.catalog_status && row.catalog_status !== 'matched') return false;
   if (row.stock_match_exact && row.stock_barcode) return true;
   const groupProductKey = detailGroupKeyText(groupInfo.product);
   const groupSize = groupInfo.size;
@@ -1333,10 +1347,12 @@ const scl  = {{x:{{grid:{{color:'#e2e6ed'}},ticks:{{maxRotation:0}}}},y:{{grid:{
   const cutoff   = allDates.length >= 7 ? allDates[allDates.length-7] : allDates[0];
   const payMap   = {{}};
   rawRows.forEach(r => {{
+    if (r.source_type === '정산조정' || r.match_status === '비상품' || r.items_verified === false) return;
     (r.daily||[]).forEach(d => {{
       if (d.date >= cutoff) {{
-        if (!payMap[r.standard_name]) payMap[r.standard_name] = 0;
-        payMap[r.standard_name] += d.payment;
+        const label = detailGroupInfo(r).label;
+        if (!payMap[label]) payMap[label] = 0;
+        payMap[label] += d.payment;
       }}
     }});
   }});
@@ -1683,7 +1699,8 @@ function buildDailyItemRows(retailer, start, end, year) {{
       totals.qty += Number(day.qty || 0);
       totals.payment += Number(day.payment || 0);
       const kind = row.items_verified === false ? 'unverified' : row.source_type === '정산조정' || row.match_status === '비상품' ? 'adjustment' : 'product';
-      add(row, Number(day.qty || 0), Number(day.payment || 0), kind);
+      const display = row.catalog_status === 'matched' ? {{...row,name:row.catalog_product,color:'',size:row.catalog_size}} : row;
+      add(display, Number(day.qty || 0), Number(day.payment || 0), kind);
     }});
   }});
   MANUAL_SALES.forEach(day => {{
@@ -2145,7 +2162,7 @@ function drawDetailRows(displayRows) {{
     const stockQty= r.stock_qty ?? '-';
     const weeklyQty= r.weekly_qty ?? '-';
     const alertB  = !r.stock_known ? 'badge-amber' : r.reorder_reasons.length ? 'badge-red' : 'badge-green';
-    const alertT  = !r.stock_known ? '재고확인' : r.reorder_reasons.length ? '확인' : '정상';
+    const alertT  = !r.stock_known ? '연결 대기' : r.reorder_reasons.length ? '확인' : '정상';
     const alertTitle = !r.stock_known
       ? '재고 매칭 실패(바코드/상품명). WMS 출고상품명/바코드 확인 후 data.json 매칭키 정비가 필요합니다.'
       : r.reorder_reasons.length
