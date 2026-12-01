@@ -190739,5 +190739,1446 @@
     "catalog_product": "ESSENTIAL HEAT 올인원 러닝탑",
     "catalog_size": "2XL",
     "catalog_method": "name_option"
+  },
+  {
+    "retailer": "무신사",
+    "mall_no": "",
+    "name": "ICE LITE 세미오버핏 맨투맨",
+    "color": "",
+    "size": "",
+    "qty": 11,
+    "gross": 0,
+    "payment": 152340,
+    "orders": 8,
+    "source_type": "상품",
+    "match_status": "검토필요",
+    "match_sku": "",
+    "standard_name": "ICE LITE 세미오버핏 맨투맨",
+    "received_qty": 0,
+    "stock_qty": 0,
+    "avg_unit": 13849,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-11-30",
+        "qty": 11,
+        "gross": 0,
+        "payment": 152340,
+        "orders": 8
+      }
+    ],
+    "source_product_code": "PC2TMM01",
+    "option_quantities": [
+      {
+        "color": "블랙",
+        "size": "M",
+        "qty": 2
+      },
+      {
+        "color": "블랙",
+        "size": "L",
+        "qty": 1
+      },
+      {
+        "color": "차콜",
+        "size": "L",
+        "qty": 2
+      },
+      {
+        "color": "블랙",
+        "size": "XL",
+        "qty": 4
+      },
+      {
+        "color": "차콜",
+        "size": "XL",
+        "qty": 2
+      }
+    ],
+    "source_order_ids": [
+      "202611300640520001",
+      "202611301012020001",
+      "202611301108540002",
+      "202611301114250007",
+      "202611301408230006",
+      "202611301636500007",
+      "202611301738310002",
+      "202611302350060005"
+    ],
+    "counted_order_ids": [
+      "202611302350060005",
+      "202611301738310002",
+      "202611301636500007",
+      "202611301408230006",
+      "202611301114250007",
+      "202611301108540002",
+      "202611301012020001",
+      "202611300640520001"
+    ],
+    "source_order_items": [
+      "474078395",
+      "473834746",
+      "473808102",
+      "473743950",
+      "473670870",
+      "473669042",
+      "473669041",
+      "473646609",
+      "473646608",
+      "473598728"
+    ],
+    "gross_verified": false,
+    "source_note": "상품별 매출통계 결제완료 과세 열, 주문내역 전체 상태 20/20행",
+    "catalog_status": "multiple_options"
+  },
+  {
+    "retailer": "무신사",
+    "mall_no": "",
+    "name": "ESSENTIAL HEAT 올인원 러닝탑",
+    "color": "",
+    "size": "2XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 77510,
+    "orders": 1,
+    "source_type": "상품",
+    "match_status": "검토필요",
+    "match_sku": "PE4OAM01BLK02XL",
+    "standard_name": "ESSENTIAL HEAT 올인원 러닝탑 2XL",
+    "received_qty": 0,
+    "stock_qty": 36,
+    "avg_unit": 77510,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-11-30",
+        "qty": 1,
+        "gross": 0,
+        "payment": 77510,
+        "orders": 1
+      }
+    ],
+    "source_product_code": "5011811866",
+    "option_quantities": [
+      {
+        "color": "",
+        "size": "2XL",
+        "qty": 1
+      }
+    ],
+    "source_order_ids": [
+      "202611302316220009"
+    ],
+    "counted_order_ids": [
+      "202611302316220009"
+    ],
+    "source_order_items": [
+      "474045187"
+    ],
+    "gross_verified": false,
+    "source_note": "상품별 매출통계 결제완료 과세 열, 주문내역 전체 상태 20/20행",
+    "catalog_status": "matched",
+    "catalog_key": "code:SKU0000200347",
+    "catalog_name": "ESSENTIAL HEAT 올인원 러닝탑 2XL",
+    "catalog_keys": [
+      "code:SKU0000200347"
+    ],
+    "catalog_product": "ESSENTIAL HEAT 올인원 러닝탑",
+    "catalog_size": "2XL",
+    "catalog_method": "name_option",
+    "stock_name": "ESSENTIAL HEAT 올인원 러닝탑 2XL",
+    "stock_barcode": "PE4OAM01BLK02XL",
+    "stock_match_exact": true
+  },
+  {
+    "retailer": "무신사",
+    "mall_no": "",
+    "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+    "color": "",
+    "size": "2XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 53850,
+    "orders": 0,
+    "source_type": "상품",
+    "match_status": "검토필요",
+    "match_sku": "PD4PLM01BLK02XL",
+    "standard_name": "ESSENTIAL HEAT 기모 러닝팬츠 2XL",
+    "received_qty": 0,
+    "stock_qty": 42,
+    "avg_unit": 53850,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-11-30",
+        "qty": 1,
+        "gross": 0,
+        "payment": 53850,
+        "orders": 0
+      }
+    ],
+    "source_product_code": "5008410424",
+    "option_quantities": [
+      {
+        "color": "",
+        "size": "2XL",
+        "qty": 1
+      }
+    ],
+    "source_order_ids": [
+      "202611302316220009"
+    ],
+    "counted_order_ids": [],
+    "source_order_items": [
+      "474045186"
+    ],
+    "gross_verified": false,
+    "source_note": "상품별 매출통계 결제완료 과세 열, 주문내역 전체 상태 20/20행",
+    "catalog_status": "matched",
+    "catalog_key": "code:SKU0000008868",
+    "catalog_name": "ESSENTIAL HEAT 기모 러닝팬츠 2XL",
+    "catalog_keys": [
+      "code:SKU0000008868"
+    ],
+    "catalog_product": "ESSENTIAL HEAT 기모 러닝팬츠",
+    "catalog_size": "2XL",
+    "catalog_method": "name_option",
+    "stock_name": "ESSENTIAL HEAT 기모 러닝팬츠 2XL",
+    "stock_barcode": "PD4PLM01BLK02XL",
+    "stock_match_exact": true
+  },
+  {
+    "retailer": "무신사",
+    "mall_no": "",
+    "name": "ICE LITE 벌크업 맨투맨",
+    "color": "",
+    "size": "",
+    "qty": 3,
+    "gross": 0,
+    "payment": 37860,
+    "orders": 3,
+    "source_type": "상품",
+    "match_status": "검토필요",
+    "match_sku": "",
+    "standard_name": "ICE LITE 벌크업 맨투맨",
+    "received_qty": 0,
+    "stock_qty": 0,
+    "avg_unit": 12620,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-11-30",
+        "qty": 3,
+        "gross": 0,
+        "payment": 37860,
+        "orders": 3
+      }
+    ],
+    "source_product_code": "PB2PSM04",
+    "option_quantities": [
+      {
+        "color": "블랙",
+        "size": "XL",
+        "qty": 2
+      },
+      {
+        "color": "블랙",
+        "size": "L",
+        "qty": 1
+      }
+    ],
+    "source_order_ids": [
+      "202611301313560005",
+      "202611301524410003",
+      "202611301910060006"
+    ],
+    "counted_order_ids": [
+      "202611301910060006",
+      "202611301524410003",
+      "202611301313560005"
+    ],
+    "source_order_items": [
+      "473874550",
+      "473777778",
+      "473720940"
+    ],
+    "gross_verified": false,
+    "source_note": "상품별 매출통계 결제완료 과세 열, 주문내역 전체 상태 20/20행",
+    "catalog_status": "multiple_options"
+  },
+  {
+    "retailer": "무신사",
+    "mall_no": "",
+    "name": "ICE LITE 카고 조거",
+    "color": "블랙",
+    "size": "XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 29900,
+    "orders": 1,
+    "source_type": "상품",
+    "match_status": "검토필요",
+    "match_sku": "PB1PLM04BLK00XL",
+    "standard_name": "ICE LITE 카고 조거 블랙 XL",
+    "received_qty": 0,
+    "stock_qty": 58,
+    "avg_unit": 29900,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-11-30",
+        "qty": 1,
+        "gross": 0,
+        "payment": 29900,
+        "orders": 1
+      }
+    ],
+    "source_product_code": "PB1PLM04",
+    "option_quantities": [
+      {
+        "color": "블랙",
+        "size": "XL",
+        "qty": 1
+      }
+    ],
+    "source_order_ids": [
+      "202611301825380002"
+    ],
+    "counted_order_ids": [
+      "202611301825380002"
+    ],
+    "source_order_items": [
+      "473854327"
+    ],
+    "gross_verified": false,
+    "source_note": "상품별 매출통계 결제완료 과세 열, 주문내역 전체 상태 20/20행",
+    "catalog_status": "matched",
+    "catalog_key": "code:S00196",
+    "catalog_name": "ICE LITE 카고 조거_BLACK_XL",
+    "catalog_keys": [
+      "code:S00196"
+    ],
+    "catalog_product": "ICE LITE 카고 조거_BLACK",
+    "catalog_size": "XL",
+    "catalog_method": "name_option",
+    "stock_name": "ICE LITE 카고 조거_BLACK_XL",
+    "stock_barcode": "PB1PLM04BLK00XL",
+    "stock_match_exact": true
+  },
+  {
+    "retailer": "무신사",
+    "mall_no": "",
+    "name": "ICE LITE 시그니처 조거",
+    "color": "블랙",
+    "size": "2XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 22660,
+    "orders": 1,
+    "source_type": "상품",
+    "match_status": "검토필요",
+    "match_sku": "PD2PLM02BLK02XL",
+    "standard_name": "ICE LITE 시그니처 조거 블랙 2XL",
+    "received_qty": 0,
+    "stock_qty": 116,
+    "avg_unit": 22660,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-11-30",
+        "qty": 1,
+        "gross": 0,
+        "payment": 22660,
+        "orders": 1
+      }
+    ],
+    "source_product_code": "PD2PLM02",
+    "option_quantities": [
+      {
+        "color": "블랙",
+        "size": "2XL",
+        "qty": 1
+      }
+    ],
+    "source_order_ids": [
+      "202611302234210007"
+    ],
+    "counted_order_ids": [
+      "202611302234210007"
+    ],
+    "source_order_items": [
+      "474007528"
+    ],
+    "gross_verified": false,
+    "source_note": "상품별 매출통계 결제완료 과세 열, 주문내역 전체 상태 20/20행",
+    "catalog_status": "matched",
+    "catalog_key": "code:S01982",
+    "catalog_name": "ICE LITE 시그니처 조거_블랙-2XL",
+    "catalog_keys": [
+      "code:S01982"
+    ],
+    "catalog_product": "ICE LITE 시그니처 조거_블랙",
+    "catalog_size": "2XL",
+    "catalog_method": "name_option",
+    "stock_name": "ICE LITE 시그니처 조거_블랙-2XL",
+    "stock_barcode": "PD2PLM02BLK02XL",
+    "stock_match_exact": true
+  },
+  {
+    "retailer": "무신사",
+    "mall_no": "",
+    "name": "ICE LITE 쿨메쉬 베이직 나시",
+    "color": "블랙",
+    "size": "2XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 16400,
+    "orders": 1,
+    "source_type": "상품",
+    "match_status": "검토필요",
+    "match_sku": "PD2SSM03BLK02XL",
+    "standard_name": "ICE LITE 쿨메쉬 베이직 나시 블랙 2XL",
+    "received_qty": 0,
+    "stock_qty": 46,
+    "avg_unit": 16400,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-11-30",
+        "qty": 1,
+        "gross": 0,
+        "payment": 16400,
+        "orders": 1
+      }
+    ],
+    "source_product_code": "PD2SSM03",
+    "option_quantities": [
+      {
+        "color": "블랙",
+        "size": "2XL",
+        "qty": 1
+      }
+    ],
+    "source_order_ids": [
+      "202611302204290005"
+    ],
+    "counted_order_ids": [
+      "202611302204290005"
+    ],
+    "source_order_items": [
+      "473983658"
+    ],
+    "gross_verified": false,
+    "source_note": "상품별 매출통계 결제완료 과세 열, 주문내역 전체 상태 20/20행",
+    "catalog_status": "matched",
+    "catalog_key": "code:S01770",
+    "catalog_name": "ICE LITE 쿨메쉬 베이직 나시_블랙-2XL",
+    "catalog_keys": [
+      "code:S01770"
+    ],
+    "catalog_product": "ICE LITE 쿨메쉬 베이직 나시_블랙",
+    "catalog_size": "2XL",
+    "catalog_method": "name_option",
+    "stock_name": "ICE LITE 쿨메쉬 베이직 나시_블랙-2XL",
+    "stock_barcode": "PD2SSM03BLK02XL",
+    "stock_match_exact": true
+  },
+  {
+    "retailer": "무신사",
+    "mall_no": "",
+    "name": "ICE LITE 초냉감 PLNT 세미오버핏 반팔티",
+    "color": "블랙",
+    "size": "3XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 15330,
+    "orders": 1,
+    "source_type": "상품",
+    "match_status": "검토필요",
+    "match_sku": "PD2TSM03BLK03XL",
+    "standard_name": "ICE LITE 초냉감 PLNT 세미오버핏 반팔티 블랙 3XL",
+    "received_qty": 0,
+    "stock_qty": 54,
+    "avg_unit": 15330,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-11-30",
+        "qty": 1,
+        "gross": 0,
+        "payment": 15330,
+        "orders": 1
+      }
+    ],
+    "source_product_code": "PD2TSM03",
+    "option_quantities": [
+      {
+        "color": "블랙",
+        "size": "3XL",
+        "qty": 1
+      }
+    ],
+    "source_order_ids": [
+      "202611302347480011"
+    ],
+    "counted_order_ids": [
+      "202611302347480011"
+    ],
+    "source_order_items": [
+      "474075968"
+    ],
+    "gross_verified": false,
+    "source_note": "상품별 매출통계 결제완료 과세 열, 주문내역 전체 상태 20/20행",
+    "catalog_status": "matched",
+    "catalog_key": "code:S01760",
+    "catalog_name": "ICE LITE 초냉감 PLNT 오버핏 반팔티_블랙-3XL",
+    "catalog_keys": [
+      "code:S01760"
+    ],
+    "catalog_product": "ICE LITE 초냉감 PLNT 오버핏 반팔티_블랙",
+    "catalog_size": "3XL",
+    "catalog_method": "source_style_option",
+    "stock_name": "ICE LITE 초냉감 PLNT 오버핏 반팔티_블랙-3XL",
+    "stock_barcode": "PD2TSM03BLK03XL",
+    "stock_match_exact": true
+  },
+  {
+    "retailer": "무신사",
+    "mall_no": "",
+    "name": "ICE LITE 초냉감 세미오버핏 티셔츠",
+    "color": "블랙",
+    "size": "2XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 15250,
+    "orders": 1,
+    "source_type": "상품",
+    "match_status": "검토필요",
+    "match_sku": "PC2TSM03BLK02XL",
+    "standard_name": "ICE LITE 초냉감 세미오버핏 티셔츠 블랙 2XL",
+    "received_qty": 0,
+    "stock_qty": 188,
+    "avg_unit": 15250,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-11-30",
+        "qty": 1,
+        "gross": 0,
+        "payment": 15250,
+        "orders": 1
+      }
+    ],
+    "source_product_code": "PC2TSM03",
+    "option_quantities": [
+      {
+        "color": "블랙",
+        "size": "2XL",
+        "qty": 1
+      }
+    ],
+    "source_order_ids": [
+      "202611301449140005"
+    ],
+    "counted_order_ids": [
+      "202611301449140005"
+    ],
+    "source_order_items": [
+      "473762491"
+    ],
+    "gross_verified": false,
+    "source_note": "상품별 매출통계 결제완료 과세 열, 주문내역 전체 상태 20/20행",
+    "catalog_status": "matched",
+    "catalog_key": "code:S01504",
+    "catalog_name": "ICE LITE 초냉감 세미오버핏 티셔츠_BLACK_2XL",
+    "catalog_keys": [
+      "code:S01504"
+    ],
+    "catalog_product": "ICE LITE 초냉감 세미오버핏 티셔츠_BLACK",
+    "catalog_size": "2XL",
+    "catalog_method": "name_option",
+    "stock_name": "ICE LITE 초냉감 세미오버핏 티셔츠_BLACK_2XL",
+    "stock_barcode": "PC2TSM03BLK02XL",
+    "stock_match_exact": true
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "color": "화이트 / 블랙",
+    "size": "3XL / 3XL",
+    "qty": 1,
+    "gross": 96000,
+    "payment": 45000,
+    "orders": 1,
+    "source_type": "상품",
+    "match_status": "검토필요",
+    "match_sku": "",
+    "standard_name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브 화이트 / 블랙 3XL / 3XL",
+    "received_qty": 0,
+    "stock_qty": 0,
+    "avg_unit": 45000,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-11-30",
+        "qty": 1,
+        "gross": 96000,
+        "payment": 45000,
+        "orders": 1
+      }
+    ],
+    "source_order": "20261130-0000095",
+    "source_order_item": "20261130-0000095-01",
+    "catalog_status": "unresolved",
+    "catalog_identity": {
+      "product": "1+1KINTERRA퀵드라이베이직릴렉스롱슬리브",
+      "color": "화이트블랙",
+      "size": "3XL"
+    },
+    "catalog_reason": "세트·팩 구성 확인"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "ESSENTIAL HEAT 올인원 러닝탑",
+    "color": "",
+    "size": "XL",
+    "qty": 1,
+    "gross": 109000,
+    "payment": 87200,
+    "orders": 1,
+    "source_type": "상품",
+    "match_status": "검토필요",
+    "match_sku": "PE4OAM01BLK00XL",
+    "standard_name": "ESSENTIAL HEAT 올인원 러닝탑 XL",
+    "received_qty": 0,
+    "stock_qty": 109,
+    "avg_unit": 87200,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-11-30",
+        "qty": 1,
+        "gross": 109000,
+        "payment": 87200,
+        "orders": 1
+      }
+    ],
+    "source_order": "20261130-0000080",
+    "source_order_item": "20261130-0000080-01",
+    "catalog_status": "matched",
+    "catalog_key": "code:SKU0000200346",
+    "catalog_name": "ESSENTIAL HEAT 올인원 러닝탑 XL",
+    "catalog_keys": [
+      "code:SKU0000200346"
+    ],
+    "catalog_product": "ESSENTIAL HEAT 올인원 러닝탑",
+    "catalog_size": "XL",
+    "catalog_method": "name_option",
+    "stock_name": "ESSENTIAL HEAT 올인원 러닝탑 XL",
+    "stock_barcode": "PE4OAM01BLK00XL",
+    "stock_match_exact": true
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "ESSENTIAL HEAT 올인원 러닝탑",
+    "color": "",
+    "size": "L",
+    "qty": 1,
+    "gross": 109000,
+    "payment": 82200,
+    "orders": 1,
+    "source_type": "상품",
+    "match_status": "검토필요",
+    "match_sku": "PE4OAM01BLK000L",
+    "standard_name": "ESSENTIAL HEAT 올인원 러닝탑 L",
+    "received_qty": 0,
+    "stock_qty": 106,
+    "avg_unit": 82200,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-11-30",
+        "qty": 1,
+        "gross": 109000,
+        "payment": 82200,
+        "orders": 1
+      }
+    ],
+    "source_order": "20261130-0000074",
+    "source_order_item": "20261130-0000074-01",
+    "catalog_status": "matched",
+    "catalog_key": "code:SKU0000200345",
+    "catalog_name": "ESSENTIAL HEAT 올인원 러닝탑 L",
+    "catalog_keys": [
+      "code:SKU0000200345"
+    ],
+    "catalog_product": "ESSENTIAL HEAT 올인원 러닝탑",
+    "catalog_size": "L",
+    "catalog_method": "name_option",
+    "stock_name": "ESSENTIAL HEAT 올인원 러닝탑 L",
+    "stock_barcode": "PE4OAM01BLK000L",
+    "stock_match_exact": true
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "[3차 리오더] ESSENTIAL HEAT 기모 러닝 후드",
+    "color": "",
+    "size": "L",
+    "qty": 1,
+    "gross": 79000,
+    "payment": 58200,
+    "orders": 1,
+    "source_type": "상품",
+    "match_status": "검토필요",
+    "match_sku": "PD4THM01BLK000L",
+    "standard_name": "[3차 리오더] ESSENTIAL HEAT 기모 러닝 후드 L",
+    "received_qty": 0,
+    "stock_qty": 64,
+    "avg_unit": 58200,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-11-30",
+        "qty": 1,
+        "gross": 79000,
+        "payment": 58200,
+        "orders": 1
+      }
+    ],
+    "source_order": "20261130-0000051",
+    "source_order_item": "20261130-0000051-01",
+    "catalog_status": "matched",
+    "catalog_key": "code:SKU0000008862",
+    "catalog_name": "ESSENTIAL HEAT 기모 러닝 후드 L",
+    "catalog_keys": [
+      "code:SKU0000008862"
+    ],
+    "catalog_product": "ESSENTIAL HEAT 기모 러닝 후드",
+    "catalog_size": "L",
+    "catalog_method": "name_option",
+    "stock_name": "ESSENTIAL HEAT 기모 러닝 후드 L",
+    "stock_barcode": "PD4THM01BLK000L",
+    "stock_match_exact": true
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "ESSENTIAL HEAT 올인원 러닝탑",
+    "color": "",
+    "size": "XL",
+    "qty": 1,
+    "gross": 109000,
+    "payment": 87200,
+    "orders": 1,
+    "source_type": "상품",
+    "match_status": "검토필요",
+    "match_sku": "PE4OAM01BLK00XL",
+    "standard_name": "ESSENTIAL HEAT 올인원 러닝탑 XL",
+    "received_qty": 0,
+    "stock_qty": 109,
+    "avg_unit": 87200,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-11-30",
+        "qty": 1,
+        "gross": 109000,
+        "payment": 87200,
+        "orders": 1
+      }
+    ],
+    "source_order": "20261130-0000042",
+    "source_order_item": "20261130-0000042-01",
+    "catalog_status": "matched",
+    "catalog_key": "code:SKU0000200346",
+    "catalog_name": "ESSENTIAL HEAT 올인원 러닝탑 XL",
+    "catalog_keys": [
+      "code:SKU0000200346"
+    ],
+    "catalog_product": "ESSENTIAL HEAT 올인원 러닝탑",
+    "catalog_size": "XL",
+    "catalog_method": "name_option",
+    "stock_name": "ESSENTIAL HEAT 올인원 러닝탑 XL",
+    "stock_barcode": "PE4OAM01BLK00XL",
+    "stock_match_exact": true
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "ESSENTIAL HEAT 올인원 러닝탑",
+    "color": "",
+    "size": "M",
+    "qty": 1,
+    "gross": 109000,
+    "payment": 87200,
+    "orders": 1,
+    "source_type": "상품",
+    "match_status": "검토필요",
+    "match_sku": "PE4OAM01BLK000M",
+    "standard_name": "ESSENTIAL HEAT 올인원 러닝탑 M",
+    "received_qty": 0,
+    "stock_qty": 88,
+    "avg_unit": 87200,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-11-30",
+        "qty": 1,
+        "gross": 109000,
+        "payment": 87200,
+        "orders": 1
+      }
+    ],
+    "source_order": "20261130-0000035",
+    "source_order_item": "20261130-0000035-01",
+    "catalog_status": "matched",
+    "catalog_key": "code:SKU0000200344",
+    "catalog_name": "ESSENTIAL HEAT 올인원 러닝탑 M",
+    "catalog_keys": [
+      "code:SKU0000200344"
+    ],
+    "catalog_product": "ESSENTIAL HEAT 올인원 러닝탑",
+    "catalog_size": "M",
+    "catalog_method": "name_option",
+    "stock_name": "ESSENTIAL HEAT 올인원 러닝탑 M",
+    "stock_barcode": "PE4OAM01BLK000M",
+    "stock_match_exact": true
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "ESSENTIAL HEAT 올인원 러닝탑",
+    "color": "",
+    "size": "M",
+    "qty": 1,
+    "gross": 109000,
+    "payment": 87200,
+    "orders": 1,
+    "source_type": "상품",
+    "match_status": "검토필요",
+    "match_sku": "PE4OAM01BLK000M",
+    "standard_name": "ESSENTIAL HEAT 올인원 러닝탑 M",
+    "received_qty": 0,
+    "stock_qty": 88,
+    "avg_unit": 87200,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-11-30",
+        "qty": 1,
+        "gross": 109000,
+        "payment": 87200,
+        "orders": 1
+      }
+    ],
+    "source_order": "20261130-0000027",
+    "source_order_item": "20261130-0000027-01",
+    "catalog_status": "matched",
+    "catalog_key": "code:SKU0000200344",
+    "catalog_name": "ESSENTIAL HEAT 올인원 러닝탑 M",
+    "catalog_keys": [
+      "code:SKU0000200344"
+    ],
+    "catalog_product": "ESSENTIAL HEAT 올인원 러닝탑",
+    "catalog_size": "M",
+    "catalog_method": "name_option",
+    "stock_name": "ESSENTIAL HEAT 올인원 러닝탑 M",
+    "stock_barcode": "PE4OAM01BLK000M",
+    "stock_match_exact": true
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "ICE LITE 카고 조거",
+    "color": "블랙",
+    "size": "L",
+    "qty": 1,
+    "gross": 79800,
+    "payment": 25900,
+    "orders": 1,
+    "source_type": "상품",
+    "match_status": "검토필요",
+    "match_sku": "PB1PLM04BLK000L",
+    "standard_name": "ICE LITE 카고 조거 블랙 L",
+    "received_qty": 0,
+    "stock_qty": 26,
+    "avg_unit": 25900,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-11-30",
+        "qty": 1,
+        "gross": 79800,
+        "payment": 25900,
+        "orders": 1
+      }
+    ],
+    "source_order": "20261130-0000018",
+    "source_order_item": "20261130-0000018-01",
+    "catalog_status": "matched",
+    "catalog_key": "code:S00195",
+    "catalog_name": "ICE LITE 카고 조거_BLACK_L",
+    "catalog_keys": [
+      "code:S00195"
+    ],
+    "catalog_product": "ICE LITE 카고 조거_BLACK",
+    "catalog_size": "L",
+    "catalog_method": "name_option",
+    "stock_name": "ICE LITE 카고 조거_BLACK_L",
+    "stock_barcode": "PB1PLM04BLK000L",
+    "stock_match_exact": true
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "ICE LITE 카고 조거",
+    "color": "블랙",
+    "size": "XL",
+    "qty": 1,
+    "gross": 79800,
+    "payment": 25900,
+    "orders": 0,
+    "source_type": "상품",
+    "match_status": "검토필요",
+    "match_sku": "PB1PLM04BLK00XL",
+    "standard_name": "ICE LITE 카고 조거 블랙 XL",
+    "received_qty": 0,
+    "stock_qty": 58,
+    "avg_unit": 25900,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-11-30",
+        "qty": 1,
+        "gross": 79800,
+        "payment": 25900,
+        "orders": 0
+      }
+    ],
+    "source_order": "20261130-0000018",
+    "source_order_item": "20261130-0000018-02",
+    "catalog_status": "matched",
+    "catalog_key": "code:S00196",
+    "catalog_name": "ICE LITE 카고 조거_BLACK_XL",
+    "catalog_keys": [
+      "code:S00196"
+    ],
+    "catalog_product": "ICE LITE 카고 조거_BLACK",
+    "catalog_size": "XL",
+    "catalog_method": "name_option",
+    "stock_name": "ICE LITE 카고 조거_BLACK_XL",
+    "stock_barcode": "PB1PLM04BLK00XL",
+    "stock_match_exact": true
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "ICE LITE 카고 조거",
+    "color": "라이트그레이",
+    "size": "XL",
+    "qty": 1,
+    "gross": 79800,
+    "payment": 25900,
+    "orders": 0,
+    "source_type": "상품",
+    "match_status": "검토필요",
+    "match_sku": "PB1PLM04LGR00XL",
+    "standard_name": "ICE LITE 카고 조거 라이트그레이 XL",
+    "received_qty": 0,
+    "stock_qty": 2,
+    "avg_unit": 25900,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-11-30",
+        "qty": 1,
+        "gross": 79800,
+        "payment": 25900,
+        "orders": 0
+      }
+    ],
+    "source_order": "20261130-0000018",
+    "source_order_item": "20261130-0000018-03",
+    "catalog_status": "matched",
+    "catalog_key": "code:S00206",
+    "catalog_name": "ICE LITE 카고 조거_L/GREY_XL",
+    "catalog_keys": [
+      "code:S00206"
+    ],
+    "catalog_product": "ICE LITE 카고 조거_L/GREY",
+    "catalog_size": "XL",
+    "catalog_method": "name_option",
+    "stock_name": "ICE LITE 카고 조거_L/GREY_XL",
+    "stock_barcode": "PB1PLM04LGR00XL",
+    "stock_match_exact": true
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "신규 결제 배송비 (상품 배분 제외)",
+    "color": "",
+    "size": "",
+    "qty": 0,
+    "gross": 0,
+    "payment": 3000,
+    "orders": 0,
+    "source_type": "정산조정",
+    "match_status": "비상품",
+    "match_sku": "",
+    "standard_name": "신규 결제 배송비 (상품 배분 제외)",
+    "received_qty": 0,
+    "stock_qty": 0,
+    "avg_unit": 0,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-11-30",
+        "qty": 0,
+        "gross": 0,
+        "payment": 3000,
+        "orders": 0
+      }
+    ],
+    "source_order": "20261130-0000095",
+    "source_note": "일별 매출 배송비 3000원. 상품 금액과 분리.",
+    "catalog_status": "adjustment"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "ESSENTIAL HEAT 올인원 러닝탑",
+    "color": "",
+    "size": "XL",
+    "qty": -1,
+    "gross": -109000,
+    "payment": -82200,
+    "orders": 0,
+    "source_type": "상품",
+    "match_status": "검토필요",
+    "match_sku": "PE4OAM01BLK00XL",
+    "standard_name": "ESSENTIAL HEAT 올인원 러닝탑 XL",
+    "received_qty": 0,
+    "stock_qty": 109,
+    "avg_unit": 82200,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-11-30",
+        "qty": -1,
+        "gross": -109000,
+        "payment": -82200,
+        "orders": 0
+      }
+    ],
+    "source_order": "20261120-0000031",
+    "source_order_item": "20261120-0000031-01",
+    "source_note": "환불완료일 2026-11-30 확인. 과거 주문 환불을 원주문일에 소급하지 않음.",
+    "catalog_status": "matched",
+    "catalog_key": "code:SKU0000200346",
+    "catalog_name": "ESSENTIAL HEAT 올인원 러닝탑 XL",
+    "catalog_keys": [
+      "code:SKU0000200346"
+    ],
+    "catalog_product": "ESSENTIAL HEAT 올인원 러닝탑",
+    "catalog_size": "XL",
+    "catalog_method": "name_option",
+    "stock_name": "ESSENTIAL HEAT 올인원 러닝탑 XL",
+    "stock_barcode": "PE4OAM01BLK00XL",
+    "stock_match_exact": true
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "[SET] 퀵드라이 우먼즈 베이직 티셔츠 + 우먼즈 멀티포켓쇼츠",
+    "color": "상의 블랙 / 하의 블랙",
+    "size": "상의 L / 하의 M",
+    "qty": -1,
+    "gross": -122000,
+    "payment": -69000,
+    "orders": 0,
+    "source_type": "상품",
+    "match_status": "검토필요",
+    "match_sku": "",
+    "standard_name": "[SET] 퀵드라이 우먼즈 베이직 티셔츠 + 우먼즈 멀티포켓쇼츠 상의 블랙 / 하의 블랙 상의 L / 하의 M",
+    "received_qty": 0,
+    "stock_qty": 0,
+    "avg_unit": 69000,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-11-30",
+        "qty": -1,
+        "gross": -122000,
+        "payment": -69000,
+        "orders": 0
+      }
+    ],
+    "source_order": "20261120-0000015",
+    "source_order_item": "20261120-0000015-05",
+    "source_note": "환불완료일 2026-11-30 확인. 과거 주문 환불을 원주문일에 소급하지 않음.",
+    "catalog_component_plan": [
+      {
+        "date": "2026-11-30",
+        "components": [
+          {
+            "name": "퀵드라이 우먼즈 베이직 티셔츠",
+            "color": "BLACK",
+            "size": "L",
+            "qty": -1
+          },
+          {
+            "name": "퀵드라이 우먼즈 멀티포켓쇼츠",
+            "color": "BLACK",
+            "size": "M",
+            "qty": -1
+          }
+        ]
+      }
+    ],
+    "catalog_status": "unresolved",
+    "catalog_identity": {
+      "product": "SET퀵드라이우먼즈베이직티셔츠+우먼즈멀티포켓쇼츠",
+      "color": "",
+      "size": "MULTIPLE"
+    },
+    "catalog_reason": "복수 사이즈 원본 확인 필요"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "[4차 리오더] ESSENTIAL HEAT 기모 러닝팬츠",
+    "color": "",
+    "size": "L",
+    "qty": -1,
+    "gross": -79000,
+    "payment": -69000,
+    "orders": 0,
+    "source_type": "상품",
+    "match_status": "검토필요",
+    "match_sku": "PD4PLM01BLK000L",
+    "standard_name": "[4차 리오더] ESSENTIAL HEAT 기모 러닝팬츠 L",
+    "received_qty": 0,
+    "stock_qty": 54,
+    "avg_unit": 69000,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-11-30",
+        "qty": -1,
+        "gross": -79000,
+        "payment": -69000,
+        "orders": 0
+      }
+    ],
+    "source_order": "20261120-0000015",
+    "source_order_item": "20261120-0000015-03",
+    "source_note": "환불완료일 2026-11-30 확인. 과거 주문 환불을 원주문일에 소급하지 않음.",
+    "catalog_status": "matched",
+    "catalog_key": "code:SKU0000008866",
+    "catalog_name": "ESSENTIAL HEAT 기모 러닝팬츠 L",
+    "catalog_keys": [
+      "code:SKU0000008866"
+    ],
+    "catalog_product": "ESSENTIAL HEAT 기모 러닝팬츠",
+    "catalog_size": "L",
+    "catalog_method": "name_option",
+    "stock_name": "ESSENTIAL HEAT 기모 러닝팬츠 L",
+    "stock_barcode": "PD4PLM01BLK000L",
+    "stock_match_exact": true
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "ESSENTIAL HEAT 올인원 러닝탑",
+    "color": "",
+    "size": "L",
+    "qty": -1,
+    "gross": -109000,
+    "payment": -87200,
+    "orders": 0,
+    "source_type": "상품",
+    "match_status": "검토필요",
+    "match_sku": "PE4OAM01BLK000L",
+    "standard_name": "ESSENTIAL HEAT 올인원 러닝탑 L",
+    "received_qty": 0,
+    "stock_qty": 106,
+    "avg_unit": 87200,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-11-30",
+        "qty": -1,
+        "gross": -109000,
+        "payment": -87200,
+        "orders": 0
+      }
+    ],
+    "source_order": "20261120-0000015",
+    "source_order_item": "20261120-0000015-04",
+    "source_note": "환불완료일 2026-11-30 확인. 과거 주문 환불을 원주문일에 소급하지 않음.",
+    "catalog_status": "matched",
+    "catalog_key": "code:SKU0000200345",
+    "catalog_name": "ESSENTIAL HEAT 올인원 러닝탑 L",
+    "catalog_keys": [
+      "code:SKU0000200345"
+    ],
+    "catalog_product": "ESSENTIAL HEAT 올인원 러닝탑",
+    "catalog_size": "L",
+    "catalog_method": "name_option",
+    "stock_name": "ESSENTIAL HEAT 올인원 러닝탑 L",
+    "stock_barcode": "PE4OAM01BLK000L",
+    "stock_match_exact": true
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "타이다잉 러닝삭스 블랙",
+    "color": "블랙",
+    "size": "",
+    "qty": -1,
+    "gross": -14900,
+    "payment": -6000,
+    "orders": 0,
+    "source_type": "상품",
+    "match_status": "검토필요",
+    "match_sku": "PE1AAU01BLK000F",
+    "standard_name": "타이다잉 러닝삭스 블랙 블랙",
+    "received_qty": 0,
+    "stock_qty": 502,
+    "avg_unit": 6000,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-11-30",
+        "qty": -1,
+        "gross": -14900,
+        "payment": -6000,
+        "orders": 0
+      }
+    ],
+    "source_order": "20261120-0000015",
+    "source_order_item": "20261120-0000015-02",
+    "source_note": "환불완료일 2026-11-30 확인. 과거 주문 환불을 원주문일에 소급하지 않음.",
+    "catalog_status": "matched",
+    "catalog_key": "code:SKU0000099811",
+    "catalog_name": "타이다잉 러닝삭스 블랙 단품",
+    "catalog_keys": [
+      "code:SKU0000099811"
+    ],
+    "catalog_product": "타이다잉 러닝삭스 블랙 단품",
+    "catalog_size": "",
+    "catalog_method": "size_free_catalog",
+    "stock_name": "타이다잉 러닝삭스 블랙 단품",
+    "stock_barcode": "PE1AAU01BLK000F",
+    "stock_match_exact": true
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "타이다잉 러닝삭스 블루",
+    "color": "블루",
+    "size": "",
+    "qty": -1,
+    "gross": -14900,
+    "payment": -6000,
+    "orders": 0,
+    "source_type": "상품",
+    "match_status": "검토필요",
+    "match_sku": "PE1AAU01BLU000F",
+    "standard_name": "타이다잉 러닝삭스 블루 블루",
+    "received_qty": 0,
+    "stock_qty": 573,
+    "avg_unit": 6000,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-11-30",
+        "qty": -1,
+        "gross": -14900,
+        "payment": -6000,
+        "orders": 0
+      }
+    ],
+    "source_order": "20261120-0000015",
+    "source_order_item": "20261120-0000015-01",
+    "source_note": "환불완료일 2026-11-30 확인. 과거 주문 환불을 원주문일에 소급하지 않음.",
+    "catalog_status": "matched",
+    "catalog_key": "code:SKU0000099812",
+    "catalog_name": "타이다잉 러닝삭스 블루 단품",
+    "catalog_keys": [
+      "code:SKU0000099812"
+    ],
+    "catalog_product": "타이다잉 러닝삭스 블루 단품",
+    "catalog_size": "",
+    "catalog_method": "size_free_catalog",
+    "stock_name": "타이다잉 러닝삭스 블루 단품",
+    "stock_barcode": "PE1AAU01BLU000F",
+    "stock_match_exact": true
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "반품 주문 쿠폰 환원 조정 (상품 배분 제외)",
+    "color": "",
+    "size": "",
+    "qty": 0,
+    "gross": 0,
+    "payment": 10000,
+    "orders": 0,
+    "source_type": "정산조정",
+    "match_status": "비상품",
+    "match_sku": "",
+    "standard_name": "반품 주문 쿠폰 환원 조정 (상품 배분 제외)",
+    "received_qty": 0,
+    "stock_qty": 0,
+    "avg_unit": 0,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-11-30",
+        "qty": 0,
+        "gross": 0,
+        "payment": 10000,
+        "orders": 0
+      }
+    ],
+    "source_order": "20261120-0000015",
+    "source_note": "환불상세: 221200 = 339800 -102600 -10000 -6000",
+    "catalog_status": "adjustment"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "반품 배송비 별도 공제 (상품 배분 제외)",
+    "color": "",
+    "size": "",
+    "qty": 0,
+    "gross": 0,
+    "payment": 6000,
+    "orders": 0,
+    "source_type": "정산조정",
+    "match_status": "비상품",
+    "match_sku": "",
+    "standard_name": "반품 배송비 별도 공제 (상품 배분 제외)",
+    "received_qty": 0,
+    "stock_qty": 0,
+    "avg_unit": 0,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-11-30",
+        "qty": 0,
+        "gross": 0,
+        "payment": 6000,
+        "orders": 0
+      }
+    ],
+    "source_order": "20261120-0000015",
+    "source_note": "환불상세: 221200 = 339800 -102600 -10000 -6000",
+    "catalog_status": "adjustment"
+  },
+  {
+    "retailer": "29cm",
+    "mall_no": "",
+    "name": "ICE LITE 벌크업 맨투맨",
+    "color": "블랙",
+    "size": "XL",
+    "qty": 1,
+    "gross": 19900,
+    "payment": 16915,
+    "orders": 1,
+    "source_type": "상품",
+    "match_status": "검토필요",
+    "match_sku": "PB1TMM03BLK00XL",
+    "standard_name": "ICE LITE 벌크업 맨투맨 블랙 XL",
+    "received_qty": 0,
+    "stock_qty": 72,
+    "avg_unit": 16915,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "source_order": "ORD20261130-8764027",
+    "source_note": "전체 주문 조회의 11/30 실판매액. 월말 환불 대사는 별도이며 인사이트 수치 사용 안 함.",
+    "daily": [
+      {
+        "date": "2026-11-30",
+        "qty": 1,
+        "gross": 19900,
+        "payment": 16915,
+        "orders": 1
+      }
+    ],
+    "catalog_status": "matched",
+    "catalog_key": "code:S00240",
+    "catalog_name": "ICE LITE 벌크업 맨투맨_BLACK_XL",
+    "catalog_keys": [
+      "code:S00240"
+    ],
+    "catalog_product": "ICE LITE 벌크업 맨투맨_BLACK",
+    "catalog_size": "XL",
+    "catalog_method": "name_option",
+    "stock_name": "ICE LITE 벌크업 맨투맨_BLACK_XL",
+    "stock_barcode": "PB1TMM03BLK00XL",
+    "stock_match_exact": true
   }
 ]
