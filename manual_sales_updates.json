@@ -30839,5 +30839,625 @@
       "29CM 반품AS20261122-4760298, 원주문ORD20261119-0342553의 반품완료일12/2지만 고객환불정보는 환불예정14116원. 완료환불로간주하지 않고 차감·추적하지않음.",
       "기존날짜·재고·다른사용자수정 보존. 인증번호·비밀번호 저장안함."
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "status": "sales_updated",
+    "retailers": [
+      {
+        "retailer": "자사몰",
+        "payment": 950800,
+        "qty": 19,
+        "gross": 1591800,
+        "orders": 12,
+        "qty_verified": true,
+        "items_verified": true,
+        "orders_verified": true,
+        "options_verified": true,
+        "source": "일별 매출, 적립금·예치금·네이버포인트 포함. 결제일12/3, 결제업체 전체 상품목록 및 상품별 할인 상세 대조",
+        "items": [
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 87200,
+            "orders": 1,
+            "option_quantities": null,
+            "source_order": "20261203-0000120",
+            "source_order_item": "20261203-0000120-01"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 87200,
+            "orders": 1,
+            "option_quantities": null,
+            "source_order": "20261203-0000115",
+            "source_order_item": "20261203-0000115-01"
+          },
+          {
+            "name": "퀵드라이 마운틴 세미오버핏 반팔티",
+            "color": "다크그레이",
+            "size": "XL",
+            "qty": 1,
+            "gross": 39800,
+            "payment": 15900,
+            "orders": 1,
+            "option_quantities": null,
+            "source_order": "20261203-0000108",
+            "source_order_item": "20261203-0000108-01"
+          },
+          {
+            "name": "퀵드라이 세미 오버핏 그래픽 티셔츠",
+            "color": "화이트",
+            "size": "XL",
+            "qty": 1,
+            "gross": 39800,
+            "payment": 15900,
+            "orders": 0,
+            "option_quantities": null,
+            "source_order": "20261203-0000108",
+            "source_order_item": "20261203-0000108-02"
+          },
+          {
+            "name": "퀵드라이 세미오버핏 아치로고 티셔츠",
+            "color": "네이비",
+            "size": "XL",
+            "qty": 1,
+            "gross": 39800,
+            "payment": 15900,
+            "orders": 0,
+            "option_quantities": null,
+            "source_order": "20261203-0000108",
+            "source_order_item": "20261203-0000108-03"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "S",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 87200,
+            "orders": 1,
+            "option_quantities": null,
+            "source_order": "20261203-0000091",
+            "source_order_item": "20261203-0000091-01"
+          },
+          {
+            "name": "TECH SWEAT 헤비쭈리 쇼츠",
+            "color": "멜란지그레이",
+            "size": "XL",
+            "qty": 1,
+            "gross": 59000,
+            "payment": 9900,
+            "orders": 1,
+            "option_quantities": null,
+            "source_order": "20261203-0000083",
+            "source_order_item": "20261203-0000083-01"
+          },
+          {
+            "name": "ICE LITE 오버핏 맨투맨",
+            "color": "차콜",
+            "size": "XL",
+            "qty": 1,
+            "gross": 59200,
+            "payment": 11900,
+            "orders": 0,
+            "option_quantities": null,
+            "source_order": "20261203-0000083",
+            "source_order_item": "20261203-0000083-02"
+          },
+          {
+            "name": "퀵드라이 세미오버핏 백로고 티셔츠",
+            "color": "블랙",
+            "size": "3XL",
+            "qty": 1,
+            "gross": 39800,
+            "payment": 15900,
+            "orders": 1,
+            "option_quantities": null,
+            "source_order": "20261203-0000077",
+            "source_order_item": "20261203-0000077-01"
+          },
+          {
+            "name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+            "color": "딥차콜",
+            "size": "상의 2XL 하의 XL",
+            "qty": 1,
+            "gross": 174000,
+            "payment": 52900,
+            "orders": 0,
+            "option_quantities": null,
+            "source_order": "20261203-0000077",
+            "source_order_item": "20261203-0000077-02"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 87200,
+            "orders": 1,
+            "option_quantities": null,
+            "source_order": "20261203-0000069",
+            "source_order_item": "20261203-0000069-01"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "M",
+            "qty": 2,
+            "gross": 218000,
+            "payment": 174400,
+            "orders": 1,
+            "option_quantities": null,
+            "source_order": "20261203-0000051",
+            "source_order_item": "20261203-0000051-01"
+          },
+          {
+            "name": "퀵드라이 마운틴 세미오버핏 반팔티",
+            "color": "라이트그레이",
+            "size": "L",
+            "qty": 1,
+            "gross": 39800,
+            "payment": 15900,
+            "orders": 1,
+            "option_quantities": null,
+            "source_order": "20261203-0000044",
+            "source_order_item": "20261203-0000044-01"
+          },
+          {
+            "name": "ICE LITE 세미오버핏 맨투맨",
+            "color": "블랙",
+            "size": "L",
+            "qty": 2,
+            "gross": 119600,
+            "payment": 23800,
+            "orders": 0,
+            "option_quantities": null,
+            "source_order": "20261203-0000044",
+            "source_order_item": "20261203-0000044-02"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 87200,
+            "orders": 1,
+            "option_quantities": null,
+            "source_order": "20261203-0000034",
+            "source_order_item": "20261203-0000034-01"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 87200,
+            "orders": 1,
+            "option_quantities": null,
+            "source_order": "20261203-0000029",
+            "source_order_item": "20261203-0000029-01"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 87200,
+            "orders": 1,
+            "option_quantities": null,
+            "source_order": "20261203-0000015",
+            "source_order_item": "20261203-0000015-01"
+          },
+          {
+            "name": "신규 결제 배송비 (상품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 0,
+            "payment": 9000,
+            "orders": 0,
+            "option_quantities": null,
+            "source_order": null,
+            "source_order_item": null
+          },
+          {
+            "name": "주문 쿠폰 (상품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 0,
+            "payment": -21000,
+            "orders": 0,
+            "option_quantities": null,
+            "source_order": null,
+            "source_order_item": null
+          }
+        ]
+      },
+      {
+        "retailer": "무신사",
+        "payment": 326270,
+        "qty": 9,
+        "gross": 0,
+        "orders": 5,
+        "qty_verified": true,
+        "items_verified": true,
+        "orders_verified": false,
+        "options_verified": false,
+        "source": "상품별 매출통계 결제완료 과세 열",
+        "items": [
+          {
+            "name": "ESSENTIAL HEAT 소프트 기모 맨투맨",
+            "color": "블랙",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 58110,
+            "orders": 1,
+            "option_quantities": [
+              {
+                "color": "블랙",
+                "size": "XL",
+                "qty": 1
+              }
+            ],
+            "source_order": null,
+            "source_order_item": null
+          },
+          {
+            "name": "[플래니트X박영감] 빈티지 세미크롭 스웻셔츠 멜란지그레이",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 0,
+            "payment": 54930,
+            "orders": 1,
+            "option_quantities": [
+              {
+                "color": "",
+                "size": "M",
+                "qty": 1
+              }
+            ],
+            "source_order": null,
+            "source_order_item": null
+          },
+          {
+            "name": "퀵드라이 투인원 러닝쇼츠 그레이",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 0,
+            "payment": 44060,
+            "orders": 1,
+            "option_quantities": [
+              {
+                "color": "",
+                "size": "M",
+                "qty": 1
+              }
+            ],
+            "source_order": null,
+            "source_order_item": null
+          },
+          {
+            "name": "[헤비쮸리] TECH SWEAT 세미오버핏 맨투맨",
+            "color": "블랙",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 39110,
+            "orders": 0,
+            "option_quantities": [
+              {
+                "color": "블랙",
+                "size": "2XL",
+                "qty": 1
+              }
+            ],
+            "source_order": null,
+            "source_order_item": null
+          },
+          {
+            "name": "TECH SWEAT 벌크업 후디 아노락 옵션 합산 순매출 (옵션별 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 0,
+            "payment": 30080,
+            "orders": 0,
+            "option_quantities": null,
+            "source_order": null,
+            "source_order_item": null
+          },
+          {
+            "name": "TECH SWEAT 벌크업 후디 아노락 통계 순수량 조정 (옵션 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "option_quantities": null,
+            "source_order": null,
+            "source_order_item": null
+          },
+          {
+            "name": "ICE LITE 오버핏 맨투맨",
+            "color": "차콜",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 29900,
+            "orders": 0,
+            "option_quantities": [
+              {
+                "color": "차콜",
+                "size": "2XL",
+                "qty": 1
+              }
+            ],
+            "source_order": null,
+            "source_order_item": null
+          },
+          {
+            "name": "ICE LITE 벌크업 맨투맨",
+            "color": "블랙",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 29900,
+            "orders": 0,
+            "option_quantities": [
+              {
+                "color": "블랙",
+                "size": "XL",
+                "qty": 1
+              }
+            ],
+            "source_order": null,
+            "source_order_item": null
+          },
+          {
+            "name": "퀵드라이 피그먼트 세미오버핏 반팔티",
+            "color": "챠콜",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 22830,
+            "orders": 1,
+            "option_quantities": [
+              {
+                "color": "챠콜",
+                "size": "XL",
+                "qty": 1
+              }
+            ],
+            "source_order": null,
+            "source_order_item": null
+          },
+          {
+            "name": "ICE LITE 세미오버핏 맨투맨 옵션 합산 순매출 (옵션별 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 0,
+            "payment": 17740,
+            "orders": 0,
+            "option_quantities": null,
+            "source_order": null,
+            "source_order_item": null
+          },
+          {
+            "name": "ICE LITE 세미오버핏 맨투맨 통계 순수량 조정 (옵션 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "option_quantities": null,
+            "source_order": null,
+            "source_order_item": null
+          },
+          {
+            "name": "[헤비쮸리] TECH SWEAT 피그먼트 빈티지 조거팬츠 (베이직) 옵션 합산 순매출 (옵션별 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 0,
+            "payment": -390,
+            "orders": 1,
+            "option_quantities": null,
+            "source_order": null,
+            "source_order_item": null
+          },
+          {
+            "name": "[헤비쮸리] TECH SWEAT 피그먼트 빈티지 조거팬츠 (베이직)",
+            "color": "빈티지차콜",
+            "size": "L",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "option_quantities": null,
+            "source_order": null,
+            "source_order_item": null
+          },
+          {
+            "name": "[헤비쮸리] TECH SWEAT 피그먼트 빈티지 조거팬츠 (베이직) 통계 순수량 조정 (옵션 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": -1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "option_quantities": null,
+            "source_order": null,
+            "source_order_item": null
+          }
+        ]
+      },
+      {
+        "retailer": "29cm",
+        "payment": 16915,
+        "qty": 1,
+        "gross": 19900,
+        "orders": 1,
+        "qty_verified": true,
+        "items_verified": true,
+        "orders_verified": true,
+        "options_verified": true,
+        "source": "전체 주문 조회 2026-12-03~2026-12-03",
+        "items": [
+          {
+            "name": "KINTERRA 숄더-업 탱크",
+            "color": "블랙",
+            "size": "3XL",
+            "qty": 1,
+            "gross": 19900,
+            "payment": 16915,
+            "orders": 1,
+            "option_quantities": null,
+            "source_order": "ORD20261203-0078407",
+            "source_order_item": null
+          }
+        ]
+      },
+      {
+        "retailer": "ABC마트",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "qty_verified": true,
+        "items_verified": true,
+        "orders_verified": true,
+        "options_verified": true,
+        "source": "업체 주문 배송관리 12/3 전체상태 검색 0/0. 업체클레임관리 12/3 검색도 조회된 데이터가 없습니다.",
+        "items": []
+      },
+      {
+        "retailer": "4XR",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "qty_verified": true,
+        "items_verified": true,
+        "orders_verified": true,
+        "options_verified": true,
+        "source": "대표님 2026-12-04 최종 확인: 매출 없음. 인증 및 재조회 중지, 배포 승인.",
+        "items": []
+      },
+      {
+        "retailer": "애슬러",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "qty_verified": true,
+        "items_verified": true,
+        "orders_verified": true,
+        "options_verified": true,
+        "source": "주문관리12/3~12/3 검색0건. 반품관리 최신 승인11/3,12/3완료건없음.",
+        "items": []
+      },
+      {
+        "retailer": "롯데온",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "qty_verified": true,
+        "items_verified": true,
+        "orders_verified": true,
+        "options_verified": true,
+        "source": "대표님 2026-12-04 확인: 주문 없음. 통합주문조회12/2~12/4 전체조건에서도 총0건 표시.",
+        "items": []
+      },
+      {
+        "retailer": "러너블",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "qty_verified": true,
+        "items_verified": true,
+        "orders_verified": true,
+        "options_verified": true,
+        "source": "대표님 2026-12-04 확인: 주문 없음. 추가조회하지않음.",
+        "items": []
+      },
+      {
+        "retailer": "글로리어스워커",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "qty_verified": true,
+        "items_verified": true,
+        "orders_verified": true,
+        "options_verified": true,
+        "source": "대표님 2026-12-04 확인: 12/3주문 없음. 추가조회하지않음.",
+        "items": []
+      }
+    ],
+    "excluded_retailers": [],
+    "pending_details": [
+      {
+        "retailer": "무신사",
+        "reason": "과세통계 순수량9개와 당일 주문8개 차이. 확인된 주문옵션 보존, 미확인 옵션 임의배분 제외",
+        "styles": [
+          "PB1OAM01",
+          "PC2TMM01",
+          "PB4PLM02"
+        ]
+      }
+    ],
+    "refund_review_status": "month_end_data_pending",
+    "quantity_reconciliation_adjustments": [
+      {
+        "style": "PB1OAM01",
+        "name": "TECH SWEAT 벌크업 후디 아노락",
+        "paid_qty": 0,
+        "net_qty": 1,
+        "unallocated_qty": 1
+      },
+      {
+        "style": "PC2TMM01",
+        "name": "ICE LITE 세미오버핏 맨투맨",
+        "paid_qty": 0,
+        "net_qty": 1,
+        "unallocated_qty": 1
+      },
+      {
+        "style": "PB4PLM02",
+        "name": "[헤비쮸리] TECH SWEAT 피그먼트 빈티지 조거팬츠 (베이직)",
+        "paid_qty": 1,
+        "net_qty": 0,
+        "unallocated_qty": -1
+      }
+    ],
+    "gross_verified": false,
+    "notes": [
+      "9채널 매출 확인. 자사몰950800+무신사326270+29CM16915=1293985.",
+      "자사몰12주문17품목행19개. 세트단품20개. 상품1591800-상품할인629000+배송9000-주문쿠폰21000=950800, 일별환불0.",
+      "29CM 반품완료12/3 AS20261125-5514528은 고객환불81600원 환불예정 상태로 미차감. 완료건만 반영하며 추가추적하지 않음.",
+      "무신사 통계확정 순매출과 주문확인 옵션을 분리 보존. 당일 주문에 없는 상품 옵션 및 환불 옵션을 추정하지 않음.",
+      "기존날짜·재고·사용자수정 보존. 인증정보 저장하지 않음."
+    ]
   }
 ]
