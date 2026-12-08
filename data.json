@@ -182484,470 +182484,375 @@
     "catalog_reason": "원본 색상 미기재"
   },
   {
-    "retailer": "자사몰",
-    "mall_no": "",
-    "name": "ESSENTIAL HEAT 올인원 러닝탑 X 명코치",
-    "standard_name": "ESSENTIAL HEAT 올인원 러닝탑 X 명코치 L",
-    "color": "",
-    "size": "L",
-    "match_sku": "",
-    "stock_qty": 0,
-    "received_qty": 0,
-    "avg_unit": 0,
-    "source_type": "상품",
-    "match_status": "검토필요",
-    "items_verified": true,
-    "options_verified": true,
-    "qty": 1,
-    "payment": 77300,
-    "gross": 109000,
-    "orders": 1,
-    "daily": [
-      {
-        "date": "2026-11-23",
-        "qty": 1,
-        "payment": 77300,
-        "gross": 109000,
-        "orders": 1
-      }
-    ],
-    "source_item_id": "20261123-0000032-01",
-    "order_ids": [
-      "20261123-0000032"
-    ],
-    "qty_verified": true,
-    "source_note": "Cafe24 전체 주문 조회 > 품목주문별, 결제일 기준. 필터 초기화 후 원본 옵션 확인. 교환 추가품목 제외.",
-    "stock_name": "",
-    "stock_barcode": "",
-    "stock_match_exact": false,
-    "catalog_status": "unresolved",
-    "catalog_reason": "원본 색상 미기재"
-  },
+  "retailer": "자사몰",
+  "mall_no": "",
+  "name": "ESSENTIAL HEAT 올인원 러닝탑 X 명코치",
+  "standard_name": "ESSENTIAL HEAT 올인원 러닝탑 X 명코치 L",
+  "color": "",
+  "size": "L",
+  "match_sku": "",
+  "stock_qty": 0,
+  "received_qty": 0,
+  "avg_unit": 76300,
+  "source_type": "상품",
+  "match_status": "검토필요",
+  "items_verified": true,
+  "options_verified": true,
+  "qty": 1,
+  "payment": 76300,
+  "gross": 109000,
+  "orders": 1,
+  "daily": [
+    {
+      "date": "2026-11-23",
+      "qty": 1,
+      "payment": 76300,
+      "gross": 109000,
+      "orders": 1
+    }
+  ],
+  "source_item_id": "20261123-0000032-01",
+  "order_ids": [
+    "20261123-0000032"
+  ],
+  "qty_verified": true,
+  "source_note": "Cafe24 전체 주문 조회 > 품목주문별, 결제일 기준. 필터 초기화 후 원본 옵션 확인. 교환 추가품목 제외. 2026-12-08 주문상세 최초/상품별 할인 원본으로 상품별 결제액 확정. 배송비와 주문쿠폰은 분리.",
+  "stock_name": "",
+  "stock_barcode": "",
+  "stock_match_exact": false,
+  "catalog_status": "unresolved",
+  "catalog_reason": "원본 색상 미기재",
+  "payment_verified": true
+},
   {
-    "retailer": "자사몰",
-    "mall_no": "",
-    "name": "QUICKDRY 러닝 롱슬리브 블랙",
-    "standard_name": "QUICKDRY 러닝 롱슬리브 블랙 M",
-    "color": "",
-    "size": "M",
-    "match_sku": "PD4TLM01BLK000M",
-    "stock_qty": 61,
-    "received_qty": 0,
-    "avg_unit": 0,
-    "source_type": "상품",
-    "match_status": "검토필요",
-    "items_verified": true,
-    "options_verified": true,
-    "qty": 1,
-    "payment": 0,
-    "gross": 59000,
-    "orders": 1,
-    "daily": [
-      {
-        "date": "2026-11-23",
-        "qty": 1,
-        "payment": 0,
-        "gross": 59000,
-        "orders": 1
-      }
-    ],
-    "source_item_id": "20261123-0000026-01",
-    "order_ids": [
-      "20261123-0000026"
-    ],
-    "qty_verified": true,
-    "source_note": "Cafe24 전체 주문 조회 > 품목주문별, 결제일 기준. 필터 초기화 후 원본 옵션 확인. 교환 추가품목 제외.",
-    "stock_name": "QUICKDRY 러닝 롱슬리브 블랙 M",
-    "stock_barcode": "PD4TLM01BLK000M",
-    "stock_match_exact": true,
-    "catalog_status": "matched",
-    "catalog_key": "code:SKU0000008849",
-    "catalog_name": "QUICKDRY 러닝 롱슬리브 블랙 M",
-    "catalog_keys": [
-      "code:SKU0000008849"
-    ],
-    "catalog_product": "QUICKDRY 러닝 롱슬리브 블랙",
-    "catalog_size": "M",
-    "catalog_method": "name_option"
-  },
+  "retailer": "자사몰",
+  "mall_no": "",
+  "name": "QUICKDRY 러닝 롱슬리브 블랙",
+  "standard_name": "QUICKDRY 러닝 롱슬리브 블랙 M",
+  "color": "",
+  "size": "M",
+  "match_sku": "PD4TLM01BLK000M",
+  "stock_qty": 61,
+  "received_qty": 0,
+  "avg_unit": 39000,
+  "source_type": "상품",
+  "match_status": "검토필요",
+  "items_verified": true,
+  "options_verified": true,
+  "qty": 1,
+  "payment": 39000,
+  "gross": 59000,
+  "orders": 1,
+  "daily": [
+    {
+      "date": "2026-11-23",
+      "qty": 1,
+      "payment": 39000,
+      "gross": 59000,
+      "orders": 1
+    }
+  ],
+  "source_item_id": "20261123-0000026-01",
+  "order_ids": [
+    "20261123-0000026"
+  ],
+  "qty_verified": true,
+  "source_note": "Cafe24 전체 주문 조회 > 품목주문별, 결제일 기준. 필터 초기화 후 원본 옵션 확인. 교환 추가품목 제외. 2026-12-08 주문상세 최초/상품별 할인 원본으로 상품별 결제액 확정. 배송비와 주문쿠폰은 분리.",
+  "stock_name": "QUICKDRY 러닝 롱슬리브 블랙 M",
+  "stock_barcode": "PD4TLM01BLK000M",
+  "stock_match_exact": true,
+  "catalog_status": "matched",
+  "catalog_key": "code:SKU0000008849",
+  "catalog_name": "QUICKDRY 러닝 롱슬리브 블랙 M",
+  "catalog_keys": [
+    "code:SKU0000008849"
+  ],
+  "catalog_product": "QUICKDRY 러닝 롱슬리브 블랙",
+  "catalog_size": "M",
+  "catalog_method": "name_option",
+  "payment_verified": true
+},
   {
-    "retailer": "자사몰",
-    "mall_no": "",
-    "name": "PENTAFLEX 러닝 레깅스",
-    "standard_name": "PENTAFLEX 러닝 레깅스 M",
-    "color": "",
-    "size": "M",
-    "match_sku": "PD4PGM01BLK000M",
-    "stock_qty": 46,
-    "received_qty": 0,
-    "avg_unit": 0,
-    "source_type": "상품",
-    "match_status": "검토필요",
-    "items_verified": true,
-    "options_verified": true,
-    "qty": 1,
-    "payment": 0,
-    "gross": 69000,
-    "orders": 0,
-    "daily": [
-      {
-        "date": "2026-11-23",
-        "qty": 1,
-        "payment": 0,
-        "gross": 69000,
-        "orders": 0
-      }
-    ],
-    "source_item_id": "20261123-0000026-02",
-    "order_ids": [
-      "20261123-0000026"
-    ],
-    "qty_verified": true,
-    "source_note": "Cafe24 전체 주문 조회 > 품목주문별, 결제일 기준. 필터 초기화 후 원본 옵션 확인. 교환 추가품목 제외.",
-    "stock_name": "PENTAFLEX 러닝 레깅스 M",
-    "stock_barcode": "PD4PGM01BLK000M",
-    "stock_match_exact": true,
-    "catalog_status": "matched",
-    "catalog_key": "code:SKU0000008857",
-    "catalog_name": "PENTAFLEX 러닝 레깅스 M",
-    "catalog_keys": [
-      "code:SKU0000008857"
-    ],
-    "catalog_product": "PENTAFLEX 러닝 레깅스",
-    "catalog_size": "M",
-    "catalog_method": "name_option"
-  },
+  "retailer": "자사몰",
+  "mall_no": "",
+  "name": "PENTAFLEX 러닝 레깅스",
+  "standard_name": "PENTAFLEX 러닝 레깅스 M",
+  "color": "",
+  "size": "M",
+  "match_sku": "PD4PGM01BLK000M",
+  "stock_qty": 46,
+  "received_qty": 0,
+  "avg_unit": 29900,
+  "source_type": "상품",
+  "match_status": "검토필요",
+  "items_verified": true,
+  "options_verified": true,
+  "qty": 1,
+  "payment": 29900,
+  "gross": 69000,
+  "orders": 0,
+  "daily": [
+    {
+      "date": "2026-11-23",
+      "qty": 1,
+      "payment": 29900,
+      "gross": 69000,
+      "orders": 0
+    }
+  ],
+  "source_item_id": "20261123-0000026-02",
+  "order_ids": [
+    "20261123-0000026"
+  ],
+  "qty_verified": true,
+  "source_note": "Cafe24 전체 주문 조회 > 품목주문별, 결제일 기준. 필터 초기화 후 원본 옵션 확인. 교환 추가품목 제외. 2026-12-08 주문상세 최초/상품별 할인 원본으로 상품별 결제액 확정. 배송비와 주문쿠폰은 분리.",
+  "stock_name": "PENTAFLEX 러닝 레깅스 M",
+  "stock_barcode": "PD4PGM01BLK000M",
+  "stock_match_exact": true,
+  "catalog_status": "matched",
+  "catalog_key": "code:SKU0000008857",
+  "catalog_name": "PENTAFLEX 러닝 레깅스 M",
+  "catalog_keys": [
+    "code:SKU0000008857"
+  ],
+  "catalog_product": "PENTAFLEX 러닝 레깅스",
+  "catalog_size": "M",
+  "catalog_method": "name_option",
+  "payment_verified": true
+},
   {
-    "retailer": "자사몰",
-    "mall_no": "",
-    "name": "타이다잉 러닝삭스 블랙",
-    "standard_name": "타이다잉 러닝삭스 블랙",
-    "color": "",
-    "size": "",
-    "match_sku": "PE1AAU01BLK000F",
-    "stock_qty": 502,
-    "received_qty": 0,
-    "avg_unit": 0,
-    "source_type": "상품",
-    "match_status": "검토필요",
-    "items_verified": true,
-    "options_verified": true,
-    "qty": 1,
-    "payment": 0,
-    "gross": 14900,
-    "orders": 0,
-    "daily": [
-      {
-        "date": "2026-11-23",
-        "qty": 1,
-        "payment": 0,
-        "gross": 14900,
-        "orders": 0
-      }
-    ],
-    "source_item_id": "20261123-0000026-03",
-    "order_ids": [
-      "20261123-0000026"
-    ],
-    "qty_verified": true,
-    "source_note": "Cafe24 전체 주문 조회 > 품목주문별, 결제일 기준. 필터 초기화 후 원본 옵션 확인. 교환 추가품목 제외.",
-    "stock_name": "타이다잉 러닝삭스 블랙 단품",
-    "stock_barcode": "PE1AAU01BLK000F",
-    "stock_match_exact": true,
-    "catalog_status": "matched",
-    "catalog_key": "code:SKU0000099811",
-    "catalog_name": "타이다잉 러닝삭스 블랙 단품",
-    "catalog_keys": [
-      "code:SKU0000099811"
-    ],
-    "catalog_product": "타이다잉 러닝삭스 블랙 단품",
-    "catalog_size": "",
-    "catalog_method": "size_free_catalog"
-  },
+  "retailer": "자사몰",
+  "mall_no": "",
+  "name": "타이다잉 러닝삭스 블랙",
+  "standard_name": "타이다잉 러닝삭스 블랙",
+  "color": "",
+  "size": "",
+  "match_sku": "PE1AAU01BLK000F",
+  "stock_qty": 502,
+  "received_qty": 0,
+  "avg_unit": 6000,
+  "source_type": "상품",
+  "match_status": "검토필요",
+  "items_verified": true,
+  "options_verified": true,
+  "qty": 1,
+  "payment": 6000,
+  "gross": 14900,
+  "orders": 0,
+  "daily": [
+    {
+      "date": "2026-11-23",
+      "qty": 1,
+      "payment": 6000,
+      "gross": 14900,
+      "orders": 0
+    }
+  ],
+  "source_item_id": "20261123-0000026-03",
+  "order_ids": [
+    "20261123-0000026"
+  ],
+  "qty_verified": true,
+  "source_note": "Cafe24 전체 주문 조회 > 품목주문별, 결제일 기준. 필터 초기화 후 원본 옵션 확인. 교환 추가품목 제외. 2026-12-08 주문상세 최초/상품별 할인 원본으로 상품별 결제액 확정. 배송비와 주문쿠폰은 분리.",
+  "stock_name": "타이다잉 러닝삭스 블랙 단품",
+  "stock_barcode": "PE1AAU01BLK000F",
+  "stock_match_exact": true,
+  "catalog_status": "matched",
+  "catalog_key": "code:SKU0000099811",
+  "catalog_name": "타이다잉 러닝삭스 블랙 단품",
+  "catalog_keys": [
+    "code:SKU0000099811"
+  ],
+  "catalog_product": "타이다잉 러닝삭스 블랙 단품",
+  "catalog_size": "",
+  "catalog_method": "size_free_catalog",
+  "payment_verified": true
+},
   {
-    "retailer": "자사몰",
-    "mall_no": "",
-    "name": "[4차 리오더] ESSENTIAL HEAT 기모 러닝팬츠",
-    "standard_name": "[4차 리오더] ESSENTIAL HEAT 기모 러닝팬츠 M",
-    "color": "",
-    "size": "M",
-    "match_sku": "PD4PLM01BLK000M",
-    "stock_qty": 53,
-    "received_qty": 0,
-    "avg_unit": 0,
-    "source_type": "상품",
-    "match_status": "검토필요",
-    "items_verified": true,
-    "options_verified": true,
-    "qty": 1,
-    "payment": 0,
-    "gross": 79000,
-    "orders": 0,
-    "daily": [
-      {
-        "date": "2026-11-23",
-        "qty": 1,
-        "payment": 0,
-        "gross": 79000,
-        "orders": 0
-      }
-    ],
-    "source_item_id": "20261123-0000026-04",
-    "order_ids": [
-      "20261123-0000026"
-    ],
-    "qty_verified": true,
-    "source_note": "Cafe24 전체 주문 조회 > 품목주문별, 결제일 기준. 필터 초기화 후 원본 옵션 확인. 교환 추가품목 제외.",
-    "stock_name": "ESSENTIAL HEAT 기모 러닝팬츠 M",
-    "stock_barcode": "PD4PLM01BLK000M",
-    "stock_match_exact": true,
-    "catalog_status": "matched",
-    "catalog_key": "code:SKU0000008865",
-    "catalog_name": "ESSENTIAL HEAT 기모 러닝팬츠 M",
-    "catalog_keys": [
-      "code:SKU0000008865"
-    ],
-    "catalog_product": "ESSENTIAL HEAT 기모 러닝팬츠",
-    "catalog_size": "M",
-    "catalog_method": "name_option"
-  },
+  "retailer": "자사몰",
+  "mall_no": "",
+  "name": "[4차 리오더] ESSENTIAL HEAT 기모 러닝팬츠",
+  "standard_name": "[4차 리오더] ESSENTIAL HEAT 기모 러닝팬츠 M",
+  "color": "",
+  "size": "M",
+  "match_sku": "PD4PLM01BLK000M",
+  "stock_qty": 53,
+  "received_qty": 0,
+  "avg_unit": 69000,
+  "source_type": "상품",
+  "match_status": "검토필요",
+  "items_verified": true,
+  "options_verified": true,
+  "qty": 1,
+  "payment": 69000,
+  "gross": 79000,
+  "orders": 0,
+  "daily": [
+    {
+      "date": "2026-11-23",
+      "qty": 1,
+      "payment": 69000,
+      "gross": 79000,
+      "orders": 0
+    }
+  ],
+  "source_item_id": "20261123-0000026-04",
+  "order_ids": [
+    "20261123-0000026"
+  ],
+  "qty_verified": true,
+  "source_note": "Cafe24 전체 주문 조회 > 품목주문별, 결제일 기준. 필터 초기화 후 원본 옵션 확인. 교환 추가품목 제외. 2026-12-08 주문상세 최초/상품별 할인 원본으로 상품별 결제액 확정. 배송비와 주문쿠폰은 분리.",
+  "stock_name": "ESSENTIAL HEAT 기모 러닝팬츠 M",
+  "stock_barcode": "PD4PLM01BLK000M",
+  "stock_match_exact": true,
+  "catalog_status": "matched",
+  "catalog_key": "code:SKU0000008865",
+  "catalog_name": "ESSENTIAL HEAT 기모 러닝팬츠 M",
+  "catalog_keys": [
+    "code:SKU0000008865"
+  ],
+  "catalog_product": "ESSENTIAL HEAT 기모 러닝팬츠",
+  "catalog_size": "M",
+  "catalog_method": "name_option",
+  "payment_verified": true
+},
   {
-    "retailer": "자사몰",
-    "mall_no": "",
-    "name": "ESSENTIAL HEAT 올인원 러닝탑",
-    "standard_name": "ESSENTIAL HEAT 올인원 러닝탑 M",
-    "color": "",
-    "size": "M",
-    "match_sku": "PE4OAM01BLK000M",
-    "stock_qty": 88,
-    "received_qty": 0,
-    "avg_unit": 0,
-    "source_type": "상품",
-    "match_status": "검토필요",
-    "items_verified": true,
-    "options_verified": true,
-    "qty": 1,
-    "payment": 0,
-    "gross": 109000,
-    "orders": 0,
-    "daily": [
-      {
-        "date": "2026-11-23",
-        "qty": 1,
-        "payment": 0,
-        "gross": 109000,
-        "orders": 0
-      }
-    ],
-    "source_item_id": "20261123-0000026-05",
-    "order_ids": [
-      "20261123-0000026"
-    ],
-    "qty_verified": true,
-    "source_note": "Cafe24 전체 주문 조회 > 품목주문별, 결제일 기준. 필터 초기화 후 원본 옵션 확인. 교환 추가품목 제외.",
-    "stock_name": "ESSENTIAL HEAT 올인원 러닝탑 M",
-    "stock_barcode": "PE4OAM01BLK000M",
-    "stock_match_exact": true,
-    "catalog_status": "matched",
-    "catalog_key": "code:SKU0000200344",
-    "catalog_name": "ESSENTIAL HEAT 올인원 러닝탑 M",
-    "catalog_keys": [
-      "code:SKU0000200344"
-    ],
-    "catalog_product": "ESSENTIAL HEAT 올인원 러닝탑",
-    "catalog_size": "M",
-    "catalog_method": "name_option"
-  },
+  "retailer": "자사몰",
+  "mall_no": "",
+  "name": "ESSENTIAL HEAT 올인원 러닝탑",
+  "standard_name": "ESSENTIAL HEAT 올인원 러닝탑 M",
+  "color": "",
+  "size": "M",
+  "match_sku": "PE4OAM01BLK000M",
+  "stock_qty": 88,
+  "received_qty": 0,
+  "avg_unit": 87200,
+  "source_type": "상품",
+  "match_status": "검토필요",
+  "items_verified": true,
+  "options_verified": true,
+  "qty": 1,
+  "payment": 87200,
+  "gross": 109000,
+  "orders": 0,
+  "daily": [
+    {
+      "date": "2026-11-23",
+      "qty": 1,
+      "payment": 87200,
+      "gross": 109000,
+      "orders": 0
+    }
+  ],
+  "source_item_id": "20261123-0000026-05",
+  "order_ids": [
+    "20261123-0000026"
+  ],
+  "qty_verified": true,
+  "source_note": "Cafe24 전체 주문 조회 > 품목주문별, 결제일 기준. 필터 초기화 후 원본 옵션 확인. 교환 추가품목 제외. 2026-12-08 주문상세 최초/상품별 할인 원본으로 상품별 결제액 확정. 배송비와 주문쿠폰은 분리.",
+  "stock_name": "ESSENTIAL HEAT 올인원 러닝탑 M",
+  "stock_barcode": "PE4OAM01BLK000M",
+  "stock_match_exact": true,
+  "catalog_status": "matched",
+  "catalog_key": "code:SKU0000200344",
+  "catalog_name": "ESSENTIAL HEAT 올인원 러닝탑 M",
+  "catalog_keys": [
+    "code:SKU0000200344"
+  ],
+  "catalog_product": "ESSENTIAL HEAT 올인원 러닝탑",
+  "catalog_size": "M",
+  "catalog_method": "name_option",
+  "payment_verified": true
+},
   {
-    "retailer": "자사몰",
-    "mall_no": "",
-    "name": "주문 20261123-0000026 합산 결제액 (상품별 배분 제외)",
-    "standard_name": "주문 20261123-0000026 합산 결제액 (상품별 배분 제외)",
-    "color": "",
-    "size": "",
-    "match_sku": "",
-    "stock_qty": 0,
-    "received_qty": 0,
-    "avg_unit": 0,
-    "source_type": "정산조정",
-    "match_status": "비상품",
-    "items_verified": true,
-    "options_verified": true,
-    "qty": 0,
-    "payment": 221100,
-    "gross": 0,
-    "orders": 0,
-    "daily": [
-      {
-        "date": "2026-11-23",
-        "qty": 0,
-        "payment": 221100,
-        "gross": 0,
-        "orders": 0
-      }
-    ],
-    "qty_verified": true,
-    "stock_name": "",
-    "stock_barcode": "",
-    "stock_match_exact": false,
-    "catalog_status": "adjustment"
-  },
+  "retailer": "자사몰",
+  "mall_no": "",
+  "name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+  "standard_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠 상의 : 빈티지카키 L / 하의 : 빈티지카키 L",
+  "color": "",
+  "size": "상의 : 빈티지카키 L / 하의 : 빈티지카키 L",
+  "match_sku": "",
+  "stock_qty": 0,
+  "received_qty": 0,
+  "avg_unit": 52900,
+  "source_type": "상품",
+  "match_status": "검토필요",
+  "items_verified": true,
+  "options_verified": true,
+  "qty": 1,
+  "payment": 52900,
+  "gross": 174000,
+  "orders": 1,
+  "daily": [
+    {
+      "date": "2026-11-23",
+      "qty": 1,
+      "payment": 52900,
+      "gross": 174000,
+      "orders": 1
+    }
+  ],
+  "source_item_id": "20261123-0000012-01",
+  "order_ids": [
+    "20261123-0000012"
+  ],
+  "qty_verified": true,
+  "source_note": "Cafe24 전체 주문 조회 > 품목주문별, 결제일 기준. 필터 초기화 후 원본 옵션 확인. 교환 추가품목 제외. 2026-12-08 주문상세 최초/상품별 할인 원본으로 상품별 결제액 확정. 배송비와 주문쿠폰은 분리.",
+  "stock_name": "",
+  "stock_barcode": "",
+  "stock_match_exact": false,
+  "catalog_status": "unresolved",
+  "catalog_reason": "세트·팩 구성 확인",
+  "payment_verified": true
+},
   {
-    "retailer": "자사몰",
-    "mall_no": "",
-    "name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
-    "standard_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠 상의 : 빈티지카키 L / 하의 : 빈티지카키 L",
-    "color": "",
-    "size": "상의 : 빈티지카키 L / 하의 : 빈티지카키 L",
-    "match_sku": "",
-    "stock_qty": 0,
-    "received_qty": 0,
-    "avg_unit": 0,
-    "source_type": "상품",
-    "match_status": "검토필요",
-    "items_verified": true,
-    "options_verified": true,
-    "qty": 1,
-    "payment": 0,
-    "gross": 174000,
-    "orders": 1,
-    "daily": [
-      {
-        "date": "2026-11-23",
-        "qty": 1,
-        "payment": 0,
-        "gross": 174000,
-        "orders": 1
-      }
-    ],
-    "source_item_id": "20261123-0000012-01",
-    "order_ids": [
-      "20261123-0000012"
-    ],
-    "qty_verified": true,
-    "source_note": "Cafe24 전체 주문 조회 > 품목주문별, 결제일 기준. 필터 초기화 후 원본 옵션 확인. 교환 추가품목 제외.",
-    "stock_name": "",
-    "stock_barcode": "",
-    "stock_match_exact": false,
-    "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
-  },
-  {
-    "retailer": "자사몰",
-    "mall_no": "",
-    "name": "TECH SWEAT 7인치 카고 반바지",
-    "standard_name": "TECH SWEAT 7인치 카고 반바지 블랙 L",
-    "color": "",
-    "size": "블랙 L",
-    "match_sku": "PB2PSM02BLK000L",
-    "stock_qty": 159,
-    "received_qty": 0,
-    "avg_unit": 0,
-    "source_type": "상품",
-    "match_status": "검토필요",
-    "items_verified": true,
-    "options_verified": true,
-    "qty": 1,
-    "payment": 0,
-    "gross": 57800,
-    "orders": 0,
-    "daily": [
-      {
-        "date": "2026-11-23",
-        "qty": 1,
-        "payment": 0,
-        "gross": 57800,
-        "orders": 0
-      }
-    ],
-    "source_item_id": "20261123-0000012-02",
-    "order_ids": [
-      "20261123-0000012"
-    ],
-    "qty_verified": true,
-    "source_note": "Cafe24 전체 주문 조회 > 품목주문별, 결제일 기준. 필터 초기화 후 원본 옵션 확인. 교환 추가품목 제외.",
-    "stock_name": "TECH SWEAT 7\" 카고 반바지_BLACK_L",
-    "stock_barcode": "PB2PSM02BLK000L",
-    "stock_match_exact": true,
-    "catalog_status": "matched",
-    "catalog_key": "code:S00289",
-    "catalog_name": "TECH SWEAT 7\" 카고 반바지_BLACK_L",
-    "catalog_keys": [
-      "code:S00289"
-    ],
-    "catalog_product": "TECH SWEAT 7\" 카고 반바지_BLACK",
-    "catalog_size": "L",
-    "catalog_method": "name_option"
-  },
-  {
-    "retailer": "자사몰",
-    "mall_no": "",
-    "name": "주문 20261123-0000012 합산 결제액 (상품별 배분 제외)",
-    "standard_name": "주문 20261123-0000012 합산 결제액 (상품별 배분 제외)",
-    "color": "",
-    "size": "",
-    "match_sku": "",
-    "stock_qty": 0,
-    "received_qty": 0,
-    "avg_unit": 0,
-    "source_type": "정산조정",
-    "match_status": "비상품",
-    "items_verified": true,
-    "options_verified": true,
-    "qty": 0,
-    "payment": 65520,
-    "gross": 0,
-    "orders": 0,
-    "daily": [
-      {
-        "date": "2026-11-23",
-        "qty": 0,
-        "payment": 65520,
-        "gross": 0,
-        "orders": 0
-      }
-    ],
-    "qty_verified": true,
-    "stock_name": "",
-    "stock_barcode": "",
-    "stock_match_exact": false,
-    "catalog_status": "adjustment"
-  },
-  {
-    "retailer": "자사몰",
-    "mall_no": "",
-    "name": "일별 결제액 대사 차액 (상품별 배분 제외)",
-    "standard_name": "일별 결제액 대사 차액 (상품별 배분 제외)",
-    "color": "",
-    "size": "",
-    "match_sku": "",
-    "stock_qty": 0,
-    "received_qty": 0,
-    "avg_unit": 0,
-    "source_type": "정산조정",
-    "match_status": "비상품",
-    "items_verified": true,
-    "options_verified": true,
-    "qty": 0,
-    "payment": 12000,
-    "gross": 0,
-    "orders": 0,
-    "daily": [
-      {
-        "date": "2026-11-23",
-        "qty": 0,
-        "payment": 12000,
-        "gross": 0,
-        "orders": 0
-      }
-    ],
-    "qty_verified": true,
-    "source_note": "일별 매출 적립금·예치금·네이버포인트 포함 결제액과 주문목록 표시액 차이. 배송비 등을 상품에 임의 배분하지 않음.",
-    "stock_name": "",
-    "stock_barcode": "",
-    "stock_match_exact": false,
-    "catalog_status": "adjustment"
-  },
+  "retailer": "자사몰",
+  "mall_no": "",
+  "name": "TECH SWEAT 7인치 카고 반바지",
+  "standard_name": "TECH SWEAT 7인치 카고 반바지 블랙 L",
+  "color": "",
+  "size": "블랙 L",
+  "match_sku": "PB2PSM02BLK000L",
+  "stock_qty": 159,
+  "received_qty": 0,
+  "avg_unit": 19900,
+  "source_type": "상품",
+  "match_status": "검토필요",
+  "items_verified": true,
+  "options_verified": true,
+  "qty": 1,
+  "payment": 19900,
+  "gross": 57800,
+  "orders": 0,
+  "daily": [
+    {
+      "date": "2026-11-23",
+      "qty": 1,
+      "payment": 19900,
+      "gross": 57800,
+      "orders": 0
+    }
+  ],
+  "source_item_id": "20261123-0000012-02",
+  "order_ids": [
+    "20261123-0000012"
+  ],
+  "qty_verified": true,
+  "source_note": "Cafe24 전체 주문 조회 > 품목주문별, 결제일 기준. 필터 초기화 후 원본 옵션 확인. 교환 추가품목 제외. 2026-12-08 주문상세 최초/상품별 할인 원본으로 상품별 결제액 확정. 배송비와 주문쿠폰은 분리.",
+  "stock_name": "TECH SWEAT 7\" 카고 반바지_BLACK_L",
+  "stock_barcode": "PB2PSM02BLK000L",
+  "stock_match_exact": true,
+  "catalog_status": "matched",
+  "catalog_key": "code:S00289",
+  "catalog_name": "TECH SWEAT 7\" 카고 반바지_BLACK_L",
+  "catalog_keys": [
+    "code:S00289"
+  ],
+  "catalog_product": "TECH SWEAT 7\" 카고 반바지_BLACK",
+  "catalog_size": "L",
+  "catalog_method": "name_option",
+  "payment_verified": true
+},
   {
     "retailer": "자사몰",
     "mall_no": "",
@@ -184554,227 +184459,197 @@
     "catalog_method": "name_option"
   },
   {
-    "retailer": "자사몰",
-    "mall_no": "",
-    "name": "KINTERRA 벤치프레스 빈티지 그래픽 나시 (블랙)",
-    "standard_name": "KINTERRA 벤치프레스 빈티지 그래픽 나시 (블랙) 블랙 XL",
-    "color": "",
-    "size": "블랙 XL",
-    "match_sku": "PA3SSM01BLK00XL",
-    "stock_qty": 7,
-    "received_qty": 0,
-    "avg_unit": 0,
-    "source_type": "상품",
-    "match_status": "검토필요",
-    "items_verified": true,
-    "options_verified": true,
-    "qty": 1,
-    "payment": 0,
-    "gross": 39000,
-    "orders": 1,
-    "daily": [
-      {
-        "date": "2026-11-25",
-        "qty": 1,
-        "payment": 0,
-        "gross": 39000,
-        "orders": 1
-      }
-    ],
-    "source_item_id": "20261125-0000025-01",
-    "order_ids": [
-      "20261125-0000025"
-    ],
-    "qty_verified": true,
-    "source_note": "Cafe24 전체 주문 조회 > 품목주문별, 결제일 기준. 필터 초기화 후 원본 옵션 확인. 교환 추가품목 제외.",
-    "stock_name": "KINTERRA 벤치프레스 빈티지 그래픽 나시_BLACK_XL",
-    "stock_barcode": "PA3SSM01BLK00XL",
-    "stock_match_exact": true,
-    "catalog_status": "matched",
-    "catalog_key": "code:S00869",
-    "catalog_name": "KINTERRA 벤치프레스 빈티지 그래픽 나시_BLACK_XL",
-    "catalog_keys": [
-      "code:S00869"
-    ],
-    "catalog_product": "KINTERRA 벤치프레스 빈티지 그래픽 나시_BLACK",
-    "catalog_size": "XL",
-    "catalog_method": "name_option"
-  },
+  "retailer": "자사몰",
+  "mall_no": "",
+  "name": "KINTERRA 벤치프레스 빈티지 그래픽 나시 (블랙)",
+  "standard_name": "KINTERRA 벤치프레스 빈티지 그래픽 나시 (블랙) 블랙 XL",
+  "color": "",
+  "size": "블랙 XL",
+  "match_sku": "PA3SSM01BLK00XL",
+  "stock_qty": 7,
+  "received_qty": 0,
+  "avg_unit": 9900,
+  "source_type": "상품",
+  "match_status": "검토필요",
+  "items_verified": true,
+  "options_verified": true,
+  "qty": 1,
+  "payment": 9900,
+  "gross": 39000,
+  "orders": 1,
+  "daily": [
+    {
+      "date": "2026-11-25",
+      "qty": 1,
+      "payment": 9900,
+      "gross": 39000,
+      "orders": 1
+    }
+  ],
+  "source_item_id": "20261125-0000025-01",
+  "order_ids": [
+    "20261125-0000025"
+  ],
+  "qty_verified": true,
+  "source_note": "Cafe24 전체 주문 조회 > 품목주문별, 결제일 기준. 필터 초기화 후 원본 옵션 확인. 교환 추가품목 제외. 2026-12-08 주문상세 최초/상품별 할인 원본으로 상품별 결제액 확정. 배송비와 주문쿠폰은 분리.",
+  "stock_name": "KINTERRA 벤치프레스 빈티지 그래픽 나시_BLACK_XL",
+  "stock_barcode": "PA3SSM01BLK00XL",
+  "stock_match_exact": true,
+  "catalog_status": "matched",
+  "catalog_key": "code:S00869",
+  "catalog_name": "KINTERRA 벤치프레스 빈티지 그래픽 나시_BLACK_XL",
+  "catalog_keys": [
+    "code:S00869"
+  ],
+  "catalog_product": "KINTERRA 벤치프레스 빈티지 그래픽 나시_BLACK",
+  "catalog_size": "XL",
+  "catalog_method": "name_option",
+  "payment_verified": true
+},
   {
-    "retailer": "자사몰",
-    "mall_no": "",
-    "name": "PENTAFLEX 러닝 레깅스",
-    "standard_name": "PENTAFLEX 러닝 레깅스 XL",
-    "color": "",
-    "size": "XL",
-    "match_sku": "PD4PGM01BLK00XL",
-    "stock_qty": 69,
-    "received_qty": 0,
-    "avg_unit": 0,
-    "source_type": "상품",
-    "match_status": "검토필요",
-    "items_verified": true,
-    "options_verified": true,
-    "qty": 1,
-    "payment": 0,
-    "gross": 69000,
-    "orders": 0,
-    "daily": [
-      {
-        "date": "2026-11-25",
-        "qty": 1,
-        "payment": 0,
-        "gross": 69000,
-        "orders": 0
-      }
-    ],
-    "source_item_id": "20261125-0000025-02",
-    "order_ids": [
-      "20261125-0000025"
-    ],
-    "qty_verified": true,
-    "source_note": "Cafe24 전체 주문 조회 > 품목주문별, 결제일 기준. 필터 초기화 후 원본 옵션 확인. 교환 추가품목 제외.",
-    "stock_name": "PENTAFLEX 러닝 레깅스 XL",
-    "stock_barcode": "PD4PGM01BLK00XL",
-    "stock_match_exact": true,
-    "catalog_status": "matched",
-    "catalog_key": "code:SKU0000008859",
-    "catalog_name": "PENTAFLEX 러닝 레깅스 XL",
-    "catalog_keys": [
-      "code:SKU0000008859"
-    ],
-    "catalog_product": "PENTAFLEX 러닝 레깅스",
-    "catalog_size": "XL",
-    "catalog_method": "name_option"
-  },
+  "retailer": "자사몰",
+  "mall_no": "",
+  "name": "PENTAFLEX 러닝 레깅스",
+  "standard_name": "PENTAFLEX 러닝 레깅스 XL",
+  "color": "",
+  "size": "XL",
+  "match_sku": "PD4PGM01BLK00XL",
+  "stock_qty": 69,
+  "received_qty": 0,
+  "avg_unit": 29900,
+  "source_type": "상품",
+  "match_status": "검토필요",
+  "items_verified": true,
+  "options_verified": true,
+  "qty": 1,
+  "payment": 29900,
+  "gross": 69000,
+  "orders": 0,
+  "daily": [
+    {
+      "date": "2026-11-25",
+      "qty": 1,
+      "payment": 29900,
+      "gross": 69000,
+      "orders": 0
+    }
+  ],
+  "source_item_id": "20261125-0000025-02",
+  "order_ids": [
+    "20261125-0000025"
+  ],
+  "qty_verified": true,
+  "source_note": "Cafe24 전체 주문 조회 > 품목주문별, 결제일 기준. 필터 초기화 후 원본 옵션 확인. 교환 추가품목 제외. 2026-12-08 주문상세 최초/상품별 할인 원본으로 상품별 결제액 확정. 배송비와 주문쿠폰은 분리.",
+  "stock_name": "PENTAFLEX 러닝 레깅스 XL",
+  "stock_barcode": "PD4PGM01BLK00XL",
+  "stock_match_exact": true,
+  "catalog_status": "matched",
+  "catalog_key": "code:SKU0000008859",
+  "catalog_name": "PENTAFLEX 러닝 레깅스 XL",
+  "catalog_keys": [
+    "code:SKU0000008859"
+  ],
+  "catalog_product": "PENTAFLEX 러닝 레깅스",
+  "catalog_size": "XL",
+  "catalog_method": "name_option",
+  "payment_verified": true
+},
   {
-    "retailer": "자사몰",
-    "mall_no": "",
-    "name": "ICE LITE 초냉감 러닝 나시 (싱글렛)",
-    "standard_name": "ICE LITE 초냉감 러닝 나시 (싱글렛) 블랙 XL",
-    "color": "",
-    "size": "블랙 XL",
-    "match_sku": "PC2SSM02BLK00XL",
-    "stock_qty": 81,
-    "received_qty": 0,
-    "avg_unit": 0,
-    "source_type": "상품",
-    "match_status": "검토필요",
-    "items_verified": true,
-    "options_verified": true,
-    "qty": 1,
-    "payment": 0,
-    "gross": 41000,
-    "orders": 0,
-    "daily": [
-      {
-        "date": "2026-11-25",
-        "qty": 1,
-        "payment": 0,
-        "gross": 41000,
-        "orders": 0
-      }
-    ],
-    "source_item_id": "20261125-0000025-03",
-    "order_ids": [
-      "20261125-0000025"
-    ],
-    "qty_verified": true,
-    "source_note": "Cafe24 전체 주문 조회 > 품목주문별, 결제일 기준. 필터 초기화 후 원본 옵션 확인. 교환 추가품목 제외.",
-    "stock_name": "ICE LITE 초냉감 러닝 나시_BLACK_XL",
-    "stock_barcode": "PC2SSM02BLK00XL",
-    "stock_match_exact": true,
-    "catalog_status": "matched",
-    "catalog_key": "code:S01492",
-    "catalog_name": "ICE LITE 초냉감 러닝 나시_BLACK_XL",
-    "catalog_keys": [
-      "code:S01492"
-    ],
-    "catalog_product": "ICE LITE 초냉감 러닝 나시_BLACK",
-    "catalog_size": "XL",
-    "catalog_method": "name_option"
-  },
+  "retailer": "자사몰",
+  "mall_no": "",
+  "name": "ICE LITE 초냉감 러닝 나시 (싱글렛)",
+  "standard_name": "ICE LITE 초냉감 러닝 나시 (싱글렛) 블랙 XL",
+  "color": "",
+  "size": "블랙 XL",
+  "match_sku": "PC2SSM02BLK00XL",
+  "stock_qty": 81,
+  "received_qty": 0,
+  "avg_unit": 9900,
+  "source_type": "상품",
+  "match_status": "검토필요",
+  "items_verified": true,
+  "options_verified": true,
+  "qty": 1,
+  "payment": 9900,
+  "gross": 41000,
+  "orders": 0,
+  "daily": [
+    {
+      "date": "2026-11-25",
+      "qty": 1,
+      "payment": 9900,
+      "gross": 41000,
+      "orders": 0
+    }
+  ],
+  "source_item_id": "20261125-0000025-03",
+  "order_ids": [
+    "20261125-0000025"
+  ],
+  "qty_verified": true,
+  "source_note": "Cafe24 전체 주문 조회 > 품목주문별, 결제일 기준. 필터 초기화 후 원본 옵션 확인. 교환 추가품목 제외. 2026-12-08 주문상세 최초/상품별 할인 원본으로 상품별 결제액 확정. 배송비와 주문쿠폰은 분리.",
+  "stock_name": "ICE LITE 초냉감 러닝 나시_BLACK_XL",
+  "stock_barcode": "PC2SSM02BLK00XL",
+  "stock_match_exact": true,
+  "catalog_status": "matched",
+  "catalog_key": "code:S01492",
+  "catalog_name": "ICE LITE 초냉감 러닝 나시_BLACK_XL",
+  "catalog_keys": [
+    "code:S01492"
+  ],
+  "catalog_product": "ICE LITE 초냉감 러닝 나시_BLACK",
+  "catalog_size": "XL",
+  "catalog_method": "name_option",
+  "payment_verified": true
+},
   {
-    "retailer": "자사몰",
-    "mall_no": "",
-    "name": "퀵드라이 베이직 나시",
-    "standard_name": "퀵드라이 베이직 나시 블랙 2XL",
-    "color": "",
-    "size": "블랙 2XL",
-    "match_sku": "PD2SSM01BLK02XL",
-    "stock_qty": 75,
-    "received_qty": 0,
-    "avg_unit": 0,
-    "source_type": "상품",
-    "match_status": "검토필요",
-    "items_verified": true,
-    "options_verified": true,
-    "qty": 1,
-    "payment": 0,
-    "gross": 39000,
-    "orders": 0,
-    "daily": [
-      {
-        "date": "2026-11-25",
-        "qty": 1,
-        "payment": 0,
-        "gross": 39000,
-        "orders": 0
-      }
-    ],
-    "source_item_id": "20261125-0000025-04",
-    "order_ids": [
-      "20261125-0000025"
-    ],
-    "qty_verified": true,
-    "source_note": "Cafe24 전체 주문 조회 > 품목주문별, 결제일 기준. 필터 초기화 후 원본 옵션 확인. 교환 추가품목 제외.",
-    "stock_name": "퀵드라이 베이직 나시_블랙-2XL",
-    "stock_barcode": "PD2SSM01BLK02XL",
-    "stock_match_exact": true,
-    "catalog_status": "matched",
-    "catalog_key": "code:S01905",
-    "catalog_name": "퀵드라이 베이직 나시_블랙-2XL",
-    "catalog_keys": [
-      "code:S01905"
-    ],
-    "catalog_product": "퀵드라이 베이직 나시_블랙",
-    "catalog_size": "2XL",
-    "catalog_method": "name_option"
-  },
-  {
-    "retailer": "자사몰",
-    "mall_no": "",
-    "name": "주문 20261125-0000025 합산 결제액 (상품별 배분 제외)",
-    "standard_name": "주문 20261125-0000025 합산 결제액 (상품별 배분 제외)",
-    "color": "",
-    "size": "",
-    "match_sku": "",
-    "stock_qty": 0,
-    "received_qty": 0,
-    "avg_unit": 0,
-    "source_type": "정산조정",
-    "match_status": "비상품",
-    "items_verified": true,
-    "options_verified": true,
-    "qty": 0,
-    "payment": 0,
-    "gross": 0,
-    "orders": 0,
-    "daily": [
-      {
-        "date": "2026-11-25",
-        "qty": 0,
-        "payment": 0,
-        "gross": 0,
-        "orders": 0
-      }
-    ],
-    "qty_verified": true,
-    "stock_name": "",
-    "stock_barcode": "",
-    "stock_match_exact": false,
-    "catalog_status": "adjustment"
-  },
+  "retailer": "자사몰",
+  "mall_no": "",
+  "name": "퀵드라이 베이직 나시",
+  "standard_name": "퀵드라이 베이직 나시 블랙 2XL",
+  "color": "",
+  "size": "블랙 2XL",
+  "match_sku": "PD2SSM01BLK02XL",
+  "stock_qty": 75,
+  "received_qty": 0,
+  "avg_unit": 7800,
+  "source_type": "상품",
+  "match_status": "검토필요",
+  "items_verified": true,
+  "options_verified": true,
+  "qty": 1,
+  "payment": 7800,
+  "gross": 39000,
+  "orders": 0,
+  "daily": [
+    {
+      "date": "2026-11-25",
+      "qty": 1,
+      "payment": 7800,
+      "gross": 39000,
+      "orders": 0
+    }
+  ],
+  "source_item_id": "20261125-0000025-04",
+  "order_ids": [
+    "20261125-0000025"
+  ],
+  "qty_verified": true,
+  "source_note": "Cafe24 전체 주문 조회 > 품목주문별, 결제일 기준. 필터 초기화 후 원본 옵션 확인. 교환 추가품목 제외. 2026-12-08 주문상세 최초/상품별 할인 원본으로 상품별 결제액 확정. 배송비와 주문쿠폰은 분리.",
+  "stock_name": "퀵드라이 베이직 나시_블랙-2XL",
+  "stock_barcode": "PD2SSM01BLK02XL",
+  "stock_match_exact": true,
+  "catalog_status": "matched",
+  "catalog_key": "code:S01905",
+  "catalog_name": "퀵드라이 베이직 나시_블랙-2XL",
+  "catalog_keys": [
+    "code:S01905"
+  ],
+  "catalog_product": "퀵드라이 베이직 나시_블랙",
+  "catalog_size": "2XL",
+  "catalog_method": "name_option",
+  "payment_verified": true
+},
   {
     "retailer": "자사몰",
     "mall_no": "",
@@ -184814,41 +184689,6 @@
     "stock_match_exact": false,
     "catalog_status": "unresolved",
     "catalog_reason": "원본 색상 미기재"
-  },
-  {
-    "retailer": "자사몰",
-    "mall_no": "",
-    "name": "일별 결제액 대사 차액 (상품별 배분 제외)",
-    "standard_name": "일별 결제액 대사 차액 (상품별 배분 제외)",
-    "color": "",
-    "size": "",
-    "match_sku": "",
-    "stock_qty": 0,
-    "received_qty": 0,
-    "avg_unit": 0,
-    "source_type": "정산조정",
-    "match_status": "비상품",
-    "items_verified": true,
-    "options_verified": true,
-    "qty": 0,
-    "payment": 57500,
-    "gross": 0,
-    "orders": 0,
-    "daily": [
-      {
-        "date": "2026-11-25",
-        "qty": 0,
-        "payment": 57500,
-        "gross": 0,
-        "orders": 0
-      }
-    ],
-    "qty_verified": true,
-    "source_note": "일별 매출 적립금·예치금·네이버포인트 포함 결제액과 주문목록 표시액 차이. 배송비 등을 상품에 임의 배분하지 않음.",
-    "stock_name": "",
-    "stock_barcode": "",
-    "stock_match_exact": false,
-    "catalog_status": "adjustment"
   },
   {
     "retailer": "자사몰",
@@ -198291,97 +198131,97 @@
     "stock_match_exact": true
   },
   {
-    "retailer": "자사몰",
-    "mall_no": "",
-    "name": "[3차 리오더] ESSENTIAL HEAT 기모 러닝 후드",
-    "color": "",
-    "size": "M",
-    "qty": 1,
-    "gross": 79000,
-    "payment": 0,
-    "orders": 1,
-    "avg_unit": 0,
-    "source_type": "상품",
-    "match_status": "검토필요",
-    "match_sku": "PD4THM01BLK000M",
-    "standard_name": "[3차 리오더] ESSENTIAL HEAT 기모 러닝 후드  M",
-    "received_qty": 0,
-    "stock_qty": 58,
-    "qty_verified": true,
-    "items_verified": true,
-    "options_verified": true,
-    "daily": [
-      {
-        "date": "2026-12-04",
-        "qty": 1,
-        "gross": 79000,
-        "payment": 0,
-        "orders": 1
-      }
-    ],
-    "source_order": "20261204-0000094",
-    "source_order_item": "20261204-0000094-01",
-    "payment_verified": false,
-    "source_note": "결제일 기준 결제업체전체 상품목록 및 확인된 상품별할인 상세. 선불금0표시를 무료상품으로 간주하지 않음.",
-    "catalog_status": "matched",
-    "catalog_key": "code:SKU0000008861",
-    "catalog_name": "ESSENTIAL HEAT 기모 러닝 후드 M",
-    "catalog_keys": [
-      "code:SKU0000008861"
-    ],
-    "catalog_product": "ESSENTIAL HEAT 기모 러닝 후드",
-    "catalog_size": "M",
-    "catalog_method": "name_option",
-    "stock_name": "ESSENTIAL HEAT 기모 러닝 후드 M",
-    "stock_barcode": "PD4THM01BLK000M",
-    "stock_match_exact": true
-  },
+  "retailer": "자사몰",
+  "mall_no": "",
+  "name": "[3차 리오더] ESSENTIAL HEAT 기모 러닝 후드",
+  "color": "",
+  "size": "M",
+  "qty": 1,
+  "gross": 79000,
+  "payment": 63200,
+  "orders": 1,
+  "avg_unit": 63200,
+  "source_type": "상품",
+  "match_status": "검토필요",
+  "match_sku": "PD4THM01BLK000M",
+  "standard_name": "[3차 리오더] ESSENTIAL HEAT 기모 러닝 후드  M",
+  "received_qty": 0,
+  "stock_qty": 58,
+  "qty_verified": true,
+  "items_verified": true,
+  "options_verified": true,
+  "daily": [
+    {
+      "date": "2026-12-04",
+      "qty": 1,
+      "gross": 79000,
+      "payment": 63200,
+      "orders": 1
+    }
+  ],
+  "source_order": "20261204-0000094",
+  "source_order_item": "20261204-0000094-01",
+  "payment_verified": true,
+  "source_note": "결제일 기준 결제업체전체 상품목록 및 확인된 상품별할인 상세. 선불금0표시를 무료상품으로 간주하지 않음. 2026-12-08 주문상세 최초/상품별 할인 원본으로 상품별 결제액 확정. 배송비와 주문쿠폰은 분리.",
+  "catalog_status": "matched",
+  "catalog_key": "code:SKU0000008861",
+  "catalog_name": "ESSENTIAL HEAT 기모 러닝 후드 M",
+  "catalog_keys": [
+    "code:SKU0000008861"
+  ],
+  "catalog_product": "ESSENTIAL HEAT 기모 러닝 후드",
+  "catalog_size": "M",
+  "catalog_method": "name_option",
+  "stock_name": "ESSENTIAL HEAT 기모 러닝 후드 M",
+  "stock_barcode": "PD4THM01BLK000M",
+  "stock_match_exact": true
+},
   {
-    "retailer": "자사몰",
-    "mall_no": "",
-    "name": "[4차 리오더] ESSENTIAL HEAT 기모 러닝팬츠",
-    "color": "",
-    "size": "M",
-    "qty": 1,
-    "gross": 79000,
-    "payment": 0,
-    "orders": 0,
-    "avg_unit": 0,
-    "source_type": "상품",
-    "match_status": "검토필요",
-    "match_sku": "PD4PLM01BLK000M",
-    "standard_name": "[4차 리오더] ESSENTIAL HEAT 기모 러닝팬츠  M",
-    "received_qty": 0,
-    "stock_qty": 53,
-    "qty_verified": true,
-    "items_verified": true,
-    "options_verified": true,
-    "daily": [
-      {
-        "date": "2026-12-04",
-        "qty": 1,
-        "gross": 79000,
-        "payment": 0,
-        "orders": 0
-      }
-    ],
-    "source_order": "20261204-0000094",
-    "source_order_item": "20261204-0000094-02",
-    "payment_verified": false,
-    "source_note": "결제일 기준 결제업체전체 상품목록 및 확인된 상품별할인 상세. 선불금0표시를 무료상품으로 간주하지 않음.",
-    "catalog_status": "matched",
-    "catalog_key": "code:SKU0000008865",
-    "catalog_name": "ESSENTIAL HEAT 기모 러닝팬츠 M",
-    "catalog_keys": [
-      "code:SKU0000008865"
-    ],
-    "catalog_product": "ESSENTIAL HEAT 기모 러닝팬츠",
-    "catalog_size": "M",
-    "catalog_method": "name_option",
-    "stock_name": "ESSENTIAL HEAT 기모 러닝팬츠 M",
-    "stock_barcode": "PD4PLM01BLK000M",
-    "stock_match_exact": true
-  },
+  "retailer": "자사몰",
+  "mall_no": "",
+  "name": "[4차 리오더] ESSENTIAL HEAT 기모 러닝팬츠",
+  "color": "",
+  "size": "M",
+  "qty": 1,
+  "gross": 79000,
+  "payment": 69000,
+  "orders": 0,
+  "avg_unit": 69000,
+  "source_type": "상품",
+  "match_status": "검토필요",
+  "match_sku": "PD4PLM01BLK000M",
+  "standard_name": "[4차 리오더] ESSENTIAL HEAT 기모 러닝팬츠  M",
+  "received_qty": 0,
+  "stock_qty": 53,
+  "qty_verified": true,
+  "items_verified": true,
+  "options_verified": true,
+  "daily": [
+    {
+      "date": "2026-12-04",
+      "qty": 1,
+      "gross": 79000,
+      "payment": 69000,
+      "orders": 0
+    }
+  ],
+  "source_order": "20261204-0000094",
+  "source_order_item": "20261204-0000094-02",
+  "payment_verified": true,
+  "source_note": "결제일 기준 결제업체전체 상품목록 및 확인된 상품별할인 상세. 선불금0표시를 무료상품으로 간주하지 않음. 2026-12-08 주문상세 최초/상품별 할인 원본으로 상품별 결제액 확정. 배송비와 주문쿠폰은 분리.",
+  "catalog_status": "matched",
+  "catalog_key": "code:SKU0000008865",
+  "catalog_name": "ESSENTIAL HEAT 기모 러닝팬츠 M",
+  "catalog_keys": [
+    "code:SKU0000008865"
+  ],
+  "catalog_product": "ESSENTIAL HEAT 기모 러닝팬츠",
+  "catalog_size": "M",
+  "catalog_method": "name_option",
+  "stock_name": "ESSENTIAL HEAT 기모 러닝팬츠 M",
+  "stock_barcode": "PD4PLM01BLK000M",
+  "stock_match_exact": true
+},
   {
     "retailer": "자사몰",
     "mall_no": "",
@@ -199029,43 +198869,6 @@
     "stock_name": "퀵드라이 베이직 나시_다크그린-M",
     "stock_barcode": "PD2SSM01DGR000M",
     "stock_match_exact": true
-  },
-  {
-    "retailer": "자사몰",
-    "mall_no": "",
-    "name": "일별 매출 대사 조정 - 후드·팬츠 주문 합산 (상품별 배분 제외)",
-    "color": "",
-    "size": "",
-    "qty": 0,
-    "gross": 0,
-    "payment": 132200,
-    "orders": 0,
-    "avg_unit": 0,
-    "source_type": "정산조정",
-    "match_status": "비상품",
-    "match_sku": "",
-    "standard_name": "일별 매출 대사 조정 - 후드·팬츠 주문 합산 (상품별 배분 제외)",
-    "received_qty": 0,
-    "stock_qty": 0,
-    "qty_verified": true,
-    "items_verified": true,
-    "options_verified": true,
-    "daily": [
-      {
-        "date": "2026-12-04",
-        "qty": 0,
-        "gross": 0,
-        "payment": 132200,
-        "orders": 0
-      }
-    ],
-    "source_order": "20261204-0000094",
-    "source_order_items": [
-      "20261204-0000094-01",
-      "20261204-0000094-02"
-    ],
-    "source_note": "품목별 수량·사이즈는 목록으로확인. 주문상세금액표비어있음. 일별 상품할인 합계와 확인된 상품별 금액 차이를 별도보존, 개별상품금액추정금지.",
-    "catalog_status": "adjustment"
   },
   {
     "retailer": "자사몰",
@@ -202370,5 +202173,65 @@
     "stock_name": "KINTERRA 베이직 릴렉스 롱슬리브_WHITE_XXXL",
     "stock_barcode": "PB1TLM01WHTXXXL",
     "stock_match_exact": true
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "신규 결제 배송비 (상품 배분 제외)",
+    "color": "",
+    "size": "",
+    "qty": 0,
+    "gross": 0,
+    "payment": 18000,
+    "orders": 0,
+    "avg_unit": 0,
+    "source_type": "정산조정",
+    "match_status": "비상품",
+    "match_sku": "",
+    "standard_name": "",
+    "received_qty": 0,
+    "stock_qty": 0,
+    "qty_verified": true,
+    "items_verified": true,
+    "source_note": "2026-11-23 공식 일별 매출 원본 배송비/쿠폰. 상품에 임의 배분하지 않음.",
+    "daily": [
+      {
+        "date": "2026-11-23",
+        "qty": 0,
+        "gross": 0,
+        "payment": 18000,
+        "orders": 0
+      }
+    ]
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "주문 쿠폰 (상품 배분 제외)",
+    "color": "",
+    "size": "",
+    "qty": 0,
+    "gross": 0,
+    "payment": -22280,
+    "orders": 0,
+    "avg_unit": 0,
+    "source_type": "정산조정",
+    "match_status": "비상품",
+    "match_sku": "",
+    "standard_name": "",
+    "received_qty": 0,
+    "stock_qty": 0,
+    "qty_verified": true,
+    "items_verified": true,
+    "source_note": "2026-11-23 공식 일별 매출 원본 배송비/쿠폰. 상품에 임의 배분하지 않음.",
+    "daily": [
+      {
+        "date": "2026-11-23",
+        "qty": 0,
+        "gross": 0,
+        "payment": -22280,
+        "orders": 0
+      }
+    ]
   }
 ]
