@@ -202324,5 +202324,51 @@
     "stock_name": "퀵드라이 세미오버핏 아치로고 티셔츠_NAVY_XL",
     "stock_barcode": "PC2TSM01NVY00XL",
     "stock_match_exact": true
+  },
+  {
+    "retailer": "4XR",
+    "mall_no": "",
+    "name": "KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "color": "화이트",
+    "size": "3XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 41900,
+    "orders": 1,
+    "avg_unit": 41900,
+    "source_type": "상품",
+    "match_status": "검토필요",
+    "match_sku": "PB1TLM01WHTXXXL",
+    "standard_name": "KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브 화이트 3XL",
+    "received_qty": 0,
+    "stock_qty": 45,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "orders_verified": true,
+    "payment_verified": true,
+    "gross_verified": false,
+    "source_note": "대표님 2026-12-08 직접 확정: 12월 7일 주문 1건, 41900원, 화이트/3XL. 주문번호 및 할인 전 판매가는 미제공으로 추정하지 않음.",
+    "daily": [
+      {
+        "date": "2026-12-07",
+        "qty": 1,
+        "gross": 0,
+        "payment": 41900,
+        "orders": 1
+      }
+    ],
+    "catalog_status": "matched",
+    "catalog_key": "code:S00849",
+    "catalog_name": "KINTERRA 베이직 릴렉스 롱슬리브_WHITE_XXXL",
+    "catalog_keys": [
+      "code:S00849"
+    ],
+    "catalog_product": "KINTERRA 베이직 릴렉스 롱슬리브_WHITE",
+    "catalog_size": "3XL",
+    "catalog_method": "name_option",
+    "stock_name": "KINTERRA 베이직 릴렉스 롱슬리브_WHITE_XXXL",
+    "stock_barcode": "PB1TLM01WHTXXXL",
+    "stock_match_exact": true
   }
 ]
