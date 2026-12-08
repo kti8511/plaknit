@@ -201813,37 +201813,38 @@
     "catalog_status": "adjustment"
   },
   {
-    "retailer": "자사몰",
-    "mall_no": "",
-    "name": "일별 매출 완료 환불 (상품별 배분 제외)",
-    "color": "",
-    "size": "",
-    "qty": 0,
-    "gross": 0,
-    "payment": -138100,
-    "orders": 0,
-    "avg_unit": 0,
-    "source_type": "정산조정",
-    "match_status": "비상품",
-    "match_sku": "",
-    "standard_name": "일별 매출 완료 환불 (상품별 배분 제외)",
-    "received_qty": 0,
-    "stock_qty": 0,
-    "qty_verified": true,
-    "items_verified": true,
-    "options_verified": true,
-    "daily": [
-      {
-        "date": "2026-12-07",
-        "qty": 0,
-        "gross": 0,
-        "payment": -138100,
-        "orders": 0
-      }
-    ],
-    "source_note": "공식 일별 순매출에 포함된 금액. 상품별 또는 수량에 임의 배분하지 않음.",
-    "catalog_status": "adjustment"
-  },
+  "retailer": "자사몰",
+  "mall_no": "",
+  "name": "완료 환불 잔액 (상품·수량 연결 미확인)",
+  "color": "",
+  "size": "",
+  "qty": 0,
+  "gross": 0,
+  "payment": -15900,
+  "orders": 0,
+  "avg_unit": 0,
+  "source_type": "정산조정",
+  "match_status": "비상품",
+  "match_sku": "",
+  "standard_name": "일별 매출 완료 환불 (상품별 배분 제외)",
+  "received_qty": 0,
+  "stock_qty": 0,
+  "qty_verified": false,
+  "items_verified": true,
+  "options_verified": true,
+  "daily": [
+    {
+      "date": "2026-12-07",
+      "qty": 0,
+      "gross": 0,
+      "payment": -15900,
+      "orders": 0
+    }
+  ],
+  "source_note": "일별 환불138100원 중 원본 확인122200원을 상품2개와 쿠폰 반환으로 분리. 나머지15900원은 원본 연결 대기, 수량 추정 없음.",
+  "catalog_status": "adjustment",
+  "refund_items_verified": false
+},
   {
     "retailer": "무신사",
     "mall_no": "",
@@ -202230,6 +202231,130 @@
         "qty": 0,
         "gross": 0,
         "payment": -22280,
+        "orders": 0
+      }
+    ]
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "[3차 리오더] ESSENTIAL HEAT 기모 러닝 후드",
+    "color": "",
+    "size": "M",
+    "qty": -1,
+    "gross": 0,
+    "payment": -63200,
+    "orders": 0,
+    "avg_unit": 63200,
+    "source_type": "상품",
+    "match_status": "검토필요",
+    "match_sku": "PD4THM01BLK000M",
+    "standard_name": "[3차 리오더] ESSENTIAL HEAT 기모 러닝 후드  M",
+    "received_qty": 0,
+    "stock_qty": 0,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-12-07",
+        "qty": -1,
+        "gross": 0,
+        "payment": -63200,
+        "orders": 0
+      }
+    ],
+    "source_order": "20261204-0000094",
+    "source_order_item": "20261204-0000094-01",
+    "payment_verified": true,
+    "source_note": "환불완료 목록 2026-12-07 08:56:55 / 2개 / 122200원 및 주문 최초 상품별 할인 원본으로 확인. 상품가 132200원 환불과 쿠폰 반환10000원을 분리하여 기존 환불합계에 이미 포함된 금액 재분류, 추가 차감 아님.",
+    "catalog_status": "matched",
+    "catalog_key": "code:SKU0000008861",
+    "catalog_name": "ESSENTIAL HEAT 기모 러닝 후드 M",
+    "catalog_keys": [
+      "code:SKU0000008861"
+    ],
+    "catalog_product": "ESSENTIAL HEAT 기모 러닝 후드",
+    "catalog_size": "M",
+    "catalog_method": "name_option",
+    "stock_name": "ESSENTIAL HEAT 기모 러닝 후드 M",
+    "stock_barcode": "PD4THM01BLK000M",
+    "stock_match_exact": true,
+    "refund_id": "C20261207-0003675",
+    "source_event": "completed_refund"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "[4차 리오더] ESSENTIAL HEAT 기모 러닝팬츠",
+    "color": "",
+    "size": "M",
+    "qty": -1,
+    "gross": 0,
+    "payment": -69000,
+    "orders": 0,
+    "avg_unit": 69000,
+    "source_type": "상품",
+    "match_status": "검토필요",
+    "match_sku": "PD4PLM01BLK000M",
+    "standard_name": "[4차 리오더] ESSENTIAL HEAT 기모 러닝팬츠  M",
+    "received_qty": 0,
+    "stock_qty": 0,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-12-07",
+        "qty": -1,
+        "gross": 0,
+        "payment": -69000,
+        "orders": 0
+      }
+    ],
+    "source_order": "20261204-0000094",
+    "source_order_item": "20261204-0000094-02",
+    "payment_verified": true,
+    "source_note": "환불완료 목록 2026-12-07 08:56:55 / 2개 / 122200원 및 주문 최초 상품별 할인 원본으로 확인. 상품가 132200원 환불과 쿠폰 반환10000원을 분리하여 기존 환불합계에 이미 포함된 금액 재분류, 추가 차감 아님.",
+    "catalog_status": "matched",
+    "catalog_key": "code:SKU0000008865",
+    "catalog_name": "ESSENTIAL HEAT 기모 러닝팬츠 M",
+    "catalog_keys": [
+      "code:SKU0000008865"
+    ],
+    "catalog_product": "ESSENTIAL HEAT 기모 러닝팬츠",
+    "catalog_size": "M",
+    "catalog_method": "name_option",
+    "stock_name": "ESSENTIAL HEAT 기모 러닝팬츠 M",
+    "stock_barcode": "PD4PLM01BLK000M",
+    "stock_match_exact": true,
+    "refund_id": "C20261207-0003675",
+    "source_event": "completed_refund"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "완료 환불 주문쿠폰 반환 (상품 배분 제외)",
+    "color": "",
+    "size": "",
+    "qty": 0,
+    "gross": 0,
+    "payment": 10000,
+    "orders": 0,
+    "avg_unit": 0,
+    "source_type": "정산조정",
+    "match_status": "비상품",
+    "match_sku": "",
+    "received_qty": 0,
+    "stock_qty": 0,
+    "refund_id": "C20261207-0003675",
+    "source_note": "원본 158000-25800-10000=122200원 환불. 상품금액과 쿠폰 반환 분리.",
+    "daily": [
+      {
+        "date": "2026-12-07",
+        "qty": 0,
+        "gross": 0,
+        "payment": 10000,
         "orders": 0
       }
     ]

@@ -32879,7 +32879,7 @@
     {
       "retailer": "자사몰",
       "payment": 158700,
-      "qty": 15,
+      "qty": 13,
       "gross": 928400,
       "orders": 4,
       "items_verified": true,
@@ -32899,7 +32899,8 @@
           "payment": 87200,
           "orders": 1,
           "source_order": "20261207-0000042",
-          "source_order_item": "20261207-0000042-01"
+          "source_order_item": "20261207-0000042-01",
+          "refund_id": null
         },
         {
           "name": "ICE LITE 컴포트 쇼츠",
@@ -32910,7 +32911,8 @@
           "payment": 19900,
           "orders": 1,
           "source_order": "20261207-0000034",
-          "source_order_item": "20261207-0000034-01"
+          "source_order_item": "20261207-0000034-01",
+          "refund_id": null
         },
         {
           "name": "ICE LITE 컴포트 쇼츠",
@@ -32921,7 +32923,8 @@
           "payment": 19900,
           "orders": 0,
           "source_order": "20261207-0000034",
-          "source_order_item": "20261207-0000034-02"
+          "source_order_item": "20261207-0000034-02",
+          "refund_id": null
         },
         {
           "name": "퀵드라이 B.B.B 티셔츠 차콜",
@@ -32932,7 +32935,8 @@
           "payment": 15900,
           "orders": 0,
           "source_order": "20261207-0000034",
-          "source_order_item": "20261207-0000034-03"
+          "source_order_item": "20261207-0000034-03",
+          "refund_id": null
         },
         {
           "name": "퀵드라이 B.B.B 티셔츠 차콜",
@@ -32943,7 +32947,8 @@
           "payment": 15900,
           "orders": 0,
           "source_order": "20261207-0000034",
-          "source_order_item": "20261207-0000034-04"
+          "source_order_item": "20261207-0000034-04",
+          "refund_id": null
         },
         {
           "name": "퀵드라이 B.B.B 티셔츠 차콜",
@@ -32954,7 +32959,8 @@
           "payment": 15900,
           "orders": 0,
           "source_order": "20261207-0000034",
-          "source_order_item": "20261207-0000034-05"
+          "source_order_item": "20261207-0000034-05",
+          "refund_id": null
         },
         {
           "name": "ICE LITE 오버핏 맨투맨",
@@ -32965,7 +32971,8 @@
           "payment": 11900,
           "orders": 0,
           "source_order": "20261207-0000034",
-          "source_order_item": "20261207-0000034-06"
+          "source_order_item": "20261207-0000034-06",
+          "refund_id": null
         },
         {
           "name": "퀵드라이 B.B.B 티셔츠 올리브",
@@ -32976,7 +32983,8 @@
           "payment": 15900,
           "orders": 0,
           "source_order": "20261207-0000034",
-          "source_order_item": "20261207-0000034-07"
+          "source_order_item": "20261207-0000034-07",
+          "refund_id": null
         },
         {
           "name": "퀵드라이 B.B.B 티셔츠 올리브",
@@ -32987,7 +32995,8 @@
           "payment": 15900,
           "orders": 0,
           "source_order": "20261207-0000034",
-          "source_order_item": "20261207-0000034-08"
+          "source_order_item": "20261207-0000034-08",
+          "refund_id": null
         },
         {
           "name": "퀵드라이 B.B.B 티셔츠 올리브",
@@ -32998,7 +33007,8 @@
           "payment": 15900,
           "orders": 0,
           "source_order": "20261207-0000034",
-          "source_order_item": "20261207-0000034-09"
+          "source_order_item": "20261207-0000034-09",
+          "refund_id": null
         },
         {
           "name": "TECH SWEAT 헤비쭈리 쇼츠",
@@ -33009,7 +33019,8 @@
           "payment": 9900,
           "orders": 1,
           "source_order": "20261207-0000027",
-          "source_order_item": "20261207-0000027-01"
+          "source_order_item": "20261207-0000027-01",
+          "refund_id": null
         },
         {
           "name": "TECH SWEAT 헤비쭈리 쇼츠",
@@ -33020,7 +33031,8 @@
           "payment": 9900,
           "orders": 0,
           "source_order": "20261207-0000027",
-          "source_order_item": "20261207-0000027-02"
+          "source_order_item": "20261207-0000027-02",
+          "refund_id": null
         },
         {
           "name": "TECH SWEAT 헤비쭈리 쇼츠",
@@ -33031,7 +33043,8 @@
           "payment": 9900,
           "orders": 0,
           "source_order": "20261207-0000027",
-          "source_order_item": "20261207-0000027-03"
+          "source_order_item": "20261207-0000027-03",
+          "refund_id": null
         },
         {
           "name": "ICE LITE 세미오버핏 맨투맨",
@@ -33042,7 +33055,8 @@
           "payment": 11900,
           "orders": 1,
           "source_order": "20261207-0000018",
-          "source_order_item": "20261207-0000018-01"
+          "source_order_item": "20261207-0000018-01",
+          "refund_id": null
         },
         {
           "name": "ICE LITE 세미오버핏 맨투맨",
@@ -33053,7 +33067,8 @@
           "payment": 11900,
           "orders": 0,
           "source_order": "20261207-0000018",
-          "source_order_item": "20261207-0000018-02"
+          "source_order_item": "20261207-0000018-02",
+          "refund_id": null
         },
         {
           "name": "신규 결제 배송비 (상품 배분 제외)",
@@ -33064,7 +33079,8 @@
           "payment": 12000,
           "orders": 0,
           "source_order": null,
-          "source_order_item": null
+          "source_order_item": null,
+          "refund_id": null
         },
         {
           "name": "주문 쿠폰 (상품 배분 제외)",
@@ -33075,20 +33091,63 @@
           "payment": -3000,
           "orders": 0,
           "source_order": null,
-          "source_order_item": null
+          "source_order_item": null,
+          "refund_id": null
         },
         {
-          "name": "일별 매출 완료 환불 (상품별 배분 제외)",
+          "name": "완료 환불 잔액 (상품·수량 연결 미확인)",
           "color": "",
           "size": "",
           "qty": 0,
           "gross": 0,
-          "payment": -138100,
+          "payment": -15900,
           "orders": 0,
           "source_order": null,
-          "source_order_item": null
+          "source_order_item": null,
+          "refund_id": null
+        },
+        {
+          "name": "[3차 리오더] ESSENTIAL HEAT 기모 러닝 후드",
+          "color": "",
+          "size": "M",
+          "qty": -1,
+          "gross": 0,
+          "payment": -63200,
+          "orders": 0,
+          "source_order": "20261204-0000094",
+          "source_order_item": "20261204-0000094-01",
+          "refund_id": "C20261207-0003675"
+        },
+        {
+          "name": "[4차 리오더] ESSENTIAL HEAT 기모 러닝팬츠",
+          "color": "",
+          "size": "M",
+          "qty": -1,
+          "gross": 0,
+          "payment": -69000,
+          "orders": 0,
+          "source_order": "20261204-0000094",
+          "source_order_item": "20261204-0000094-02",
+          "refund_id": "C20261207-0003675"
+        },
+        {
+          "name": "완료 환불 주문쿠폰 반환 (상품 배분 제외)",
+          "color": "",
+          "size": "",
+          "qty": 0,
+          "gross": 0,
+          "payment": 10000,
+          "orders": 0,
+          "source_order": null,
+          "source_order_item": null,
+          "refund_id": "C20261207-0003675"
         }
-      ]
+      ],
+      "paid_qty": 15,
+      "refund_items_verified": false,
+      "verified_refund_qty": 2,
+      "pending_refund_amount": 15900,
+      "qty_basis": "paid15_minus_verified_refund2_before_unallocated_refund_reconciliation"
     },
     {
       "retailer": "무신사",
@@ -33306,7 +33365,7 @@
   "pending_details": [
     {
       "retailer": "자사몰",
-      "reason": "판매 15개 상품 옵션 수량과 상품별 할인 확인 완료. 완료 환불 138100원은 공식 일별 매출에 포함, 환불 SKU 수량은 월말 대사."
+      "reason": "판매15개 상세 완료. 환불완료122200원/후드M·팬츠M 각1개 원본 연결 완료. 잔여15900원만 상품·수량 대사 필요."
     },
     {
       "retailer": "무신사",
@@ -33317,7 +33376,8 @@
   "notes": [
     "대표님 4XR 1건 41900원 직접 확정 추가. 9채널 매출 254240원 반영. 미확인 환불 정산완료로 표시하지 않음.",
     "자사몰 판매 상품 옵션 수량 확인 완료. 일별 순매출 기준, 배송비 쿠폰 환불은 별도 조정.",
-    "과거 데이터와 WMS 실재고 보존. 미확인 환불은 0건으로 확정하지 않음."
+    "과거 데이터와 WMS 실재고 보존. 미확인 환불은 0건으로 확정하지 않음.",
+    "2026-12-08 환불완료 원본122200원은 기존 차감액을 상품2개 및 쿠폰 반환으로 재분류. 일별 순매출158700원/전체254240원과 WMS 재고는 불변. 미확인15900원은 수량 추정하지 않음."
   ]
 }
 ]
