@@ -31607,10 +31607,10 @@
     {
       "retailer": "자사몰",
       "payment": 715500,
-      "qty": 16,
+      "qty": 15,
       "gross": 1285400,
       "orders": 9,
-      "qty_verified": false,
+      "qty_verified": true,
       "paid_qty_verified": true,
       "items_verified": true,
       "options_verified": true,
@@ -31625,9 +31625,9 @@
           "gross": 79000,
           "payment": 63200,
           "orders": 1,
-          "source_item_id": null,
+          "source_order": "20261204-0000094",
           "source_order_item": "20261204-0000094-01",
-          "option_quantities": null
+          "refund_id": null
         },
         {
           "name": "[4차 리오더] ESSENTIAL HEAT 기모 러닝팬츠",
@@ -31637,9 +31637,9 @@
           "gross": 79000,
           "payment": 69000,
           "orders": 0,
-          "source_item_id": null,
+          "source_order": "20261204-0000094",
           "source_order_item": "20261204-0000094-02",
-          "option_quantities": null
+          "refund_id": null
         },
         {
           "name": "ESSENTIAL HEAT 올인원 러닝탑",
@@ -31649,9 +31649,9 @@
           "gross": 109000,
           "payment": 87200,
           "orders": 1,
-          "source_item_id": null,
+          "source_order": "20261204-0000081",
           "source_order_item": "20261204-0000081-01",
-          "option_quantities": null
+          "refund_id": null
         },
         {
           "name": "ESSENTIAL HEAT 올인원 러닝탑 X 명코치",
@@ -31661,9 +31661,9 @@
           "gross": 109000,
           "payment": 76300,
           "orders": 1,
-          "source_item_id": null,
+          "source_order": "20261204-0000076",
           "source_order_item": "20261204-0000076-01",
-          "option_quantities": null
+          "refund_id": null
         },
         {
           "name": "ESSENTIAL HEAT 올인원 러닝탑",
@@ -31673,9 +31673,9 @@
           "gross": 109000,
           "payment": 87200,
           "orders": 1,
-          "source_item_id": null,
+          "source_order": "20261204-0000065",
           "source_order_item": "20261204-0000065-01",
-          "option_quantities": null
+          "refund_id": null
         },
         {
           "name": "ESSENTIAL HEAT 올인원 러닝탑",
@@ -31685,9 +31685,9 @@
           "gross": 109000,
           "payment": 87200,
           "orders": 1,
-          "source_item_id": null,
+          "source_order": "20261204-0000057",
           "source_order_item": "20261204-0000057-01",
-          "option_quantities": null
+          "refund_id": null
         },
         {
           "name": "ESSENTIAL HEAT 올인원 러닝탑",
@@ -31697,9 +31697,9 @@
           "gross": 109000,
           "payment": 87200,
           "orders": 1,
-          "source_item_id": null,
+          "source_order": "20261204-0000048",
           "source_order_item": "20261204-0000048-01",
-          "option_quantities": null
+          "refund_id": null
         },
         {
           "name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
@@ -31709,9 +31709,9 @@
           "gross": 174000,
           "payment": 52900,
           "orders": 1,
-          "source_item_id": null,
+          "source_order": "20261204-0000033",
           "source_order_item": "20261204-0000033-01",
-          "option_quantities": null
+          "refund_id": null
         },
         {
           "name": "ICE LITE 2 in 1 쇼츠",
@@ -31721,9 +31721,9 @@
           "gross": 79200,
           "payment": 49900,
           "orders": 1,
-          "source_item_id": null,
+          "source_order": "20261204-0000028",
           "source_order_item": "20261204-0000028-01",
-          "option_quantities": null
+          "refund_id": null
         },
         {
           "name": "퀵드라이 백그래픽 롱슬리브 블랙",
@@ -31733,9 +31733,9 @@
           "gross": 49000,
           "payment": 29000,
           "orders": 0,
-          "source_item_id": null,
+          "source_order": "20261204-0000028",
           "source_order_item": "20261204-0000028-02",
-          "option_quantities": null
+          "refund_id": null
         },
         {
           "name": "퀵드라이 RUNNER`S FEET 티셔츠 코발트",
@@ -31745,9 +31745,9 @@
           "gross": 59000,
           "payment": 29900,
           "orders": 0,
-          "source_item_id": null,
+          "source_order": "20261204-0000028",
           "source_order_item": "20261204-0000028-03",
-          "option_quantities": null
+          "refund_id": null
         },
         {
           "name": "펜타플렉스 로고 하프타이즈",
@@ -31757,9 +31757,9 @@
           "gross": 75000,
           "payment": 60000,
           "orders": 0,
-          "source_item_id": null,
+          "source_order": "20261204-0000028",
           "source_order_item": "20261204-0000028-04",
-          "option_quantities": null
+          "refund_id": null
         },
         {
           "name": "ICE LITE 러닝캡 블랙",
@@ -31769,9 +31769,9 @@
           "gross": 49000,
           "payment": 38000,
           "orders": 0,
-          "source_item_id": null,
+          "source_order": "20261204-0000028",
           "source_order_item": "20261204-0000028-05",
-          "option_quantities": null
+          "refund_id": null
         },
         {
           "name": "ICE LITE 페이서스 러닝캡 라벤더",
@@ -31781,9 +31781,9 @@
           "gross": 49000,
           "payment": 39200,
           "orders": 0,
-          "source_item_id": null,
+          "source_order": "20261204-0000028",
           "source_order_item": "20261204-0000028-06",
-          "option_quantities": null
+          "refund_id": null
         },
         {
           "name": "스포츠 러닝 크루삭스",
@@ -31793,9 +31793,9 @@
           "gross": 9200,
           "payment": 4900,
           "orders": 1,
-          "source_item_id": null,
+          "source_order": "20261204-0000014",
           "source_order_item": "20261204-0000014-01",
-          "option_quantities": null
+          "refund_id": null
         },
         {
           "name": "퀵드라이 베이직 나시",
@@ -31805,9 +31805,9 @@
           "gross": 39000,
           "payment": 7800,
           "orders": 0,
-          "source_item_id": null,
+          "source_order": "20261204-0000014",
           "source_order_item": "20261204-0000014-02",
-          "option_quantities": null
+          "refund_id": null
         },
         {
           "name": "신규 결제 배송비 (상품 배분 제외)",
@@ -31817,9 +31817,9 @@
           "gross": 0,
           "payment": 6000,
           "orders": 0,
-          "source_item_id": null,
+          "source_order": null,
           "source_order_item": null,
-          "option_quantities": null
+          "refund_id": null
         },
         {
           "name": "주문 쿠폰 (상품 배분 제외)",
@@ -31829,24 +31829,41 @@
           "gross": 0,
           "payment": -77200,
           "orders": 0,
-          "source_item_id": null,
+          "source_order": null,
           "source_order_item": null,
-          "option_quantities": null
+          "refund_id": null
         },
         {
-          "name": "일별 매출 완료 환불 (상품별 배분 제외)",
+          "name": "ESSENTIAL HEAT 올인원 러닝탑",
+          "color": "",
+          "size": "L",
+          "qty": -1,
+          "gross": 0,
+          "payment": -87200,
+          "orders": 0,
+          "source_order": "20261115-0000017",
+          "source_order_item": "20261115-0000017-01",
+          "refund_id": "C20261123-0003664"
+        },
+        {
+          "name": "완료 환불 주문쿠폰 반환 (상품 배분 제외)",
           "color": "",
           "size": "",
           "qty": 0,
           "gross": 0,
-          "payment": -82200,
+          "payment": 5000,
           "orders": 0,
-          "source_item_id": null,
-          "source_order_item": null,
-          "option_quantities": null
+          "source_order": "20261115-0000017",
+          "source_order_item": "20261115-0000017-01",
+          "refund_id": "C20261123-0003664"
         }
       ],
-      "paid_items_verified": true
+      "paid_items_verified": true,
+      "paid_qty": 16,
+      "refund_items_verified": true,
+      "verified_refund_qty": 1,
+      "pending_refund_amount": 0,
+      "qty_basis": "paid16_minus_completed_refund1"
     },
     {
       "retailer": "무신사",
@@ -32048,11 +32065,6 @@
           "unallocated_qty": -1
         }
       ]
-    },
-    {
-      "retailer": "자사몰",
-      "reason": "판매상품·옵션·수량·상품별 금액 확인 완료. 완료환불의 상품/수량만 월말 전체자료 대사 대기.",
-      "source_order": "20261204-0000094"
     }
   ],
   "refund_review_status": "month_end_data_pending",
@@ -32077,7 +32089,8 @@
     "세트·1+1 원본금융수량보존, 확인된단품옵션만재고판매수량에연결. WMS실재고중복차감없음.",
     "환불완료목록에없는반품·교환추적중지. 월말전체자료로정산대사.",
     "기존날짜·재고·사용자수정파일보존, 인증정보저장없음.",
-    "2026-12-08: 판매 상품별 금액 원본 대사 완료. 주문 합산 결제액 조정 행 제거. 기존 일별 순매출과 판매옵션·수량·재고 보존. 환불 수량을 임의로 확정하지 않음."
+    "2026-12-08: 판매 상품별 금액 원본 대사 완료. 주문 합산 결제액 조정 행 제거. 기존 일별 순매출과 판매옵션·수량·재고 보존. 환불 수량을 임의로 확정하지 않음.",
+    "2026-12-08: 12/4 환불완료82,200원 상품 L 1개 연결. 판매16개-완료환불1개=순수량15개. 12/4 자사몰 상세만 완료. 다른4일의 미확인 환불123500원과 대기 상태는 그대로 보존."
   ]
 },
   {

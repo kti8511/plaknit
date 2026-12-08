@@ -198935,37 +198935,53 @@
     "catalog_status": "adjustment"
   },
   {
-    "retailer": "자사몰",
-    "mall_no": "",
-    "name": "일별 매출 완료 환불 (상품별 배분 제외)",
-    "color": "",
-    "size": "",
-    "qty": 0,
-    "gross": 0,
-    "payment": -82200,
-    "orders": 0,
-    "avg_unit": 0,
-    "source_type": "정산조정",
-    "match_status": "비상품",
-    "match_sku": "",
-    "standard_name": "일별 매출 완료 환불 (상품별 배분 제외)",
-    "received_qty": 0,
-    "stock_qty": 0,
-    "qty_verified": true,
-    "items_verified": true,
-    "options_verified": true,
-    "daily": [
-      {
-        "date": "2026-12-04",
-        "qty": 0,
-        "gross": 0,
-        "payment": -82200,
-        "orders": 0
-      }
-    ],
-    "source_note": "공식 일별 매출 원본 기준. 상품 및 환불배송비에 임의배분하지않음.",
-    "catalog_status": "adjustment"
-  },
+  "retailer": "자사몰",
+  "mall_no": "",
+  "color": "",
+  "size": "L",
+  "qty": -1,
+  "gross": 0,
+  "orders": 0,
+  "source_type": "상품",
+  "match_status": "검토필요",
+  "match_sku": "PE4OAM01BLK000L",
+  "standard_name": "ESSENTIAL HEAT 올인원 러닝탑 L",
+  "received_qty": 0,
+  "stock_qty": 106,
+  "qty_verified": true,
+  "items_verified": true,
+  "options_verified": true,
+  "refund_items_verified": true,
+  "source_order": "20261115-0000017",
+  "source_order_item": "20261115-0000017-01",
+  "refund_id": "C20261123-0003664",
+  "source_event": "completed_refund",
+  "source_note": "환불완료 상세 원본: 2026-12-04 11:14:20, 올인원 러닝탑 L 1개. 109000-21800-5000=82200원. 기존 환불 차감액을 상품 및 쿠폰 반환으로 재분류, 중복 차감 없음.",
+  "name": "ESSENTIAL HEAT 올인원 러닝탑",
+  "payment": -87200,
+  "avg_unit": 87200,
+  "daily": [
+    {
+      "date": "2026-12-04",
+      "qty": -1,
+      "gross": 0,
+      "payment": -87200,
+      "orders": 0
+    }
+  ],
+  "catalog_status": "matched",
+  "catalog_key": "code:SKU0000200345",
+  "catalog_name": "ESSENTIAL HEAT 올인원 러닝탑 L",
+  "catalog_keys": [
+    "code:SKU0000200345"
+  ],
+  "catalog_product": "ESSENTIAL HEAT 올인원 러닝탑",
+  "catalog_size": "L",
+  "catalog_method": "name_option",
+  "stock_name": "ESSENTIAL HEAT 올인원 러닝탑 L",
+  "stock_barcode": "PE4OAM01BLK000L",
+  "stock_match_exact": true
+},
   {
     "retailer": "무신사",
     "mall_no": "",
@@ -202355,6 +202371,42 @@
         "qty": 0,
         "gross": 0,
         "payment": 10000,
+        "orders": 0
+      }
+    ]
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "color": "",
+    "size": "",
+    "qty": 0,
+    "gross": 0,
+    "orders": 0,
+    "source_type": "정산조정",
+    "match_status": "비상품",
+    "match_sku": "",
+    "standard_name": "",
+    "received_qty": 0,
+    "stock_qty": 0,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "refund_items_verified": true,
+    "source_order": "20261115-0000017",
+    "source_order_item": "20261115-0000017-01",
+    "refund_id": "C20261123-0003664",
+    "source_event": "completed_refund",
+    "source_note": "환불완료 상세 원본: 2026-12-04 11:14:20, 올인원 러닝탑 L 1개. 109000-21800-5000=82200원. 기존 환불 차감액을 상품 및 쿠폰 반환으로 재분류, 중복 차감 없음.",
+    "name": "완료 환불 주문쿠폰 반환 (상품 배분 제외)",
+    "payment": 5000,
+    "avg_unit": 0,
+    "daily": [
+      {
+        "date": "2026-12-04",
+        "qty": 0,
+        "gross": 0,
+        "payment": 5000,
         "orders": 0
       }
     ]
