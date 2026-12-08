@@ -26441,10 +26441,10 @@
   "retailers": [
     {
       "retailer": "자사몰",
-      "payment": 429710,
+      "payment": 469610,
       "gross": 865700,
       "orders": 5,
-      "qty_verified": false,
+      "qty_verified": true,
       "items_verified": true,
       "items": [
         {
@@ -26580,18 +26580,6 @@
           "option_quantities": null
         },
         {
-          "name": "일별 매출 환불 대사액 (상품·수량 연결 미확인)",
-          "color": "",
-          "size": "",
-          "qty": 0,
-          "gross": 0,
-          "payment": -39900,
-          "orders": 0,
-          "source_item_id": null,
-          "source_order_item": null,
-          "option_quantities": null
-        },
-        {
           "name": "신규 결제 배송비 (상품 배분 제외)",
           "color": "",
           "size": "",
@@ -26616,7 +26604,7 @@
           "option_quantities": null
         }
       ],
-      "source": "Cafe24 일별 매출 순매출 및 결제일 품목주문별 원본 대조. 판매상세 확인 완료. 미연결 환불수량은 추정하지 않음. 2026-12-08 주문 상세 최초/상품별 할인 확인, 합산 결제액 및 상품별 금액 대기 해소.",
+      "source": "Cafe24 일별 매출 순매출 및 결제일 품목주문별 원본 대조. 판매상세 확인 완료. 미연결 환불수량은 추정하지 않음. 2026-12-08 주문 상세 최초/상품별 할인 확인, 합산 결제액 및 상품별 금액 대기 해소. 대표님2026-12-08확정: 미완료 환불은 차감하지 않고 판매상태 유지. 해당 미완료 차감 복원 및 상세 대기 해제.",
       "report": {
         "date": "2026-11-23",
         "channel": "자사몰",
@@ -26635,16 +26623,19 @@
         "paid": 520220,
         "refund": 90510,
         "net": 429710,
-        "item_reconciliation": "sales_items_verified_refund_link_pending"
+        "item_reconciliation": "sales_and_completed_refunds_verified_user_confirmed_uncompleted_excluded"
       },
       "qty": 9,
       "sold_qty": 10,
       "sold_qty_verified": true,
       "options_verified": true,
-      "pending_refund_amount": 39900,
+      "pending_refund_amount": 0,
       "item_payments_verified": true,
       "paid_items_verified": true,
-      "paid_qty_verified": true
+      "paid_qty_verified": true,
+      "refund_items_verified": true,
+      "refund_review_status": "completed_refunds_only_verified",
+      "qty_basis": "verified_sales_minus_completed_refunds_only"
     },
     {
       "retailer": "무신사",
@@ -26841,7 +26832,18 @@
     "9개 채널 순매출 확인. 자사몰 상품별 수량 미확정. 무신사 과거 주문 반품 1개 옵션 대기.",
     "자사몰 환불 및 무신사 음수 반품은 이미 차감됨.",
     "2026-11-30 보완: 자사몰 판매 상품·옵션·수량 확인 완료 (10개). 교환 추가품목 중복 집계 제외. 순매출 불변. 미연결 환불 39900원은 상품·수량 배분 대기.",
-    "2026-12-08: 판매 상품별 금액 원본 대사 완료. 주문 합산 결제액 조정 행 제거. 기존 일별 순매출과 판매옵션·수량·재고 보존. 환불 수량을 임의로 확정하지 않음."
+    "2026-12-08: 판매 상품별 금액 원본 대사 완료. 주문 합산 결제액 조정 행 제거. 기존 일별 순매출과 판매옵션·수량·재고 보존. 환불 수량을 임의로 확정하지 않음.",
+    "2026-12-08 대표님 정정: 미완료환불 39900원 차감 취소. 자사몰 429710→469610원. 상품·옵션·판매수량 및 완료환불 불변. 상세 대기 해제."
+  ],
+  "pending_details": [],
+  "not_completed_refunds_excluded": [
+    {
+      "retailer": "자사몰",
+      "amount": 39900,
+      "reason": "대표님이 환불 미완료로 확정. 매출 유지, 완료 전 차감 금지.",
+      "confirmed_date": "2026-12-08",
+      "previous_deduction": "일별 매출 환불 대사액 (상품·수량 연결 미확인)"
+    }
   ]
 },
   {
@@ -27184,7 +27186,7 @@
     },
     {
       "retailer": "자사몰",
-      "payment": 156000,
+      "payment": 197800,
       "qty": 6,
       "gross": 376000,
       "orders": 3,
@@ -27260,30 +27262,21 @@
           "source_item_id": "20261125-0000016-01",
           "source_order_item": null,
           "option_quantities": null
-        },
-        {
-          "name": "일별 매출 환불 대사액 (상품·수량 연결 미확인)",
-          "color": "",
-          "size": "",
-          "qty": 0,
-          "gross": 0,
-          "payment": -41800,
-          "orders": 0,
-          "source_item_id": null,
-          "source_order_item": null,
-          "option_quantities": null
         }
       ],
-      "source": "Cafe24 일별 매출 순매출 및 결제일 품목주문별 원본 대조. 판매상세 확인 완료. 미연결 환불수량은 추정하지 않음. 2026-12-08 주문 상세 최초/상품별 할인 확인, 합산 결제액 및 상품별 금액 대기 해소.",
-      "qty_verified": false,
+      "source": "Cafe24 일별 매출 순매출 및 결제일 품목주문별 원본 대조. 판매상세 확인 완료. 미연결 환불수량은 추정하지 않음. 2026-12-08 주문 상세 최초/상품별 할인 확인, 합산 결제액 및 상품별 금액 대기 해소. 대표님2026-12-08확정: 미완료 환불은 차감하지 않고 판매상태 유지. 해당 미완료 차감 복원 및 상세 대기 해제.",
+      "qty_verified": true,
       "items_verified": true,
       "sold_qty": 6,
       "sold_qty_verified": true,
       "options_verified": true,
-      "pending_refund_amount": 41800,
+      "pending_refund_amount": 0,
       "item_payments_verified": true,
       "paid_items_verified": true,
-      "paid_qty_verified": true
+      "paid_qty_verified": true,
+      "refund_items_verified": true,
+      "refund_review_status": "completed_refunds_only_verified",
+      "qty_basis": "verified_sales_minus_completed_refunds_only"
     },
     {
       "retailer": "29cm",
@@ -27455,7 +27448,18 @@
   "notes": [
     "순매출 확정. 자사몰 품목별 환불 대사는 미완료.",
     "2026-11-30 보완: 자사몰 판매 상품·옵션·수량 확인 완료 (6개). 교환 추가품목 중복 집계 제외. 순매출 불변. 미연결 환불 41800원은 상품·수량 배분 대기.",
-    "2026-12-08: 판매 상품별 금액 원본 대사 완료. 주문 합산 결제액 조정 행 제거. 기존 일별 순매출과 판매옵션·수량·재고 보존. 환불 수량을 임의로 확정하지 않음."
+    "2026-12-08: 판매 상품별 금액 원본 대사 완료. 주문 합산 결제액 조정 행 제거. 기존 일별 순매출과 판매옵션·수량·재고 보존. 환불 수량을 임의로 확정하지 않음.",
+    "2026-12-08 대표님 정정: 미완료환불 41800원 차감 취소. 자사몰 156000→197800원. 상품·옵션·판매수량 및 완료환불 불변. 상세 대기 해제."
+  ],
+  "pending_details": [],
+  "not_completed_refunds_excluded": [
+    {
+      "retailer": "자사몰",
+      "amount": 41800,
+      "reason": "대표님이 환불 미완료로 확정. 매출 유지, 완료 전 차감 금지.",
+      "confirmed_date": "2026-12-08",
+      "previous_deduction": "일별 매출 환불 대사액 (상품·수량 연결 미확인)"
+    }
   ]
 },
   {
@@ -29693,11 +29697,11 @@
     },
     {
       "retailer": "자사몰",
-      "payment": 514340,
+      "payment": 540240,
       "qty": 14,
       "gross": 904400,
       "orders": 9,
-      "qty_verified": false,
+      "qty_verified": true,
       "items_verified": true,
       "options_verified": true,
       "orders_verified": true,
@@ -29706,7 +29710,7 @@
       "completed_refund": 25900,
       "source_gross": 904400,
       "shipping": 9000,
-      "source": "일별 매출 순매출514340원 유지. 결제일 품목 목록 13행·14개·9주문. 결제업체 전체로 토스페이먼츠 제외 필터 해제.",
+      "source": "일별 매출 순매출514340원 유지. 결제일 품목 목록 13행·14개·9주문. 결제업체 전체로 토스페이먼츠 제외 필터 해제. 대표님2026-12-08확정: 미완료 환불은 차감하지 않고 판매상태 유지. 해당 미완료 차감 복원 및 상세 대기 해제.",
       "items": [
         {
           "name": "ICE LITE 오버핏 맨투맨",
@@ -29872,26 +29876,18 @@
           "orders": 0,
           "source_order": null,
           "source_order_item": null
-        },
-        {
-          "name": "일별 완료 환불 (월말 상품 대사 분리)",
-          "color": "",
-          "size": "",
-          "qty": 0,
-          "payment": -25900,
-          "gross": 0,
-          "orders": 0,
-          "source_order": null,
-          "source_order_item": null
         }
       ],
       "paid_qty": 14,
       "paid_qty_verified": true,
       "paid_item_rows": 13,
       "paid_items_verified": true,
-      "refund_items_verified": false,
-      "qty_basis": "paid_units_before_month_end_refund_item_reconciliation",
-      "gross_verified": true
+      "refund_items_verified": true,
+      "qty_basis": "verified_sales_minus_completed_refunds_only",
+      "gross_verified": true,
+      "item_payments_verified": true,
+      "pending_refund_amount": 0,
+      "refund_review_status": "completed_refunds_only_verified"
     },
     {
       "retailer": "ABC마트",
@@ -30001,7 +29997,17 @@
     "자사몰9주문·13품목행·판매14개 상세 연결. 결제업체 저장 필터에서 토스페이먼츠가 제외된 누락을 전체 선택으로 해결.",
     "자사몰 상품 할인 후541700 + 배송9000 - 주문쿠폰10460 - 완료환불25900 = 순매출514340. 네이버포인트 결제 포함.",
     "자사몰14개는 환불 품목 대사 전 판매수량이며 확정 순판매수량으로 표시하지 않음. 완료환불25900원의 상품별 배분과 수량은 월말 자료로 별도 대사하고 임의 차감하지 않음.",
-    "무신사 상품정보 및 기존 날짜·WMS 실재고·다른 사용자 수정은 변경하지 않음."
+    "무신사 상품정보 및 기존 날짜·WMS 실재고·다른 사용자 수정은 변경하지 않음.",
+    "2026-12-08 대표님 정정: 미완료환불 25900원 차감 취소. 자사몰 514340→540240원. 상품·옵션·판매수량 및 완료환불 불변. 상세 대기 해제."
+  ],
+  "not_completed_refunds_excluded": [
+    {
+      "retailer": "자사몰",
+      "amount": 25900,
+      "reason": "대표님이 환불 미완료로 확정. 매출 유지, 완료 전 차감 금지.",
+      "confirmed_date": "2026-12-08",
+      "previous_deduction": "일별 완료 환불 (월말 상품 대사 분리)"
+    }
   ]
 },
   {
@@ -32891,17 +32897,17 @@
   "retailers": [
     {
       "retailer": "자사몰",
-      "payment": 158700,
+      "payment": 174600,
       "qty": 13,
       "gross": 928400,
       "orders": 4,
       "items_verified": true,
       "paid_qty_verified": true,
       "options_verified": true,
-      "qty_verified": false,
+      "qty_verified": true,
       "item_payments_verified": true,
-      "source": "일별 매출 순매출액, 적립금 예치금 네이버포인트 포함 및 결제일 품목 목록",
-      "refund_review_status": "일별 순매출에 환불 포함, 상품별 미배분 조정 유지",
+      "source": "일별 매출 순매출액, 적립금 예치금 네이버포인트 포함 및 결제일 품목 목록 대표님2026-12-08확정: 미완료 환불은 차감하지 않고 판매상태 유지. 해당 미완료 차감 복원 및 상세 대기 해제.",
+      "refund_review_status": "completed_refunds_only_verified",
       "items": [
         {
           "name": "ESSENTIAL HEAT 올인원 러닝탑",
@@ -33108,18 +33114,6 @@
           "refund_id": null
         },
         {
-          "name": "완료 환불 잔액 (상품·수량 연결 미확인)",
-          "color": "",
-          "size": "",
-          "qty": 0,
-          "gross": 0,
-          "payment": -15900,
-          "orders": 0,
-          "source_order": null,
-          "source_order_item": null,
-          "refund_id": null
-        },
-        {
           "name": "[3차 리오더] ESSENTIAL HEAT 기모 러닝 후드",
           "color": "",
           "size": "M",
@@ -33157,10 +33151,10 @@
         }
       ],
       "paid_qty": 15,
-      "refund_items_verified": false,
+      "refund_items_verified": true,
       "verified_refund_qty": 2,
-      "pending_refund_amount": 15900,
-      "qty_basis": "paid15_minus_verified_refund2_before_unallocated_refund_reconciliation"
+      "pending_refund_amount": 0,
+      "qty_basis": "verified_sales_minus_completed_refunds_only"
     },
     {
       "retailer": "무신사",
@@ -33377,10 +33371,6 @@
   "excluded_retailers": [],
   "pending_details": [
     {
-      "retailer": "자사몰",
-      "reason": "판매15개 상세 완료. 환불완료122200원/후드M·팬츠M 각1개 원본 연결 완료. 잔여15900원만 상품·수량 대사 필요."
-    },
-    {
       "retailer": "무신사",
       "reason": "통계 음수반품 3개 금액 수량 반영 완료. 반품 옵션은 월말 자료로 대사."
     }
@@ -33390,7 +33380,17 @@
     "대표님 4XR 1건 41900원 직접 확정 추가. 9채널 매출 254240원 반영. 미확인 환불 정산완료로 표시하지 않음.",
     "자사몰 판매 상품 옵션 수량 확인 완료. 일별 순매출 기준, 배송비 쿠폰 환불은 별도 조정.",
     "과거 데이터와 WMS 실재고 보존. 미확인 환불은 0건으로 확정하지 않음.",
-    "2026-12-08 환불완료 원본122200원은 기존 차감액을 상품2개 및 쿠폰 반환으로 재분류. 일별 순매출158700원/전체254240원과 WMS 재고는 불변. 미확인15900원은 수량 추정하지 않음."
+    "2026-12-08 환불완료 원본122200원은 기존 차감액을 상품2개 및 쿠폰 반환으로 재분류. 일별 순매출158700원/전체254240원과 WMS 재고는 불변. 미확인15900원은 수량 추정하지 않음.",
+    "2026-12-08 대표님 정정: 미완료환불 15900원 차감 취소. 자사몰 158700→174600원. 상품·옵션·판매수량 및 완료환불 불변. 상세 대기 해제."
+  ],
+  "not_completed_refunds_excluded": [
+    {
+      "retailer": "자사몰",
+      "amount": 15900,
+      "reason": "대표님이 환불 미완료로 확정. 매출 유지, 완료 전 차감 금지.",
+      "confirmed_date": "2026-12-08",
+      "previous_deduction": "완료 환불 잔액 (상품·수량 연결 미확인)"
+    }
   ]
 }
 ]

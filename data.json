@@ -182892,41 +182892,6 @@
     "catalog_reason": "세트·팩 구성 확인"
   },
   {
-    "retailer": "자사몰",
-    "mall_no": "",
-    "name": "일별 매출 환불 대사액 (상품·수량 연결 미확인)",
-    "standard_name": "일별 매출 환불 대사액 (상품·수량 연결 미확인)",
-    "color": "",
-    "size": "",
-    "match_sku": "",
-    "stock_qty": 0,
-    "received_qty": 0,
-    "avg_unit": 0,
-    "source_type": "정산조정",
-    "match_status": "비상품",
-    "items_verified": true,
-    "options_verified": true,
-    "qty": 0,
-    "payment": -39900,
-    "gross": 0,
-    "orders": 0,
-    "daily": [
-      {
-        "date": "2026-11-23",
-        "qty": 0,
-        "payment": -39900,
-        "gross": 0,
-        "orders": 0
-      }
-    ],
-    "qty_verified": false,
-    "source_note": "순매출에는 이미 포함된 금액. 완료 환불·취소·반품 목록에서 연결 상품 미확인. 수량 0은 환불 없음이 아니라 배분 제외를 뜻함.",
-    "stock_name": "",
-    "stock_barcode": "",
-    "stock_match_exact": false,
-    "catalog_status": "adjustment"
-  },
-  {
     "retailer": "무신사",
     "mall_no": "",
     "name": "퀵드라이 세미 오버핏 티셔츠",
@@ -184689,41 +184654,6 @@
     "stock_match_exact": false,
     "catalog_status": "unresolved",
     "catalog_reason": "원본 색상 미기재"
-  },
-  {
-    "retailer": "자사몰",
-    "mall_no": "",
-    "name": "일별 매출 환불 대사액 (상품·수량 연결 미확인)",
-    "standard_name": "일별 매출 환불 대사액 (상품·수량 연결 미확인)",
-    "color": "",
-    "size": "",
-    "match_sku": "",
-    "stock_qty": 0,
-    "received_qty": 0,
-    "avg_unit": 0,
-    "source_type": "정산조정",
-    "match_status": "비상품",
-    "items_verified": true,
-    "options_verified": true,
-    "qty": 0,
-    "payment": -41800,
-    "gross": 0,
-    "orders": 0,
-    "daily": [
-      {
-        "date": "2026-11-25",
-        "qty": 0,
-        "payment": -41800,
-        "gross": 0,
-        "orders": 0
-      }
-    ],
-    "qty_verified": false,
-    "source_note": "순매출에는 이미 포함된 금액. 완료 환불·취소·반품 목록에서 연결 상품 미확인. 수량 0은 환불 없음이 아니라 배분 제외를 뜻함.",
-    "stock_name": "",
-    "stock_barcode": "",
-    "stock_match_exact": false,
-    "catalog_status": "adjustment"
   },
   {
     "retailer": "무신사",
@@ -193748,34 +193678,6 @@
     ]
   },
   {
-    "retailer": "자사몰",
-    "mall_no": "",
-    "name": "일별 완료 환불 (월말 상품 대사 분리)",
-    "color": "",
-    "size": "",
-    "qty": 0,
-    "gross": 0,
-    "payment": -25900,
-    "orders": 0,
-    "avg_unit": 0,
-    "source_type": "정산조정",
-    "match_status": "비상품",
-    "match_sku": "",
-    "standard_name": "",
-    "received_qty": 0,
-    "stock_qty": 0,
-    "source_note": "일별 매출 순매출514340원과의 대사 조정. 배송비·쿠폰·상품 미특정 환불을 임의 옵션에 배분하지 않음. 환불 품목·수량은 월말 자료로 대사.",
-    "daily": [
-      {
-        "date": "2026-12-01",
-        "qty": 0,
-        "gross": 0,
-        "payment": -25900,
-        "orders": 0
-      }
-    ]
-  },
-  {
     "retailer": "무신사",
     "mall_no": "",
     "name": "ICE LITE 세미오버핏 맨투맨 옵션 합산 순매출 (옵션별 배분 제외)",
@@ -201828,39 +201730,6 @@
     "source_note": "공식 일별 순매출에 포함된 금액. 상품별 또는 수량에 임의 배분하지 않음.",
     "catalog_status": "adjustment"
   },
-  {
-  "retailer": "자사몰",
-  "mall_no": "",
-  "name": "완료 환불 잔액 (상품·수량 연결 미확인)",
-  "color": "",
-  "size": "",
-  "qty": 0,
-  "gross": 0,
-  "payment": -15900,
-  "orders": 0,
-  "avg_unit": 0,
-  "source_type": "정산조정",
-  "match_status": "비상품",
-  "match_sku": "",
-  "standard_name": "일별 매출 완료 환불 (상품별 배분 제외)",
-  "received_qty": 0,
-  "stock_qty": 0,
-  "qty_verified": false,
-  "items_verified": true,
-  "options_verified": true,
-  "daily": [
-    {
-      "date": "2026-12-07",
-      "qty": 0,
-      "gross": 0,
-      "payment": -15900,
-      "orders": 0
-    }
-  ],
-  "source_note": "일별 환불138100원 중 원본 확인122200원을 상품2개와 쿠폰 반환으로 분리. 나머지15900원은 원본 연결 대기, 수량 추정 없음.",
-  "catalog_status": "adjustment",
-  "refund_items_verified": false
-},
   {
     "retailer": "무신사",
     "mall_no": "",
