@@ -18,6 +18,24 @@
     ]
   },
   {
+    "date": "2026-03-31",
+    "retailers": [
+      {
+        "retailer": "기타",
+        "qty": 0,
+        "payment": 9000000,
+        "orders": 1,
+        "items": [
+          {
+            "name": "대명인터내셔널 3월 납품",
+            "qty": 0,
+            "payment": 9000000
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-04-01",
     "retailers": [
       {
