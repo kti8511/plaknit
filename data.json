@@ -133126,33 +133126,33 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "name": "[1+1] 퀵드라이 코어 로고 티셔츠 세트 결제액 (구성품 배분 제외)",
     "color": "블랙 블랙",
     "size": "L",
-    "qty": 4,
+    "qty": 0,
     "gross": 336000,
     "payment": 781783,
     "avg_unit": 195446,
     "orders": 1,
-    "source_type": "상품",
+    "source_type": "정산조정",
     "daily": [
       {
         "date": "2026-06-09",
-        "qty": 1,
+        "qty": 0,
         "gross": 84000,
         "payment": 45202,
         "orders": 1
       },
       {
         "date": "2026-07-13",
-        "qty": 1,
+        "qty": 0,
         "gross": 84000,
         "payment": 650570,
         "orders": 0
       },
       {
         "date": "2026-08-22",
-        "qty": 2,
+        "qty": 0,
         "gross": 168000,
         "payment": 86011,
         "orders": 0
@@ -133165,7 +133165,7 @@
         "orders": 0
       }
     ],
-    "match_status": "매칭완료",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[1+1] 퀵드라이 코어 로고 티셔츠_블랙 블랙-L",
     "received_qty": 0,
@@ -133174,7 +133174,135 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "블랙",
+    "size": "L",
+    "qty": 4,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-06-09",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      },
+      {
+        "date": "2026-07-13",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      },
+      {
+        "date": "2026-08-22",
+        "qty": 2,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      },
+      {
+        "date": "2026-10-21",
+        "qty": 0,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05BLK000L",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 블랙 L",
+    "received_qty": 0,
+    "stock_qty": 1,
+    "stock_barcode": "PE2TSM05BLK000L",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 블랙 L",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "catalog_key": "code:SKU0000180250",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 블랙 L",
+    "catalog_keys": [
+      "code:SKU0000180250"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 블랙",
+    "catalog_size": "L",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "블랙",
+    "size": "L",
+    "qty": 4,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-06-09",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      },
+      {
+        "date": "2026-07-13",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      },
+      {
+        "date": "2026-08-22",
+        "qty": 2,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      },
+      {
+        "date": "2026-10-21",
+        "qty": 0,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05BLK000L",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 블랙 L",
+    "received_qty": 0,
+    "stock_qty": 1,
+    "stock_barcode": "PE2TSM05BLK000L",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 블랙 L",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "catalog_key": "code:SKU0000180250",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 블랙 L",
+    "catalog_keys": [
+      "code:SKU0000180250"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 블랙",
+    "catalog_size": "L",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -133532,32 +133660,32 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "name": "[1+1] 퀵드라이 코어 로고 티셔츠 세트 결제액 (구성품 배분 제외)",
     "color": "블랙 블랙",
     "size": "2XL",
-    "qty": 2,
+    "qty": 0,
     "gross": 168000,
     "payment": 85487,
     "avg_unit": 42744,
     "orders": 2,
-    "source_type": "상품",
+    "source_type": "정산조정",
     "daily": [
       {
         "date": "2026-06-10",
-        "qty": 1,
+        "qty": 0,
         "gross": 84000,
         "payment": 51031,
         "orders": 1
       },
       {
         "date": "2026-06-25",
-        "qty": 1,
+        "qty": 0,
         "gross": 84000,
         "payment": 34456,
         "orders": 1
       }
     ],
-    "match_status": "매칭완료",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[1+1] 퀵드라이 코어 로고 티셔츠_블랙 블랙-2XL",
     "received_qty": 0,
@@ -133566,7 +133694,107 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "블랙",
+    "size": "2XL",
+    "qty": 2,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-06-10",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      },
+      {
+        "date": "2026-06-25",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05BLK02XL",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 블랙 2XL",
+    "received_qty": 0,
+    "stock_qty": 0,
+    "stock_barcode": "PE2TSM05BLK02XL",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 블랙 2XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "catalog_key": "code:SKU0000180252",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 블랙 2XL",
+    "catalog_keys": [
+      "code:SKU0000180252"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 블랙",
+    "catalog_size": "2XL",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "블랙",
+    "size": "2XL",
+    "qty": 2,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-06-10",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      },
+      {
+        "date": "2026-06-25",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05BLK02XL",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 블랙 2XL",
+    "received_qty": 0,
+    "stock_qty": 0,
+    "stock_barcode": "PE2TSM05BLK02XL",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 블랙 2XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "catalog_key": "code:SKU0000180252",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 블랙 2XL",
+    "catalog_keys": [
+      "code:SKU0000180252"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 블랙",
+    "catalog_size": "2XL",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -134785,25 +135013,25 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "name": "[1+1] 퀵드라이 코어 로고 티셔츠 세트 결제액 (구성품 배분 제외)",
     "color": "블랙 화이트",
     "size": "2XL",
-    "qty": 1,
+    "qty": 0,
     "gross": 84000,
     "payment": 67650,
     "avg_unit": 67650,
     "orders": 1,
-    "source_type": "상품",
+    "source_type": "정산조정",
     "daily": [
       {
         "date": "2026-06-15",
-        "qty": 1,
+        "qty": 0,
         "gross": 84000,
         "payment": 67650,
         "orders": 1
       }
     ],
-    "match_status": "매칭완료",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[1+1] 퀵드라이 코어 로고 티셔츠_블랙 화이트-2XL",
     "received_qty": 0,
@@ -134812,7 +135040,93 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "블랙",
+    "size": "2XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-06-15",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05BLK02XL",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 블랙 2XL",
+    "received_qty": 0,
+    "stock_qty": 0,
+    "stock_barcode": "PE2TSM05BLK02XL",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 블랙 2XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "catalog_key": "code:SKU0000180252",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 블랙 2XL",
+    "catalog_keys": [
+      "code:SKU0000180252"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 블랙",
+    "catalog_size": "2XL",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "화이트",
+    "size": "2XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-06-15",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05WHT02XL",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 화이트 2XL",
+    "received_qty": 0,
+    "stock_qty": 5,
+    "stock_barcode": "PE2TSM05WHT02XL",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 화이트 2XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "catalog_key": "code:SKU0000180247",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 화이트 2XL",
+    "catalog_keys": [
+      "code:SKU0000180247"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 화이트",
+    "catalog_size": "2XL",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -135183,53 +135497,53 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "name": "[1+1] 퀵드라이 코어 로고 티셔츠 세트 결제액 (구성품 배분 제외)",
     "color": "블랙 화이트",
     "size": "L",
-    "qty": 5,
+    "qty": 0,
     "gross": 420000,
     "payment": 323035,
     "avg_unit": 64607,
     "orders": 5,
-    "source_type": "상품",
+    "source_type": "정산조정",
     "daily": [
       {
         "date": "2026-06-16",
-        "qty": 1,
+        "qty": 0,
         "gross": 84000,
         "payment": 33922,
         "orders": 1
       },
       {
         "date": "2026-06-25",
-        "qty": 1,
+        "qty": 0,
         "gross": 84000,
         "payment": 34456,
         "orders": 1
       },
       {
         "date": "2026-07-04",
-        "qty": 1,
+        "qty": 0,
         "gross": 84000,
         "payment": 37247,
         "orders": 1
       },
       {
         "date": "2026-07-14",
-        "qty": 1,
+        "qty": 0,
         "gross": 84000,
         "payment": 173418,
         "orders": 1
       },
       {
         "date": "2026-09-01",
-        "qty": 1,
+        "qty": 0,
         "gross": 84000,
         "payment": 43992,
         "orders": 1
       }
     ],
-    "match_status": "매칭완료",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[1+1] 퀵드라이 코어 로고 티셔츠_블랙 화이트-L",
     "received_qty": 0,
@@ -135238,7 +135552,149 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "블랙",
+    "size": "L",
+    "qty": 5,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-06-16",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      },
+      {
+        "date": "2026-06-25",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      },
+      {
+        "date": "2026-07-04",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      },
+      {
+        "date": "2026-07-14",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      },
+      {
+        "date": "2026-09-01",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05BLK000L",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 블랙 L",
+    "received_qty": 0,
+    "stock_qty": 1,
+    "stock_barcode": "PE2TSM05BLK000L",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 블랙 L",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "catalog_key": "code:SKU0000180250",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 블랙 L",
+    "catalog_keys": [
+      "code:SKU0000180250"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 블랙",
+    "catalog_size": "L",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "화이트",
+    "size": "L",
+    "qty": 5,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-06-16",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      },
+      {
+        "date": "2026-06-25",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      },
+      {
+        "date": "2026-07-04",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      },
+      {
+        "date": "2026-07-14",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      },
+      {
+        "date": "2026-09-01",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05WHT000L",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 화이트 L",
+    "received_qty": 0,
+    "stock_qty": 12,
+    "stock_barcode": "PE2TSM05WHT000L",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 화이트 L",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "catalog_key": "code:SKU0000180245",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 화이트 L",
+    "catalog_keys": [
+      "code:SKU0000180245"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 화이트",
+    "catalog_size": "L",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -138251,32 +138707,32 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "name": "[1+1] 퀵드라이 코어 로고 티셔츠 세트 결제액 (구성품 배분 제외)",
     "color": "블랙 화이트",
     "size": "M",
-    "qty": 2,
+    "qty": 0,
     "gross": 168000,
     "payment": 66507,
     "avg_unit": 33254,
     "orders": 2,
-    "source_type": "상품",
+    "source_type": "정산조정",
     "daily": [
       {
         "date": "2026-06-18",
-        "qty": 1,
+        "qty": 0,
         "gross": 84000,
         "payment": 32051,
         "orders": 1
       },
       {
         "date": "2026-06-25",
-        "qty": 1,
+        "qty": 0,
         "gross": 84000,
         "payment": 34456,
         "orders": 1
       }
     ],
-    "match_status": "매칭완료",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[1+1] 퀵드라이 코어 로고 티셔츠_블랙 화이트-M",
     "received_qty": 0,
@@ -138285,7 +138741,107 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "블랙",
+    "size": "M",
+    "qty": 2,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-06-18",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      },
+      {
+        "date": "2026-06-25",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05BLK000M",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 블랙 M",
+    "received_qty": 0,
+    "stock_qty": 1,
+    "stock_barcode": "PE2TSM05BLK000M",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 블랙 M",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "catalog_key": "code:SKU0000180249",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 블랙 M",
+    "catalog_keys": [
+      "code:SKU0000180249"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 블랙",
+    "catalog_size": "M",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "화이트",
+    "size": "M",
+    "qty": 2,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-06-18",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      },
+      {
+        "date": "2026-06-25",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05WHT000M",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 화이트 M",
+    "received_qty": 0,
+    "stock_qty": 12,
+    "stock_barcode": "PE2TSM05WHT000M",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 화이트 M",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "catalog_key": "code:SKU0000180244",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 화이트 M",
+    "catalog_keys": [
+      "code:SKU0000180244"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 화이트",
+    "catalog_size": "M",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -142519,39 +143075,39 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "name": "[1+1] 퀵드라이 코어 로고 티셔츠 세트 결제액 (구성품 배분 제외)",
     "color": "화이트 화이트",
     "size": "XL",
-    "qty": 3,
+    "qty": 0,
     "gross": 252000,
     "payment": 133299,
     "avg_unit": 44433,
     "orders": 1,
-    "source_type": "상품",
+    "source_type": "정산조정",
     "daily": [
       {
         "date": "2026-06-25",
-        "qty": 1,
+        "qty": 0,
         "gross": 84000,
         "payment": 34456,
         "orders": 1
       },
       {
         "date": "2026-08-18",
-        "qty": 1,
+        "qty": 0,
         "gross": 84000,
         "payment": 53786,
         "orders": 0
       },
       {
         "date": "2026-08-20",
-        "qty": 1,
+        "qty": 0,
         "gross": 84000,
         "payment": 45057,
         "orders": 0
       }
     ],
-    "match_status": "매칭완료",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[1+1] 퀵드라이 코어 로고 티셔츠_화이트 화이트-XL",
     "received_qty": 0,
@@ -142560,7 +143116,121 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "화이트",
+    "size": "XL",
+    "qty": 3,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-06-25",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      },
+      {
+        "date": "2026-08-18",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      },
+      {
+        "date": "2026-08-20",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05WHT00XL",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 화이트 XL",
+    "received_qty": 0,
+    "stock_qty": 8,
+    "stock_barcode": "PE2TSM05WHT00XL",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 화이트 XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "catalog_key": "code:SKU0000180246",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 화이트 XL",
+    "catalog_keys": [
+      "code:SKU0000180246"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 화이트",
+    "catalog_size": "XL",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "화이트",
+    "size": "XL",
+    "qty": 3,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-06-25",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      },
+      {
+        "date": "2026-08-18",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      },
+      {
+        "date": "2026-08-20",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05WHT00XL",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 화이트 XL",
+    "received_qty": 0,
+    "stock_qty": 8,
+    "stock_barcode": "PE2TSM05WHT00XL",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 화이트 XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "catalog_key": "code:SKU0000180246",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 화이트 XL",
+    "catalog_keys": [
+      "code:SKU0000180246"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 화이트",
+    "catalog_size": "XL",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -143739,25 +144409,25 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "name": "[1+1] 퀵드라이 코어 로고 티셔츠 세트 결제액 (구성품 배분 제외)",
     "color": "화이트 화이트",
     "size": "2XL",
-    "qty": 1,
+    "qty": 0,
     "gross": 84000,
     "payment": 37013,
     "avg_unit": 37013,
     "orders": 1,
-    "source_type": "상품",
+    "source_type": "정산조정",
     "daily": [
       {
         "date": "2026-06-29",
-        "qty": 1,
+        "qty": 0,
         "gross": 84000,
         "payment": 37013,
         "orders": 1
       }
     ],
-    "match_status": "매칭완료",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[1+1] 퀵드라이 코어 로고 티셔츠_화이트 화이트-2XL",
     "received_qty": 0,
@@ -143766,7 +144436,93 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "화이트",
+    "size": "2XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-06-29",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05WHT02XL",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 화이트 2XL",
+    "received_qty": 0,
+    "stock_qty": 5,
+    "stock_barcode": "PE2TSM05WHT02XL",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 화이트 2XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "catalog_key": "code:SKU0000180247",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 화이트 2XL",
+    "catalog_keys": [
+      "code:SKU0000180247"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 화이트",
+    "catalog_size": "2XL",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "화이트",
+    "size": "2XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-06-29",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05WHT02XL",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 화이트 2XL",
+    "received_qty": 0,
+    "stock_qty": 5,
+    "stock_barcode": "PE2TSM05WHT02XL",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 화이트 2XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "catalog_key": "code:SKU0000180247",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 화이트 2XL",
+    "catalog_keys": [
+      "code:SKU0000180247"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 화이트",
+    "catalog_size": "2XL",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -148915,39 +149671,39 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "name": "[1+1] 퀵드라이 코어 로고 티셔츠 세트 결제액 (구성품 배분 제외)",
     "color": "블랙 화이트",
     "size": "XL",
-    "qty": 4,
+    "qty": 0,
     "gross": 336000,
     "payment": 166363,
     "avg_unit": 41591,
     "orders": 9,
-    "source_type": "상품",
+    "source_type": "정산조정",
     "daily": [
       {
         "date": "2026-07-15",
-        "qty": 1,
+        "qty": 0,
         "gross": 84000,
         "payment": 44618,
         "orders": 1
       },
       {
         "date": "2026-07-24",
-        "qty": 2,
+        "qty": 0,
         "gross": 168000,
         "payment": 81243,
         "orders": 8
       },
       {
         "date": "2026-08-14",
-        "qty": 1,
+        "qty": 0,
         "gross": 84000,
         "payment": 40502,
         "orders": 0
       }
     ],
-    "match_status": "매칭완료",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[1+1] 퀵드라이 코어 로고 티셔츠_블랙 화이트-XL",
     "received_qty": 0,
@@ -148956,7 +149712,121 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "블랙",
+    "size": "XL",
+    "qty": 4,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-07-15",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      },
+      {
+        "date": "2026-07-24",
+        "qty": 2,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      },
+      {
+        "date": "2026-08-14",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05BLK00XL",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 블랙 XL",
+    "received_qty": 0,
+    "stock_qty": 5,
+    "stock_barcode": "PE2TSM05BLK00XL",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 블랙 XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "catalog_key": "code:SKU0000180251",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 블랙 XL",
+    "catalog_keys": [
+      "code:SKU0000180251"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 블랙",
+    "catalog_size": "XL",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "화이트",
+    "size": "XL",
+    "qty": 4,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-07-15",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      },
+      {
+        "date": "2026-07-24",
+        "qty": 2,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      },
+      {
+        "date": "2026-08-14",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05WHT00XL",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 화이트 XL",
+    "received_qty": 0,
+    "stock_qty": 8,
+    "stock_barcode": "PE2TSM05WHT00XL",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 화이트 XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "catalog_key": "code:SKU0000180246",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 화이트 XL",
+    "catalog_keys": [
+      "code:SKU0000180246"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 화이트",
+    "catalog_size": "XL",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -149305,32 +150175,32 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "name": "[1+1] 퀵드라이 코어 로고 티셔츠 세트 결제액 (구성품 배분 제외)",
     "color": "블랙 블랙",
     "size": "M",
-    "qty": 2,
+    "qty": 0,
     "gross": 168000,
     "payment": 113002,
     "avg_unit": 56501,
     "orders": 1,
-    "source_type": "상품",
+    "source_type": "정산조정",
     "daily": [
       {
         "date": "2026-07-17",
-        "qty": 1,
+        "qty": 0,
         "gross": 84000,
         "payment": 46872,
         "orders": 0
       },
       {
         "date": "2026-08-11",
-        "qty": 1,
+        "qty": 0,
         "gross": 84000,
         "payment": 66130,
         "orders": 1
       }
     ],
-    "match_status": "매칭완료",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[1+1] 퀵드라이 코어 로고 티셔츠_블랙 블랙-M",
     "received_qty": 0,
@@ -149339,7 +150209,107 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "블랙",
+    "size": "M",
+    "qty": 2,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-07-17",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      },
+      {
+        "date": "2026-08-11",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05BLK000M",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 블랙 M",
+    "received_qty": 0,
+    "stock_qty": 1,
+    "stock_barcode": "PE2TSM05BLK000M",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 블랙 M",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "catalog_key": "code:SKU0000180249",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 블랙 M",
+    "catalog_keys": [
+      "code:SKU0000180249"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 블랙",
+    "catalog_size": "M",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "블랙",
+    "size": "M",
+    "qty": 2,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-07-17",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      },
+      {
+        "date": "2026-08-11",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05BLK000M",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 블랙 M",
+    "received_qty": 0,
+    "stock_qty": 1,
+    "stock_barcode": "PE2TSM05BLK000M",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 블랙 M",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "catalog_key": "code:SKU0000180249",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 블랙 M",
+    "catalog_keys": [
+      "code:SKU0000180249"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 블랙",
+    "catalog_size": "M",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -150131,32 +151101,32 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "name": "[1+1] 퀵드라이 코어 로고 티셔츠 세트 결제액 (구성품 배분 제외)",
     "color": "블랙 블랙",
     "size": "XL",
-    "qty": 2,
+    "qty": 0,
     "gross": 168000,
     "payment": 93884,
     "avg_unit": 46942,
     "orders": 0,
-    "source_type": "상품",
+    "source_type": "정산조정",
     "daily": [
       {
         "date": "2026-07-22",
-        "qty": 1,
+        "qty": 0,
         "gross": 84000,
         "payment": 59728,
         "orders": 0
       },
       {
         "date": "2026-08-21",
-        "qty": 1,
+        "qty": 0,
         "gross": 84000,
         "payment": 34156,
         "orders": 0
       }
     ],
-    "match_status": "매칭완료",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[1+1] 퀵드라이 코어 로고 티셔츠_블랙 블랙-XL",
     "received_qty": 0,
@@ -150165,7 +151135,107 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "블랙",
+    "size": "XL",
+    "qty": 2,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-07-22",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      },
+      {
+        "date": "2026-08-21",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05BLK00XL",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 블랙 XL",
+    "received_qty": 0,
+    "stock_qty": 5,
+    "stock_barcode": "PE2TSM05BLK00XL",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 블랙 XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "catalog_key": "code:SKU0000180251",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 블랙 XL",
+    "catalog_keys": [
+      "code:SKU0000180251"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 블랙",
+    "catalog_size": "XL",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "블랙",
+    "size": "XL",
+    "qty": 2,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-07-22",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      },
+      {
+        "date": "2026-08-21",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05BLK00XL",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 블랙 XL",
+    "received_qty": 0,
+    "stock_qty": 5,
+    "stock_barcode": "PE2TSM05BLK00XL",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 블랙 XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "catalog_key": "code:SKU0000180251",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 블랙 XL",
+    "catalog_keys": [
+      "code:SKU0000180251"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 블랙",
+    "catalog_size": "XL",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -151827,25 +152897,25 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/1 이후 출고)",
+    "name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/1 이후 출고) 세트 결제액 (구성품 배분 제외)",
     "color": "블랙 화이트",
     "size": "XL",
-    "qty": 1,
+    "qty": 0,
     "gross": 84000,
     "payment": 48119,
     "avg_unit": 48119,
     "orders": 0,
-    "source_type": "상품",
+    "source_type": "정산조정",
     "daily": [
       {
         "date": "2026-07-30",
-        "qty": 1,
+        "qty": 0,
         "gross": 84000,
         "payment": 48119,
         "orders": 0
       }
     ],
-    "match_status": "매칭완료",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/1 이후 출고)_블랙 화이트-XL",
     "received_qty": 0,
@@ -151854,7 +152924,93 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/1 이후 출고)",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "블랙",
+    "size": "XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-07-30",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05BLK00XL",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 블랙 XL",
+    "received_qty": 0,
+    "stock_qty": 5,
+    "stock_barcode": "PE2TSM05BLK00XL",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 블랙 XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/1 이후 출고)",
+    "catalog_key": "code:SKU0000180251",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 블랙 XL",
+    "catalog_keys": [
+      "code:SKU0000180251"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 블랙",
+    "catalog_size": "XL",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "화이트",
+    "size": "XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-07-30",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05WHT00XL",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 화이트 XL",
+    "received_qty": 0,
+    "stock_qty": 8,
+    "stock_barcode": "PE2TSM05WHT00XL",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 화이트 XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/1 이후 출고)",
+    "catalog_key": "code:SKU0000180246",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 화이트 XL",
+    "catalog_keys": [
+      "code:SKU0000180246"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 화이트",
+    "catalog_size": "XL",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -152301,25 +153457,25 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/1 이후 출고)",
+    "name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/1 이후 출고) 세트 결제액 (구성품 배분 제외)",
     "color": "블랙 화이트",
     "size": "2XL",
-    "qty": 1,
+    "qty": 0,
     "gross": 84000,
     "payment": 47105,
     "avg_unit": 47105,
     "orders": 0,
-    "source_type": "상품",
+    "source_type": "정산조정",
     "daily": [
       {
         "date": "2026-08-01",
-        "qty": 1,
+        "qty": 0,
         "gross": 84000,
         "payment": 47105,
         "orders": 0
       }
     ],
-    "match_status": "매칭완료",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/1 이후 출고)_블랙 화이트-2XL",
     "received_qty": 0,
@@ -152328,30 +153484,116 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/1 이후 출고)",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
   },
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/1 이후 출고)",
-    "color": "블랙 화이트",
-    "size": "L",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "블랙",
+    "size": "2XL",
     "qty": 1,
-    "gross": 84000,
-    "payment": 47105,
-    "avg_unit": 47105,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
     "orders": 0,
-    "source_type": "상품",
+    "source_type": "팩분해",
     "daily": [
       {
         "date": "2026-08-01",
         "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05BLK02XL",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 블랙 2XL",
+    "received_qty": 0,
+    "stock_qty": 0,
+    "stock_barcode": "PE2TSM05BLK02XL",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 블랙 2XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/1 이후 출고)",
+    "catalog_key": "code:SKU0000180252",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 블랙 2XL",
+    "catalog_keys": [
+      "code:SKU0000180252"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 블랙",
+    "catalog_size": "2XL",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "화이트",
+    "size": "2XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-08-01",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05WHT02XL",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 화이트 2XL",
+    "received_qty": 0,
+    "stock_qty": 5,
+    "stock_barcode": "PE2TSM05WHT02XL",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 화이트 2XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/1 이후 출고)",
+    "catalog_key": "code:SKU0000180247",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 화이트 2XL",
+    "catalog_keys": [
+      "code:SKU0000180247"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 화이트",
+    "catalog_size": "2XL",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/1 이후 출고) 세트 결제액 (구성품 배분 제외)",
+    "color": "블랙 화이트",
+    "size": "L",
+    "qty": 0,
+    "gross": 84000,
+    "payment": 47105,
+    "avg_unit": 47105,
+    "orders": 0,
+    "source_type": "정산조정",
+    "daily": [
+      {
+        "date": "2026-08-01",
+        "qty": 0,
         "gross": 84000,
         "payment": 47105,
         "orders": 0
       }
     ],
-    "match_status": "매칭완료",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/1 이후 출고)_블랙 화이트-L",
     "received_qty": 0,
@@ -152360,7 +153602,93 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/1 이후 출고)",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "블랙",
+    "size": "L",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-08-01",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05BLK000L",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 블랙 L",
+    "received_qty": 0,
+    "stock_qty": 1,
+    "stock_barcode": "PE2TSM05BLK000L",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 블랙 L",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/1 이후 출고)",
+    "catalog_key": "code:SKU0000180250",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 블랙 L",
+    "catalog_keys": [
+      "code:SKU0000180250"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 블랙",
+    "catalog_size": "L",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "화이트",
+    "size": "L",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-08-01",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05WHT000L",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 화이트 L",
+    "received_qty": 0,
+    "stock_qty": 12,
+    "stock_barcode": "PE2TSM05WHT000L",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 화이트 L",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/1 이후 출고)",
+    "catalog_key": "code:SKU0000180245",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 화이트 L",
+    "catalog_keys": [
+      "code:SKU0000180245"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 화이트",
+    "catalog_size": "L",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -152882,7 +154210,7 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/14 이후 출고)",
+    "name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/14 이후 출고) 세트 결제액 (구성품 배분 제외)",
     "color": "블랙 화이트",
     "size": "2XL",
     "qty": 0,
@@ -152890,24 +154218,24 @@
     "payment": 2400,
     "avg_unit": 0,
     "orders": 0,
-    "source_type": "상품",
+    "source_type": "정산조정",
     "daily": [
       {
         "date": "2026-08-03",
-        "qty": -1,
+        "qty": 0,
         "gross": -84000,
         "payment": -44631,
         "orders": 0
       },
       {
         "date": "2026-08-04",
-        "qty": 1,
+        "qty": 0,
         "gross": 84000,
         "payment": 47031,
         "orders": 0
       }
     ],
-    "match_status": "매칭완료",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/14 이후 출고)_블랙 화이트-2XL",
     "received_qty": 0,
@@ -152916,30 +154244,130 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/14 이후 출고)",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
   },
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/14 이후 출고)",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "블랙",
+    "size": "2XL",
+    "qty": 0,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-08-03",
+        "qty": -1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      },
+      {
+        "date": "2026-08-04",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05BLK02XL",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 블랙 2XL",
+    "received_qty": 0,
+    "stock_qty": 0,
+    "stock_barcode": "PE2TSM05BLK02XL",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 블랙 2XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/14 이후 출고)",
+    "catalog_key": "code:SKU0000180252",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 블랙 2XL",
+    "catalog_keys": [
+      "code:SKU0000180252"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 블랙",
+    "catalog_size": "2XL",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "화이트",
+    "size": "2XL",
+    "qty": 0,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-08-03",
+        "qty": -1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      },
+      {
+        "date": "2026-08-04",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05WHT02XL",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 화이트 2XL",
+    "received_qty": 0,
+    "stock_qty": 5,
+    "stock_barcode": "PE2TSM05WHT02XL",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 화이트 2XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/14 이후 출고)",
+    "catalog_key": "code:SKU0000180247",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 화이트 2XL",
+    "catalog_keys": [
+      "code:SKU0000180247"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 화이트",
+    "catalog_size": "2XL",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/14 이후 출고) 세트 결제액 (구성품 배분 제외)",
     "color": "블랙 블랙",
     "size": "XL",
-    "qty": -1,
+    "qty": 0,
     "gross": -84000,
     "payment": -47031,
     "avg_unit": 47031,
     "orders": 0,
-    "source_type": "상품",
+    "source_type": "정산조정",
     "daily": [
       {
         "date": "2026-08-04",
-        "qty": -1,
+        "qty": 0,
         "gross": -84000,
         "payment": -47031,
         "orders": 0
       }
     ],
-    "match_status": "매칭완료",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/14 이후 출고)_블랙 블랙-XL",
     "received_qty": 0,
@@ -152948,30 +154376,116 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/14 이후 출고)",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
   },
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/14 이후 출고)",
-    "color": "블랙 블랙",
-    "size": "M",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "블랙",
+    "size": "XL",
     "qty": -1,
-    "gross": -84000,
-    "payment": -47034,
-    "avg_unit": 47034,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
     "orders": 0,
-    "source_type": "상품",
+    "source_type": "팩분해",
     "daily": [
       {
         "date": "2026-08-04",
         "qty": -1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05BLK00XL",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 블랙 XL",
+    "received_qty": 0,
+    "stock_qty": 5,
+    "stock_barcode": "PE2TSM05BLK00XL",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 블랙 XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/14 이후 출고)",
+    "catalog_key": "code:SKU0000180251",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 블랙 XL",
+    "catalog_keys": [
+      "code:SKU0000180251"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 블랙",
+    "catalog_size": "XL",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "블랙",
+    "size": "XL",
+    "qty": -1,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-08-04",
+        "qty": -1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05BLK00XL",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 블랙 XL",
+    "received_qty": 0,
+    "stock_qty": 5,
+    "stock_barcode": "PE2TSM05BLK00XL",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 블랙 XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/14 이후 출고)",
+    "catalog_key": "code:SKU0000180251",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 블랙 XL",
+    "catalog_keys": [
+      "code:SKU0000180251"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 블랙",
+    "catalog_size": "XL",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/14 이후 출고) 세트 결제액 (구성품 배분 제외)",
+    "color": "블랙 블랙",
+    "size": "M",
+    "qty": 0,
+    "gross": -84000,
+    "payment": -47034,
+    "avg_unit": 47034,
+    "orders": 0,
+    "source_type": "정산조정",
+    "daily": [
+      {
+        "date": "2026-08-04",
+        "qty": 0,
         "gross": -84000,
         "payment": -47034,
         "orders": 0
       }
     ],
-    "match_status": "매칭완료",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/14 이후 출고)_블랙 블랙-M",
     "received_qty": 0,
@@ -152980,7 +154494,93 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/14 이후 출고)",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "블랙",
+    "size": "M",
+    "qty": -1,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-08-04",
+        "qty": -1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05BLK000M",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 블랙 M",
+    "received_qty": 0,
+    "stock_qty": 1,
+    "stock_barcode": "PE2TSM05BLK000M",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 블랙 M",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/14 이후 출고)",
+    "catalog_key": "code:SKU0000180249",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 블랙 M",
+    "catalog_keys": [
+      "code:SKU0000180249"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 블랙",
+    "catalog_size": "M",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "블랙",
+    "size": "M",
+    "qty": -1,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-08-04",
+        "qty": -1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05BLK000M",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 블랙 M",
+    "received_qty": 0,
+    "stock_qty": 1,
+    "stock_barcode": "PE2TSM05BLK000M",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 블랙 M",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/14 이후 출고)",
+    "catalog_key": "code:SKU0000180249",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 블랙 M",
+    "catalog_keys": [
+      "code:SKU0000180249"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 블랙",
+    "catalog_size": "M",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "ABC마트",
@@ -153155,25 +154755,25 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/14 이후 출고)",
+    "name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/14 이후 출고) 세트 결제액 (구성품 배분 제외)",
     "color": "화이트 화이트",
     "size": "XL",
-    "qty": 1,
+    "qty": 0,
     "gross": 84000,
     "payment": 48493,
     "avg_unit": 48493,
     "orders": 0,
-    "source_type": "상품",
+    "source_type": "정산조정",
     "daily": [
       {
         "date": "2026-08-06",
-        "qty": 1,
+        "qty": 0,
         "gross": 84000,
         "payment": 48493,
         "orders": 0
       }
     ],
-    "match_status": "매칭완료",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/14 이후 출고)_화이트 화이트-XL",
     "received_qty": 0,
@@ -153182,30 +154782,116 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/14 이후 출고)",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
   },
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/14 이후 출고)",
-    "color": "블랙 화이트",
-    "size": "L",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "화이트",
+    "size": "XL",
     "qty": 1,
-    "gross": 84000,
-    "payment": 48493,
-    "avg_unit": 48493,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
     "orders": 0,
-    "source_type": "상품",
+    "source_type": "팩분해",
     "daily": [
       {
         "date": "2026-08-06",
         "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05WHT00XL",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 화이트 XL",
+    "received_qty": 0,
+    "stock_qty": 8,
+    "stock_barcode": "PE2TSM05WHT00XL",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 화이트 XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/14 이후 출고)",
+    "catalog_key": "code:SKU0000180246",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 화이트 XL",
+    "catalog_keys": [
+      "code:SKU0000180246"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 화이트",
+    "catalog_size": "XL",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "화이트",
+    "size": "XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-08-06",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05WHT00XL",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 화이트 XL",
+    "received_qty": 0,
+    "stock_qty": 8,
+    "stock_barcode": "PE2TSM05WHT00XL",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 화이트 XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/14 이후 출고)",
+    "catalog_key": "code:SKU0000180246",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 화이트 XL",
+    "catalog_keys": [
+      "code:SKU0000180246"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 화이트",
+    "catalog_size": "XL",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/14 이후 출고) 세트 결제액 (구성품 배분 제외)",
+    "color": "블랙 화이트",
+    "size": "L",
+    "qty": 0,
+    "gross": 84000,
+    "payment": 48493,
+    "avg_unit": 48493,
+    "orders": 0,
+    "source_type": "정산조정",
+    "daily": [
+      {
+        "date": "2026-08-06",
+        "qty": 0,
         "gross": 84000,
         "payment": 48493,
         "orders": 0
       }
     ],
-    "match_status": "매칭완료",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/14 이후 출고)_블랙 화이트-L",
     "received_qty": 0,
@@ -153214,7 +154900,93 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/14 이후 출고)",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "블랙",
+    "size": "L",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-08-06",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05BLK000L",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 블랙 L",
+    "received_qty": 0,
+    "stock_qty": 1,
+    "stock_barcode": "PE2TSM05BLK000L",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 블랙 L",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/14 이후 출고)",
+    "catalog_key": "code:SKU0000180250",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 블랙 L",
+    "catalog_keys": [
+      "code:SKU0000180250"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 블랙",
+    "catalog_size": "L",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "화이트",
+    "size": "L",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-08-06",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05WHT000L",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 화이트 L",
+    "received_qty": 0,
+    "stock_qty": 12,
+    "stock_barcode": "PE2TSM05WHT000L",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 화이트 L",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠 (블랙 M 8/14 이후 출고)",
+    "catalog_key": "code:SKU0000180245",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 화이트 L",
+    "catalog_keys": [
+      "code:SKU0000180245"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 화이트",
+    "catalog_size": "L",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -155708,25 +157480,25 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "name": "[1+1] 퀵드라이 코어 로고 티셔츠 세트 결제액 (구성품 배분 제외)",
     "color": "화이트 화이트",
     "size": "M",
-    "qty": 1,
+    "qty": 0,
     "gross": 84000,
     "payment": 40236,
     "avg_unit": 40236,
     "orders": 0,
-    "source_type": "상품",
+    "source_type": "정산조정",
     "daily": [
       {
         "date": "2026-08-17",
-        "qty": 1,
+        "qty": 0,
         "gross": 84000,
         "payment": 40236,
         "orders": 0
       }
     ],
-    "match_status": "매칭완료",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[1+1] 퀵드라이 코어 로고 티셔츠_화이트 화이트-M",
     "received_qty": 0,
@@ -155735,7 +157507,93 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "화이트",
+    "size": "M",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-08-17",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05WHT000M",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 화이트 M",
+    "received_qty": 0,
+    "stock_qty": 12,
+    "stock_barcode": "PE2TSM05WHT000M",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 화이트 M",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "catalog_key": "code:SKU0000180244",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 화이트 M",
+    "catalog_keys": [
+      "code:SKU0000180244"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 화이트",
+    "catalog_size": "M",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "화이트",
+    "size": "M",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "avg_unit": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-08-17",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05WHT000M",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 화이트 M",
+    "received_qty": 0,
+    "stock_qty": 12,
+    "stock_barcode": "PE2TSM05WHT000M",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 화이트 M",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "catalog_key": "code:SKU0000180244",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 화이트 M",
+    "catalog_keys": [
+      "code:SKU0000180244"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 화이트",
+    "catalog_size": "M",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "29cm",
@@ -160994,25 +162852,25 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[1+1] QUICKDRY 러닝 롱슬리브",
+    "name": "[1+1] QUICKDRY 러닝 롱슬리브 세트 결제액 (구성품 배분 제외)",
     "color": "블랙 웜그레이",
     "size": "M",
-    "qty": 2,
+    "qty": 0,
     "gross": 118000,
     "payment": 46622,
     "orders": 2,
     "avg_unit": 23311,
-    "source_type": "상품",
+    "source_type": "정산조정",
     "daily": [
       {
         "date": "2026-09-20",
-        "qty": 2,
+        "qty": 0,
         "gross": 118000,
         "payment": 46622,
         "orders": 2
       }
     ],
-    "match_status": "미매칭",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[1+1] QUICKDRY 러닝 롱슬리브_블랙 웜그레이-M",
     "received_qty": 0,
@@ -161021,7 +162879,93 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] QUICKDRY 러닝 롱슬리브",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "QUICKDRY 러닝 롱슬리브",
+    "color": "블랙",
+    "size": "M",
+    "qty": 2,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "avg_unit": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-09-20",
+        "qty": 2,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PD4TLM01BLK000M",
+    "standard_name": "QUICKDRY 러닝 롱슬리브 블랙 M",
+    "received_qty": 0,
+    "stock_qty": 61,
+    "stock_barcode": "PD4TLM01BLK000M",
+    "stock_name": "QUICKDRY 러닝 롱슬리브 블랙 M",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] QUICKDRY 러닝 롱슬리브",
+    "catalog_key": "code:SKU0000008849",
+    "catalog_name": "QUICKDRY 러닝 롱슬리브 블랙 M",
+    "catalog_keys": [
+      "code:SKU0000008849"
+    ],
+    "catalog_product": "QUICKDRY 러닝 롱슬리브 블랙",
+    "catalog_size": "M",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "QUICKDRY 러닝 롱슬리브",
+    "color": "웜그레이",
+    "size": "M",
+    "qty": 2,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "avg_unit": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-09-20",
+        "qty": 2,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PD4TLM01WGR000M",
+    "standard_name": "QUICKDRY 러닝 롱슬리브 웜그레이 M",
+    "received_qty": 0,
+    "stock_qty": 26,
+    "stock_barcode": "PD4TLM01WGR000M",
+    "stock_name": "QUICKDRY 러닝 롱슬리브 웜그레이 M",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] QUICKDRY 러닝 롱슬리브",
+    "catalog_key": "code:SKU0000008853",
+    "catalog_name": "QUICKDRY 러닝 롱슬리브 웜그레이 M",
+    "catalog_keys": [
+      "code:SKU0000008853"
+    ],
+    "catalog_product": "QUICKDRY 러닝 롱슬리브 웜그레이",
+    "catalog_size": "M",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "29cm",
@@ -163722,25 +165666,25 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[1+1] TECH SWEAT 크루 그래픽 맨투맨(기모버전)",
+    "name": "[1+1] TECH SWEAT 크루 그래픽 맨투맨(기모버전) 세트 결제액 (구성품 배분 제외)",
     "color": "블랙 백멜란지그레이",
     "size": "L",
-    "qty": -1,
+    "qty": 0,
     "gross": -119800,
     "payment": -95800,
     "orders": 0,
     "avg_unit": 95800,
-    "source_type": "상품",
+    "source_type": "정산조정",
     "daily": [
       {
         "date": "2026-10-14",
-        "qty": -1,
+        "qty": 0,
         "gross": -119800,
         "payment": -95800,
         "orders": 0
       }
     ],
-    "match_status": "? 검토필요",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[1+1] TECH SWEAT 크루 그래픽 맨투맨(기모버전)_블랙 백멜란지그레이-L",
     "received_qty": 0,
@@ -163749,30 +165693,116 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] TECH SWEAT 크루 그래픽 맨투맨(기모버전)",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
   },
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
-    "color": "상의 딥차콜 L / 하의 딥차콜 L",
-    "size": "",
+    "name": "TECH SWEAT 크루 그래픽 맨투맨(기모버전)",
+    "color": "블랙",
+    "size": "L",
     "qty": -1,
-    "gross": -174000,
-    "payment": -79000,
+    "gross": 0,
+    "payment": 0,
     "orders": 0,
-    "avg_unit": 79000,
-    "source_type": "상품",
+    "avg_unit": 0,
+    "source_type": "팩분해",
     "daily": [
       {
         "date": "2026-10-14",
         "qty": -1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PC4TMM05BLK000L",
+    "standard_name": "TECH SWEAT 크루 그래픽 맨투맨(기모버전) 블랙 L",
+    "received_qty": 0,
+    "stock_qty": 26,
+    "stock_barcode": "PC4TMM05BLK000L",
+    "stock_name": "TECH SWEAT 크루 그래픽 맨투맨(기모버전) BLACK_L",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] TECH SWEAT 크루 그래픽 맨투맨(기모버전)",
+    "catalog_key": "code:S01694",
+    "catalog_name": "TECH SWEAT 크루 그래픽 맨투맨(기모버전) BLACK_L",
+    "catalog_keys": [
+      "code:S01694"
+    ],
+    "catalog_product": "TECH SWEAT 크루 그래픽 맨투맨(기모버전) BLACK",
+    "catalog_size": "L",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "TECH SWEAT 크루 그래픽 맨투맨(기모버전)",
+    "color": "백멜란지그레이",
+    "size": "L",
+    "qty": -1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "avg_unit": 0,
+    "source_type": "팩분해",
+    "daily": [
+      {
+        "date": "2026-10-14",
+        "qty": -1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PC4TMM05WGR000L",
+    "standard_name": "TECH SWEAT 크루 그래픽 맨투맨(기모버전) 백멜란지그레이 L",
+    "received_qty": 0,
+    "stock_qty": 26,
+    "stock_barcode": "PC4TMM05WGR000L",
+    "stock_name": "TECH SWEAT 크루 그래픽 맨투맨(기모버전) W/GREY_L",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] TECH SWEAT 크루 그래픽 맨투맨(기모버전)",
+    "catalog_key": "code:S01702",
+    "catalog_name": "TECH SWEAT 크루 그래픽 맨투맨(기모버전) W/GREY_L",
+    "catalog_keys": [
+      "code:S01702"
+    ],
+    "catalog_product": "TECH SWEAT 크루 그래픽 맨투맨(기모버전) W/GREY",
+    "catalog_size": "L",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠 세트 결제액 (구성품 배분 제외)",
+    "color": "상의 딥차콜 L / 하의 딥차콜 L",
+    "size": "",
+    "qty": 0,
+    "gross": -174000,
+    "payment": -79000,
+    "orders": 0,
+    "avg_unit": 79000,
+    "source_type": "정산조정",
+    "daily": [
+      {
+        "date": "2026-10-14",
+        "qty": 0,
         "gross": -174000,
         "payment": -79000,
         "orders": 0
       }
     ],
-    "match_status": "? 검토필요",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠_상의 딥차콜 L / 하의 딥차콜 L",
     "received_qty": 0,
@@ -163781,7 +165811,93 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨",
+    "color": "딥차콜",
+    "size": "L",
+    "qty": -1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "avg_unit": 0,
+    "source_type": "세트분해",
+    "daily": [
+      {
+        "date": "2026-10-14",
+        "qty": -1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PC4TMM02DCH000L",
+    "standard_name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨 딥차콜 L",
+    "received_qty": 0,
+    "stock_qty": 63,
+    "stock_barcode": "PC4TMM02DCH000L",
+    "stock_name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨_DEEP CHARCOAL_L",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "catalog_key": "code:S01611",
+    "catalog_name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨_DEEP CHARCOAL_L",
+    "catalog_keys": [
+      "code:S01611"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 백 그래픽 맨투맨_DEEP CHARCOAL",
+    "catalog_size": "L",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)",
+    "color": "딥차콜",
+    "size": "L",
+    "qty": -1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "avg_unit": 0,
+    "source_type": "세트분해",
+    "daily": [
+      {
+        "date": "2026-10-14",
+        "qty": -1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "match_status": "검토필요",
+    "match_sku": "PC4PLM01DCH000L",
+    "standard_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직) 딥차콜 L",
+    "received_qty": 0,
+    "stock_qty": 54,
+    "stock_barcode": "PC4PLM01DCH000L",
+    "stock_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL_L",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "catalog_key": "code:S01622",
+    "catalog_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL_L",
+    "catalog_keys": [
+      "code:S01622"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL",
+    "catalog_size": "L",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -165899,24 +168015,24 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브 세트 결제액 (구성품 배분 제외)",
     "color": "화이트 / 화이트",
     "size": "XL / XL",
-    "qty": 2,
+    "qty": 0,
     "gross": 192000,
     "payment": 96000,
     "orders": 1,
     "daily": [
       {
         "date": "2026-10-19",
-        "qty": 2,
+        "qty": 0,
         "gross": 192000,
         "payment": 96000,
         "orders": 1
       }
     ],
-    "source_type": "상품",
-    "match_status": "? 검토필요",
+    "source_type": "정산조정",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브_화이트 / 화이트-XL / XL",
     "received_qty": 0,
@@ -165926,7 +168042,93 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "color": "화이트",
+    "size": "XL",
+    "qty": 2,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-10-19",
+        "qty": 2,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_type": "팩분해",
+    "match_status": "검토필요",
+    "match_sku": "PB1TLM01WHT00XL",
+    "standard_name": "KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브 화이트 XL",
+    "received_qty": 0,
+    "stock_qty": 78,
+    "avg_unit": 0,
+    "stock_barcode": "PB1TLM01WHT00XL",
+    "stock_name": "KINTERRA 베이직 릴렉스 롱슬리브_WHITE_XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "catalog_key": "code:S00847",
+    "catalog_name": "KINTERRA 베이직 릴렉스 롱슬리브_WHITE_XL",
+    "catalog_keys": [
+      "code:S00847"
+    ],
+    "catalog_product": "KINTERRA 베이직 릴렉스 롱슬리브_WHITE",
+    "catalog_size": "XL",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "color": "화이트",
+    "size": "XL",
+    "qty": 2,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-10-19",
+        "qty": 2,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_type": "팩분해",
+    "match_status": "검토필요",
+    "match_sku": "PB1TLM01WHT00XL",
+    "standard_name": "KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브 화이트 XL",
+    "received_qty": 0,
+    "stock_qty": 78,
+    "avg_unit": 0,
+    "stock_barcode": "PB1TLM01WHT00XL",
+    "stock_name": "KINTERRA 베이직 릴렉스 롱슬리브_WHITE_XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "catalog_key": "code:S00847",
+    "catalog_name": "KINTERRA 베이직 릴렉스 롱슬리브_WHITE_XL",
+    "catalog_keys": [
+      "code:S00847"
+    ],
+    "catalog_product": "KINTERRA 베이직 릴렉스 롱슬리브_WHITE",
+    "catalog_size": "XL",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -169543,24 +171745,24 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[SET] TECH SWEAT 피그먼트 프론트 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "name": "[SET] TECH SWEAT 피그먼트 프론트 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠 세트 결제액 (구성품 배분 제외)",
     "color": "상의 딥차콜 / 하의 딥차콜",
     "size": "상의 M / 하의 M",
-    "qty": 1,
+    "qty": 0,
     "gross": 174000,
     "payment": 59900,
     "orders": 1,
     "daily": [
       {
         "date": "2026-10-28",
-        "qty": 1,
+        "qty": 0,
         "gross": 174000,
         "payment": 59900,
         "orders": 1
       }
     ],
-    "source_type": "상품",
-    "match_status": "? 검토필요",
+    "source_type": "정산조정",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[SET] TECH SWEAT 피그먼트 프론트 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠_상의 딥차콜 / 하의 딥차콜-상의 M / 하의 M",
     "received_qty": 0,
@@ -169570,29 +171772,115 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 프론트 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
   },
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "name": "TECH SWEAT 피그먼트 프론트 그래픽 맨투맨",
+    "color": "딥차콜",
+    "size": "M",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-10-28",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "match_sku": "PC4TMM01DCH000M",
+    "standard_name": "TECH SWEAT 피그먼트 프론트 그래픽 맨투맨 딥차콜 M",
+    "received_qty": 0,
+    "stock_qty": 53,
+    "avg_unit": 0,
+    "stock_barcode": "PC4TMM01DCH000M",
+    "stock_name": "TECH SWEAT 피그먼트 프론트 그래픽 맨투맨_DEEP CHARCOAL_M",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 프론트 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "catalog_key": "code:S01599",
+    "catalog_name": "TECH SWEAT 피그먼트 프론트 그래픽 맨투맨_DEEP CHARCOAL_M",
+    "catalog_keys": [
+      "code:S01599"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 프론트 그래픽 맨투맨_DEEP CHARCOAL",
+    "catalog_size": "M",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)",
+    "color": "딥차콜",
+    "size": "M",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-10-28",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "match_sku": "PC4PLM01DCH000M",
+    "standard_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직) 딥차콜 M",
+    "received_qty": 0,
+    "stock_qty": 42,
+    "avg_unit": 0,
+    "stock_barcode": "PC4PLM01DCH000M",
+    "stock_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL_M",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 프론트 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "catalog_key": "code:S01621",
+    "catalog_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL_M",
+    "catalog_keys": [
+      "code:S01621"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL",
+    "catalog_size": "M",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠 세트 결제액 (구성품 배분 제외)",
     "color": "상의 빈티지카키 / 하의 빈티지카키",
     "size": "상의 M / 하의 M",
-    "qty": 1,
+    "qty": 0,
     "gross": 174000,
     "payment": 59900,
     "orders": 0,
     "daily": [
       {
         "date": "2026-10-28",
-        "qty": 1,
+        "qty": 0,
         "gross": 174000,
         "payment": 59900,
         "orders": 0
       }
     ],
-    "source_type": "상품",
-    "match_status": "? 검토필요",
+    "source_type": "정산조정",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠_상의 빈티지카키 / 하의 빈티지카키-상의 M / 하의 M",
     "received_qty": 0,
@@ -169602,7 +171890,93 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨",
+    "color": "빈티지카키",
+    "size": "M",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-10-28",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "match_sku": "PC4TMM02VKH000M",
+    "standard_name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨 빈티지카키 M",
+    "received_qty": 0,
+    "stock_qty": 26,
+    "avg_unit": 0,
+    "stock_barcode": "PC4TMM02VKH000M",
+    "stock_name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨_VINTAGE KHAKI_M",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "catalog_key": "code:S01615",
+    "catalog_name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨_VINTAGE KHAKI_M",
+    "catalog_keys": [
+      "code:S01615"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 백 그래픽 맨투맨_VINTAGE KHAKI",
+    "catalog_size": "M",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)",
+    "color": "빈티지카키",
+    "size": "M",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-10-28",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "match_sku": "PC4PLM01VKH000M",
+    "standard_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직) 빈티지카키 M",
+    "received_qty": 0,
+    "stock_qty": 26,
+    "avg_unit": 0,
+    "stock_barcode": "PC4PLM01VKH000M",
+    "stock_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI_M",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "catalog_key": "code:S01625",
+    "catalog_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI_M",
+    "catalog_keys": [
+      "code:S01625"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI",
+    "catalog_size": "M",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -169972,24 +172346,24 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠 세트 결제액 (구성품 배분 제외)",
     "color": "상의 딥차콜 / 하의 딥차콜",
     "size": "상의 XL / 하의 XL",
-    "qty": 1,
+    "qty": 0,
     "gross": 174000,
     "payment": 59900,
     "orders": 1,
     "daily": [
       {
         "date": "2026-10-29",
-        "qty": 1,
+        "qty": 0,
         "gross": 174000,
         "payment": 59900,
         "orders": 1
       }
     ],
-    "source_type": "상품",
-    "match_status": "? 검토필요",
+    "source_type": "정산조정",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠_상의 딥차콜 / 하의 딥차콜-상의 XL / 하의 XL",
     "received_qty": 0,
@@ -169999,7 +172373,93 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨",
+    "color": "딥차콜",
+    "size": "XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-10-29",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "match_sku": "PC4TMM02DCH00XL",
+    "standard_name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨 딥차콜 XL",
+    "received_qty": 0,
+    "stock_qty": 67,
+    "avg_unit": 0,
+    "stock_barcode": "PC4TMM02DCH00XL",
+    "stock_name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨_DEEP CHARCOAL_XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "catalog_key": "code:S01612",
+    "catalog_name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨_DEEP CHARCOAL_XL",
+    "catalog_keys": [
+      "code:S01612"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 백 그래픽 맨투맨_DEEP CHARCOAL",
+    "catalog_size": "XL",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)",
+    "color": "딥차콜",
+    "size": "XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-10-29",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "match_sku": "PC4PLM01DCH00XL",
+    "standard_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직) 딥차콜 XL",
+    "received_qty": 0,
+    "stock_qty": 63,
+    "avg_unit": 0,
+    "stock_barcode": "PC4PLM01DCH00XL",
+    "stock_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL_XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "catalog_key": "code:S01623",
+    "catalog_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL_XL",
+    "catalog_keys": [
+      "code:S01623"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL",
+    "catalog_size": "XL",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -171587,24 +174047,24 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠 세트 결제액 (구성품 배분 제외)",
     "color": "빈티지카키",
     "size": "상의 XL / 하의 XL",
-    "qty": 2,
+    "qty": 0,
     "gross": 348000,
     "payment": 119800,
     "orders": 2,
     "daily": [
       {
         "date": "2026-11-01",
-        "qty": 2,
+        "qty": 0,
         "gross": 348000,
         "payment": 119800,
         "orders": 2
       }
     ],
-    "source_type": "상품",
-    "match_status": "? 검토필요",
+    "source_type": "정산조정",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠_빈티지카키-상의 XL / 하의 XL",
     "received_qty": 0,
@@ -171614,7 +174074,93 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨",
+    "color": "빈티지카키",
+    "size": "XL",
+    "qty": 2,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-11-01",
+        "qty": 2,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "match_sku": "PC4TMM02VKH00XL",
+    "standard_name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨 빈티지카키 XL",
+    "received_qty": 0,
+    "stock_qty": 40,
+    "avg_unit": 0,
+    "stock_barcode": "PC4TMM02VKH00XL",
+    "stock_name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨_VINTAGE KHAKI_XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "catalog_key": "code:S01617",
+    "catalog_name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨_VINTAGE KHAKI_XL",
+    "catalog_keys": [
+      "code:S01617"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 백 그래픽 맨투맨_VINTAGE KHAKI",
+    "catalog_size": "XL",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)",
+    "color": "빈티지카키",
+    "size": "XL",
+    "qty": 2,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-11-01",
+        "qty": 2,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "match_sku": "PC4PLM01VKH00XL",
+    "standard_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직) 빈티지카키 XL",
+    "received_qty": 0,
+    "stock_qty": 26,
+    "avg_unit": 0,
+    "stock_barcode": "PC4PLM01VKH00XL",
+    "stock_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI_XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "catalog_key": "code:S01627",
+    "catalog_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI_XL",
+    "catalog_keys": [
+      "code:S01627"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI",
+    "catalog_size": "XL",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -172184,24 +174730,24 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[SET] TECH SWEAT 세미 오버핏 백 그래픽 맨투맨 + 와이드 스트레이트 팬츠",
+    "name": "[SET] TECH SWEAT 세미 오버핏 백 그래픽 맨투맨 + 와이드 스트레이트 팬츠 세트 결제액 (구성품 배분 제외)",
     "color": "블랙",
     "size": "상의 XL / 하의 XL",
-    "qty": 1,
+    "qty": 0,
     "gross": 150000,
     "payment": 75000,
     "orders": 1,
     "daily": [
       {
         "date": "2026-11-03",
-        "qty": 1,
+        "qty": 0,
         "gross": 150000,
         "payment": 75000,
         "orders": 1
       }
     ],
-    "source_type": "상품",
-    "match_status": "? 검토필요",
+    "source_type": "정산조정",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[SET] TECH SWEAT 세미 오버핏 백 그래픽 맨투맨 + 와이드 스트레이트 팬츠_블랙-상의 XL / 하의 XL",
     "received_qty": 0,
@@ -172211,7 +174757,93 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[SET] TECH SWEAT 세미 오버핏 백 그래픽 맨투맨 + 와이드 스트레이트 팬츠",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "TECH SWEAT 세미 오버핏 백 그래픽 맨투맨",
+    "color": "블랙",
+    "size": "XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-11-03",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "match_sku": "PC4TMM03BLK00XL",
+    "standard_name": "TECH SWEAT 세미 오버핏 백 그래픽 맨투맨 블랙 XL",
+    "received_qty": 0,
+    "stock_qty": 37,
+    "avg_unit": 0,
+    "stock_barcode": "PC4TMM03BLK00XL",
+    "stock_name": "TECH SWEAT 세미오버핏 백그래픽 맨투맨_BLACK_XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[SET] TECH SWEAT 세미 오버핏 백 그래픽 맨투맨 + 와이드 스트레이트 팬츠",
+    "catalog_key": "code:S01632",
+    "catalog_name": "TECH SWEAT 세미오버핏 백그래픽 맨투맨_BLACK_XL",
+    "catalog_keys": [
+      "code:S01632"
+    ],
+    "catalog_product": "TECH SWEAT 세미오버핏 백그래픽 맨투맨_BLACK",
+    "catalog_size": "XL",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "TECH SWEAT 와이드 스트레이트 팬츠",
+    "color": "블랙",
+    "size": "XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-11-03",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "match_sku": "PC4PLM02BLK00XL",
+    "standard_name": "TECH SWEAT 와이드 스트레이트 팬츠 블랙 XL",
+    "received_qty": 0,
+    "stock_qty": 23,
+    "avg_unit": 0,
+    "stock_barcode": "PC4PLM02BLK00XL",
+    "stock_name": "TECH SWEAT 와이드 스트레이트 팬츠_BLACK_XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[SET] TECH SWEAT 세미 오버핏 백 그래픽 맨투맨 + 와이드 스트레이트 팬츠",
+    "catalog_key": "code:S01641",
+    "catalog_name": "TECH SWEAT 와이드 스트레이트 팬츠_BLACK_XL",
+    "catalog_keys": [
+      "code:S01641"
+    ],
+    "catalog_product": "TECH SWEAT 와이드 스트레이트 팬츠_BLACK",
+    "catalog_size": "XL",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -172670,24 +175302,24 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브 세트 결제액 (구성품 배분 제외)",
     "color": "화이트 / 화이트",
     "size": "XL / XL",
-    "qty": -2,
+    "qty": 0,
     "gross": -192000,
     "payment": -96000,
     "orders": 0,
     "daily": [
       {
         "date": "2026-11-05",
-        "qty": -2,
+        "qty": 0,
         "gross": -192000,
         "payment": -96000,
         "orders": 0
       }
     ],
-    "source_type": "상품",
-    "match_status": "? 검토필요",
+    "source_type": "정산조정",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브_화이트 / 화이트-XL / XL",
     "received_qty": 0,
@@ -172697,7 +175329,93 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "color": "화이트",
+    "size": "XL",
+    "qty": -2,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-11-05",
+        "qty": -2,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_type": "팩분해",
+    "match_status": "검토필요",
+    "match_sku": "PB1TLM01WHT00XL",
+    "standard_name": "KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브 화이트 XL",
+    "received_qty": 0,
+    "stock_qty": 78,
+    "avg_unit": 0,
+    "stock_barcode": "PB1TLM01WHT00XL",
+    "stock_name": "KINTERRA 베이직 릴렉스 롱슬리브_WHITE_XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "catalog_key": "code:S00847",
+    "catalog_name": "KINTERRA 베이직 릴렉스 롱슬리브_WHITE_XL",
+    "catalog_keys": [
+      "code:S00847"
+    ],
+    "catalog_product": "KINTERRA 베이직 릴렉스 롱슬리브_WHITE",
+    "catalog_size": "XL",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "color": "화이트",
+    "size": "XL",
+    "qty": -2,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-11-05",
+        "qty": -2,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_type": "팩분해",
+    "match_status": "검토필요",
+    "match_sku": "PB1TLM01WHT00XL",
+    "standard_name": "KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브 화이트 XL",
+    "received_qty": 0,
+    "stock_qty": 78,
+    "avg_unit": 0,
+    "stock_barcode": "PB1TLM01WHT00XL",
+    "stock_name": "KINTERRA 베이직 릴렉스 롱슬리브_WHITE_XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "catalog_key": "code:S00847",
+    "catalog_name": "KINTERRA 베이직 릴렉스 롱슬리브_WHITE_XL",
+    "catalog_keys": [
+      "code:S00847"
+    ],
+    "catalog_product": "KINTERRA 베이직 릴렉스 롱슬리브_WHITE",
+    "catalog_size": "XL",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -172960,24 +175678,24 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브 세트 결제액 (구성품 배분 제외)",
     "color": "차콜 / 화이트",
     "size": "2XL / 2XL",
-    "qty": 1,
+    "qty": 0,
     "gross": 96000,
     "payment": 48000,
     "orders": 0,
     "daily": [
       {
         "date": "2026-11-06",
-        "qty": 1,
+        "qty": 0,
         "gross": 96000,
         "payment": 48000,
         "orders": 0
       }
     ],
-    "source_type": "상품",
-    "match_status": "? 검토필요",
+    "source_type": "정산조정",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브_차콜 / 화이트-2XL / 2XL",
     "received_qty": 0,
@@ -172987,7 +175705,93 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "color": "차콜",
+    "size": "2XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-11-06",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_type": "팩분해",
+    "match_status": "검토필요",
+    "match_sku": "PB1TLM01CHL0XXL",
+    "standard_name": "KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브 차콜 2XL",
+    "received_qty": 0,
+    "stock_qty": 31,
+    "avg_unit": 0,
+    "stock_barcode": "PB1TLM01CHL0XXL",
+    "stock_name": "KINTERRA 베이직 릴렉스 롱슬리브_CHARCOAL_XXL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "catalog_key": "code:S00852",
+    "catalog_name": "KINTERRA 베이직 릴렉스 롱슬리브_CHARCOAL_XXL",
+    "catalog_keys": [
+      "code:S00852"
+    ],
+    "catalog_product": "KINTERRA 베이직 릴렉스 롱슬리브_CHARCOAL",
+    "catalog_size": "2XL",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "color": "화이트",
+    "size": "2XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-11-06",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_type": "팩분해",
+    "match_status": "검토필요",
+    "match_sku": "PB1TLM01WHT0XXL",
+    "standard_name": "KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브 화이트 2XL",
+    "received_qty": 0,
+    "stock_qty": 81,
+    "avg_unit": 0,
+    "stock_barcode": "PB1TLM01WHT0XXL",
+    "stock_name": "KINTERRA 베이직 릴렉스 롱슬리브_WHITE_XXL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "catalog_key": "code:S00848",
+    "catalog_name": "KINTERRA 베이직 릴렉스 롱슬리브_WHITE_XXL",
+    "catalog_keys": [
+      "code:S00848"
+    ],
+    "catalog_product": "KINTERRA 베이직 릴렉스 롱슬리브_WHITE",
+    "catalog_size": "2XL",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -174022,31 +176826,31 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브 세트 결제액 (구성품 배분 제외)",
     "color": "블랙 / 화이트",
     "size": "XL / XL",
-    "qty": 2,
+    "qty": 0,
     "gross": 192000,
     "payment": 96000,
     "orders": 2,
     "daily": [
       {
         "date": "2026-11-10",
-        "qty": 1,
+        "qty": 0,
         "gross": 96000,
         "payment": 48000,
         "orders": 1
       },
       {
         "date": "2026-11-12",
-        "qty": 1,
+        "qty": 0,
         "gross": 96000,
         "payment": 48000,
         "orders": 1
       }
     ],
-    "source_type": "상품",
-    "match_status": "? 검토필요",
+    "source_type": "정산조정",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브_블랙 / 화이트-XL / XL",
     "received_qty": 0,
@@ -174056,7 +176860,107 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "color": "블랙",
+    "size": "XL",
+    "qty": 2,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-11-10",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      },
+      {
+        "date": "2026-11-12",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_type": "팩분해",
+    "match_status": "검토필요",
+    "match_sku": "PB1TLM01BLK00XL",
+    "standard_name": "KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브 블랙 XL",
+    "received_qty": 0,
+    "stock_qty": 78,
+    "avg_unit": 0,
+    "stock_barcode": "PB1TLM01BLK00XL",
+    "stock_name": "KINTERRA 베이직 릴렉스 롱슬리브_BLACK_XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "catalog_key": "code:S00843",
+    "catalog_name": "KINTERRA 베이직 릴렉스 롱슬리브_BLACK_XL",
+    "catalog_keys": [
+      "code:S00843"
+    ],
+    "catalog_product": "KINTERRA 베이직 릴렉스 롱슬리브_BLACK",
+    "catalog_size": "XL",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "color": "화이트",
+    "size": "XL",
+    "qty": 2,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-11-10",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      },
+      {
+        "date": "2026-11-12",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_type": "팩분해",
+    "match_status": "검토필요",
+    "match_sku": "PB1TLM01WHT00XL",
+    "standard_name": "KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브 화이트 XL",
+    "received_qty": 0,
+    "stock_qty": 78,
+    "avg_unit": 0,
+    "stock_barcode": "PB1TLM01WHT00XL",
+    "stock_name": "KINTERRA 베이직 릴렉스 롱슬리브_WHITE_XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "catalog_key": "code:S00847",
+    "catalog_name": "KINTERRA 베이직 릴렉스 롱슬리브_WHITE_XL",
+    "catalog_keys": [
+      "code:S00847"
+    ],
+    "catalog_product": "KINTERRA 베이직 릴렉스 롱슬리브_WHITE",
+    "catalog_size": "XL",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -174178,24 +177082,24 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠 세트 결제액 (구성품 배분 제외)",
     "color": "딥차콜 / 딥차콜",
     "size": "2XL / 2XL",
-    "qty": 1,
+    "qty": 0,
     "gross": 174000,
     "payment": 52900,
     "orders": 0,
     "daily": [
       {
         "date": "2026-11-10",
-        "qty": 1,
+        "qty": 0,
         "gross": 174000,
         "payment": 52900,
         "orders": 0
       }
     ],
-    "source_type": "상품",
-    "match_status": "? 검토필요",
+    "source_type": "정산조정",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠_딥차콜 / 딥차콜-2XL / 2XL",
     "received_qty": 0,
@@ -174205,7 +177109,93 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨",
+    "color": "딥차콜",
+    "size": "2XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-11-10",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "match_sku": "PC4TMM02DCH02XL",
+    "standard_name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨 딥차콜 2XL",
+    "received_qty": 0,
+    "stock_qty": 36,
+    "avg_unit": 0,
+    "stock_barcode": "PC4TMM02DCH02XL",
+    "stock_name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨_DEEP CHARCOAL_2XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "catalog_key": "code:S01613",
+    "catalog_name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨_DEEP CHARCOAL_2XL",
+    "catalog_keys": [
+      "code:S01613"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 백 그래픽 맨투맨_DEEP CHARCOAL",
+    "catalog_size": "2XL",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)",
+    "color": "딥차콜",
+    "size": "2XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-11-10",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "match_sku": "PC4PLM01DCH02XL",
+    "standard_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직) 딥차콜 2XL",
+    "received_qty": 0,
+    "stock_qty": 21,
+    "avg_unit": 0,
+    "stock_barcode": "PC4PLM01DCH02XL",
+    "stock_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL_2XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "catalog_key": "code:S01624",
+    "catalog_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL_2XL",
+    "catalog_keys": [
+      "code:S01624"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL",
+    "catalog_size": "2XL",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -174313,24 +177303,24 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠",
+    "name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠 세트 결제액 (구성품 배분 제외)",
     "color": "",
     "size": "후드 XL 팬츠 XL",
-    "qty": 1,
+    "qty": 0,
     "gross": 158000,
     "payment": 118500,
     "orders": 1,
     "daily": [
       {
         "date": "2026-11-10",
-        "qty": 1,
+        "qty": 0,
         "gross": 158000,
         "payment": 118500,
         "orders": 1
       }
     ],
-    "source_type": "상품",
-    "match_status": "? 검토필요",
+    "source_type": "정산조정",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠_후드 XL 팬츠 XL",
     "received_qty": 0,
@@ -174340,7 +177330,93 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "ESSENTIAL HEAT 기모 러닝 후드",
+    "color": "",
+    "size": "XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-11-10",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "match_sku": "PD4THM01BLK00XL",
+    "standard_name": "ESSENTIAL HEAT 기모 러닝 후드  XL",
+    "received_qty": 0,
+    "stock_qty": 64,
+    "avg_unit": 0,
+    "stock_barcode": "PD4THM01BLK00XL",
+    "stock_name": "ESSENTIAL HEAT 기모 러닝 후드 XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠",
+    "catalog_key": "code:SKU0000008863",
+    "catalog_name": "ESSENTIAL HEAT 기모 러닝 후드 XL",
+    "catalog_keys": [
+      "code:SKU0000008863"
+    ],
+    "catalog_product": "ESSENTIAL HEAT 기모 러닝 후드",
+    "catalog_size": "XL",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+    "color": "",
+    "size": "XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-11-10",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "match_sku": "PD4PLM01BLK00XL",
+    "standard_name": "ESSENTIAL HEAT 기모 러닝팬츠  XL",
+    "received_qty": 0,
+    "stock_qty": 62,
+    "avg_unit": 0,
+    "stock_barcode": "PD4PLM01BLK00XL",
+    "stock_name": "ESSENTIAL HEAT 기모 러닝팬츠 XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠",
+    "catalog_key": "code:SKU0000008867",
+    "catalog_name": "ESSENTIAL HEAT 기모 러닝팬츠 XL",
+    "catalog_keys": [
+      "code:SKU0000008867"
+    ],
+    "catalog_product": "ESSENTIAL HEAT 기모 러닝팬츠",
+    "catalog_size": "XL",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -174571,24 +177647,24 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브 세트 결제액 (구성품 배분 제외)",
     "color": "블랙 / 화이트",
     "size": "3XL / 3XL",
-    "qty": 1,
+    "qty": 0,
     "gross": 96000,
     "payment": 48000,
     "orders": 1,
     "daily": [
       {
         "date": "2026-11-11",
-        "qty": 1,
+        "qty": 0,
         "gross": 96000,
         "payment": 48000,
         "orders": 1
       }
     ],
-    "source_type": "상품",
-    "match_status": "? 검토필요",
+    "source_type": "정산조정",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브_블랙 / 화이트-3XL / 3XL",
     "received_qty": 0,
@@ -174598,7 +177674,93 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "color": "블랙",
+    "size": "3XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-11-11",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_type": "팩분해",
+    "match_status": "검토필요",
+    "match_sku": "PB1TLM01BLKXXXL",
+    "standard_name": "KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브 블랙 3XL",
+    "received_qty": 0,
+    "stock_qty": 48,
+    "avg_unit": 0,
+    "stock_barcode": "PB1TLM01BLKXXXL",
+    "stock_name": "KINTERRA 베이직 릴렉스 롱슬리브_BLACK_XXXL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "catalog_key": "code:S00845",
+    "catalog_name": "KINTERRA 베이직 릴렉스 롱슬리브_BLACK_XXXL",
+    "catalog_keys": [
+      "code:S00845"
+    ],
+    "catalog_product": "KINTERRA 베이직 릴렉스 롱슬리브_BLACK",
+    "catalog_size": "3XL",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "color": "화이트",
+    "size": "3XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-11-11",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_type": "팩분해",
+    "match_status": "검토필요",
+    "match_sku": "PB1TLM01WHTXXXL",
+    "standard_name": "KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브 화이트 3XL",
+    "received_qty": 0,
+    "stock_qty": 45,
+    "avg_unit": 0,
+    "stock_barcode": "PB1TLM01WHTXXXL",
+    "stock_name": "KINTERRA 베이직 릴렉스 롱슬리브_WHITE_XXXL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "catalog_key": "code:S00849",
+    "catalog_name": "KINTERRA 베이직 릴렉스 롱슬리브_WHITE_XXXL",
+    "catalog_keys": [
+      "code:S00849"
+    ],
+    "catalog_product": "KINTERRA 베이직 릴렉스 롱슬리브_WHITE",
+    "catalog_size": "3XL",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -176026,24 +179188,24 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[SET] TECH SWEAT 피그먼트 프론트 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "name": "[SET] TECH SWEAT 피그먼트 프론트 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠 세트 결제액 (구성품 배분 제외)",
     "color": "빈티지카키",
     "size": "상의 2XL / 하의 2XL",
-    "qty": 1,
+    "qty": 0,
     "gross": 174000,
     "payment": 52900,
     "orders": 1,
     "daily": [
       {
         "date": "2026-11-13",
-        "qty": 1,
+        "qty": 0,
         "gross": 174000,
         "payment": 52900,
         "orders": 1
       }
     ],
-    "source_type": "상품",
-    "match_status": "? 검토필요",
+    "source_type": "정산조정",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[SET] TECH SWEAT 피그먼트 프론트 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠_빈티지카키-상의 2XL / 하의 2XL",
     "received_qty": 0,
@@ -176053,7 +179215,93 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 프론트 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "TECH SWEAT 피그먼트 프론트 그래픽 맨투맨",
+    "color": "빈티지카키",
+    "size": "2XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-11-13",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "match_sku": "PC4TMM01VKH02XL",
+    "standard_name": "TECH SWEAT 피그먼트 프론트 그래픽 맨투맨 빈티지카키 2XL",
+    "received_qty": 0,
+    "stock_qty": 32,
+    "avg_unit": 0,
+    "stock_barcode": "PC4TMM01VKH02XL",
+    "stock_name": "TECH SWEAT 피그먼트 프론트 그래픽 맨투맨_VINTAGE KHAKI_2XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 프론트 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "catalog_key": "code:S01607",
+    "catalog_name": "TECH SWEAT 피그먼트 프론트 그래픽 맨투맨_VINTAGE KHAKI_2XL",
+    "catalog_keys": [
+      "code:S01607"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 프론트 그래픽 맨투맨_VINTAGE KHAKI",
+    "catalog_size": "2XL",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)",
+    "color": "빈티지카키",
+    "size": "2XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-11-13",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "match_sku": "PC4PLM01VKH02XL",
+    "standard_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직) 빈티지카키 2XL",
+    "received_qty": 0,
+    "stock_qty": 8,
+    "avg_unit": 0,
+    "stock_barcode": "PC4PLM01VKH02XL",
+    "stock_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI_2XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 프론트 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "catalog_key": "code:S01628",
+    "catalog_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI_2XL",
+    "catalog_keys": [
+      "code:S01628"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI",
+    "catalog_size": "2XL",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -176712,24 +179960,24 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브 세트 결제액 (구성품 배분 제외)",
     "color": "차콜 / 블랙",
     "size": "XL / XL",
-    "qty": 1,
+    "qty": 0,
     "gross": 96000,
     "payment": 48000,
     "orders": 1,
     "daily": [
       {
         "date": "2026-11-15",
-        "qty": 1,
+        "qty": 0,
         "gross": 96000,
         "payment": 48000,
         "orders": 1
       }
     ],
-    "source_type": "상품",
-    "match_status": "? 검토필요",
+    "source_type": "정산조정",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브_차콜 / 블랙-XL / XL",
     "received_qty": 0,
@@ -176739,7 +179987,93 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "color": "차콜",
+    "size": "XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-11-15",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_type": "팩분해",
+    "match_status": "검토필요",
+    "match_sku": "PB1TLM01CHL00XL",
+    "standard_name": "KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브 차콜 XL",
+    "received_qty": 0,
+    "stock_qty": 31,
+    "avg_unit": 0,
+    "stock_barcode": "PB1TLM01CHL00XL",
+    "stock_name": "KINTERRA 베이직 릴렉스 롱슬리브_CHARCOAL_XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "catalog_key": "code:S00851",
+    "catalog_name": "KINTERRA 베이직 릴렉스 롱슬리브_CHARCOAL_XL",
+    "catalog_keys": [
+      "code:S00851"
+    ],
+    "catalog_product": "KINTERRA 베이직 릴렉스 롱슬리브_CHARCOAL",
+    "catalog_size": "XL",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "color": "블랙",
+    "size": "XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-11-15",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_type": "팩분해",
+    "match_status": "검토필요",
+    "match_sku": "PB1TLM01BLK00XL",
+    "standard_name": "KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브 블랙 XL",
+    "received_qty": 0,
+    "stock_qty": 78,
+    "avg_unit": 0,
+    "stock_barcode": "PB1TLM01BLK00XL",
+    "stock_name": "KINTERRA 베이직 릴렉스 롱슬리브_BLACK_XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "catalog_key": "code:S00843",
+    "catalog_name": "KINTERRA 베이직 릴렉스 롱슬리브_BLACK_XL",
+    "catalog_keys": [
+      "code:S00843"
+    ],
+    "catalog_product": "KINTERRA 베이직 릴렉스 롱슬리브_BLACK",
+    "catalog_size": "XL",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -177922,24 +181256,24 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠 세트 결제액 (구성품 배분 제외)",
     "color": "상의 빈티지카키 M / 하의 빈티지카키 M",
     "size": "",
-    "qty": 1,
+    "qty": 0,
     "gross": 174000,
     "payment": 52900,
     "orders": 0,
     "daily": [
       {
         "date": "2026-11-17",
-        "qty": 1,
+        "qty": 0,
         "gross": 174000,
         "payment": 52900,
         "orders": 0
       }
     ],
-    "source_type": "상품",
-    "match_status": "? 검토필요",
+    "source_type": "정산조정",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠_상의 빈티지카키 M / 하의 빈티지카키 M",
     "received_qty": 0,
@@ -177949,7 +181283,93 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨",
+    "color": "빈티지카키",
+    "size": "M",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-11-17",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "match_sku": "PC4TMM02VKH000M",
+    "standard_name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨 빈티지카키 M",
+    "received_qty": 0,
+    "stock_qty": 26,
+    "avg_unit": 0,
+    "stock_barcode": "PC4TMM02VKH000M",
+    "stock_name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨_VINTAGE KHAKI_M",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "catalog_key": "code:S01615",
+    "catalog_name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨_VINTAGE KHAKI_M",
+    "catalog_keys": [
+      "code:S01615"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 백 그래픽 맨투맨_VINTAGE KHAKI",
+    "catalog_size": "M",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)",
+    "color": "빈티지카키",
+    "size": "M",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-11-17",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "match_sku": "PC4PLM01VKH000M",
+    "standard_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직) 빈티지카키 M",
+    "received_qty": 0,
+    "stock_qty": 26,
+    "avg_unit": 0,
+    "stock_barcode": "PC4PLM01VKH000M",
+    "stock_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI_M",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "catalog_key": "code:S01625",
+    "catalog_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI_M",
+    "catalog_keys": [
+      "code:S01625"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI",
+    "catalog_size": "M",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -178938,24 +182358,24 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠",
+    "name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠 세트 결제액 (구성품 배분 제외)",
     "color": "",
     "size": "후드 XL 팬츠 XL",
-    "qty": 1,
+    "qty": 0,
     "gross": 158000,
     "payment": 118500,
     "orders": 1,
     "daily": [
       {
         "date": "2026-11-18",
-        "qty": 1,
+        "qty": 0,
         "gross": 158000,
         "payment": 118500,
         "orders": 1
       }
     ],
-    "source_type": "상품",
-    "match_status": "? 검토필요",
+    "source_type": "정산조정",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠_후드 XL 팬츠 XL",
     "received_qty": 0,
@@ -178965,7 +182385,93 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "ESSENTIAL HEAT 기모 러닝 후드",
+    "color": "",
+    "size": "XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-11-18",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "match_sku": "PD4THM01BLK00XL",
+    "standard_name": "ESSENTIAL HEAT 기모 러닝 후드  XL",
+    "received_qty": 0,
+    "stock_qty": 64,
+    "avg_unit": 0,
+    "stock_barcode": "PD4THM01BLK00XL",
+    "stock_name": "ESSENTIAL HEAT 기모 러닝 후드 XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠",
+    "catalog_key": "code:SKU0000008863",
+    "catalog_name": "ESSENTIAL HEAT 기모 러닝 후드 XL",
+    "catalog_keys": [
+      "code:SKU0000008863"
+    ],
+    "catalog_product": "ESSENTIAL HEAT 기모 러닝 후드",
+    "catalog_size": "XL",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+    "color": "",
+    "size": "XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-11-18",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "match_sku": "PD4PLM01BLK00XL",
+    "standard_name": "ESSENTIAL HEAT 기모 러닝팬츠  XL",
+    "received_qty": 0,
+    "stock_qty": 62,
+    "avg_unit": 0,
+    "stock_barcode": "PD4PLM01BLK00XL",
+    "stock_name": "ESSENTIAL HEAT 기모 러닝팬츠 XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠",
+    "catalog_key": "code:SKU0000008867",
+    "catalog_name": "ESSENTIAL HEAT 기모 러닝팬츠 XL",
+    "catalog_keys": [
+      "code:SKU0000008867"
+    ],
+    "catalog_product": "ESSENTIAL HEAT 기모 러닝팬츠",
+    "catalog_size": "XL",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -181322,23 +184828,23 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[SET] 퀵드라이 우먼즈 베이직 티셔츠 + 우먼즈 멀티포켓쇼츠",
+    "name": "[SET] 퀵드라이 우먼즈 베이직 티셔츠 + 우먼즈 멀티포켓쇼츠 세트 결제액 (구성품 배분 제외)",
     "color": "상의 : 블랙 / L / 하의 : 블랙 / M",
     "size": "",
-    "qty": 1,
+    "qty": 0,
     "gross": 122000,
     "payment": 69000,
     "orders": 0,
     "avg_unit": 69000,
-    "source_type": "상품",
-    "match_status": "? 검토필요",
+    "source_type": "정산조정",
+    "match_status": "비상품",
     "match_sku": "",
     "received_qty": 0,
     "stock_qty": 0,
     "daily": [
       {
         "date": "2026-11-20",
-        "qty": 1,
+        "qty": 0,
         "gross": 122000,
         "payment": 69000,
         "orders": 0
@@ -181349,7 +184855,93 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[SET] 퀵드라이 우먼즈 베이직 티셔츠 + 우먼즈 멀티포켓쇼츠",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 우먼즈 베이직 티셔츠",
+    "color": "블랙",
+    "size": "L",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "avg_unit": 0,
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "match_sku": "PE2TSW02BLK000L",
+    "received_qty": 0,
+    "stock_qty": 27,
+    "daily": [
+      {
+        "date": "2026-11-20",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "standard_name": "퀵드라이 우먼즈 베이직 티셔츠 블랙 L",
+    "stock_barcode": "PE2TSW02BLK000L",
+    "stock_name": "퀵드라이 우먼즈 베이직 티셔츠 블랙 L",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[SET] 퀵드라이 우먼즈 베이직 티셔츠 + 우먼즈 멀티포켓쇼츠",
+    "catalog_key": "code:SKU0000099760",
+    "catalog_name": "퀵드라이 우먼즈 베이직 티셔츠 블랙 L",
+    "catalog_keys": [
+      "code:SKU0000099760"
+    ],
+    "catalog_product": "퀵드라이 우먼즈 베이직 티셔츠 블랙",
+    "catalog_size": "L",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 우먼즈 멀티포켓쇼츠",
+    "color": "블랙",
+    "size": "M",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "avg_unit": 0,
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "match_sku": "PE2PSW02BLK000M",
+    "received_qty": 0,
+    "stock_qty": 21,
+    "daily": [
+      {
+        "date": "2026-11-20",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "standard_name": "퀵드라이 우먼즈 멀티포켓쇼츠 블랙 M",
+    "stock_barcode": "PE2PSW02BLK000M",
+    "stock_name": "퀵드라이 우먼즈 멀티포켓쇼츠 블랙 M",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[SET] 퀵드라이 우먼즈 베이직 티셔츠 + 우먼즈 멀티포켓쇼츠",
+    "catalog_key": "code:SKU0000099771",
+    "catalog_name": "퀵드라이 우먼즈 멀티포켓쇼츠 블랙 M",
+    "catalog_keys": [
+      "code:SKU0000099771"
+    ],
+    "catalog_product": "퀵드라이 우먼즈 멀티포켓쇼츠 블랙",
+    "catalog_size": "M",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -181452,23 +185044,23 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠",
+    "name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠 세트 결제액 (구성품 배분 제외)",
     "color": "",
     "size": "후드 XL 팬츠 XL",
-    "qty": 1,
+    "qty": 0,
     "gross": 158000,
     "payment": 118500,
     "orders": 1,
     "avg_unit": 118500,
-    "source_type": "상품",
-    "match_status": "? 검토필요",
+    "source_type": "정산조정",
+    "match_status": "비상품",
     "match_sku": "",
     "received_qty": 0,
     "stock_qty": 0,
     "daily": [
       {
         "date": "2026-11-21",
-        "qty": 1,
+        "qty": 0,
         "gross": 158000,
         "payment": 118500,
         "orders": 1
@@ -181479,7 +185071,93 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "ESSENTIAL HEAT 기모 러닝 후드",
+    "color": "",
+    "size": "XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "avg_unit": 0,
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "match_sku": "PD4THM01BLK00XL",
+    "received_qty": 0,
+    "stock_qty": 64,
+    "daily": [
+      {
+        "date": "2026-11-21",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "standard_name": "ESSENTIAL HEAT 기모 러닝 후드  XL",
+    "stock_barcode": "PD4THM01BLK00XL",
+    "stock_name": "ESSENTIAL HEAT 기모 러닝 후드 XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠",
+    "catalog_key": "code:SKU0000008863",
+    "catalog_name": "ESSENTIAL HEAT 기모 러닝 후드 XL",
+    "catalog_keys": [
+      "code:SKU0000008863"
+    ],
+    "catalog_product": "ESSENTIAL HEAT 기모 러닝 후드",
+    "catalog_size": "XL",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+    "color": "",
+    "size": "XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "avg_unit": 0,
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "match_sku": "PD4PLM01BLK00XL",
+    "received_qty": 0,
+    "stock_qty": 62,
+    "daily": [
+      {
+        "date": "2026-11-21",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "standard_name": "ESSENTIAL HEAT 기모 러닝팬츠  XL",
+    "stock_barcode": "PD4PLM01BLK00XL",
+    "stock_name": "ESSENTIAL HEAT 기모 러닝팬츠 XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠",
+    "catalog_key": "code:SKU0000008867",
+    "catalog_name": "ESSENTIAL HEAT 기모 러닝팬츠 XL",
+    "catalog_keys": [
+      "code:SKU0000008867"
+    ],
+    "catalog_product": "ESSENTIAL HEAT 기모 러닝팬츠",
+    "catalog_size": "XL",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -181961,23 +185639,23 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[SET] TECH SWEAT 피그먼트 프론트 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "name": "[SET] TECH SWEAT 피그먼트 프론트 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠 세트 결제액 (구성품 배분 제외)",
     "color": "상의 : 빈티지카키 L / 하의 : 빈티지카키 L",
     "size": "",
-    "qty": 1,
+    "qty": 0,
     "gross": 174000,
     "payment": 52900,
     "orders": 1,
     "avg_unit": 52900,
-    "source_type": "상품",
-    "match_status": "? 검토필요",
+    "source_type": "정산조정",
+    "match_status": "비상품",
     "match_sku": "",
     "received_qty": 0,
     "stock_qty": 0,
     "daily": [
       {
         "date": "2026-11-22",
-        "qty": 1,
+        "qty": 0,
         "gross": 174000,
         "payment": 52900,
         "orders": 1
@@ -181988,7 +185666,93 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 프론트 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "TECH SWEAT 피그먼트 프론트 그래픽 맨투맨",
+    "color": "빈티지카키",
+    "size": "L",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "avg_unit": 0,
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "match_sku": "PC4TMM01VKH000L",
+    "received_qty": 0,
+    "stock_qty": 50,
+    "daily": [
+      {
+        "date": "2026-11-22",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "standard_name": "TECH SWEAT 피그먼트 프론트 그래픽 맨투맨 빈티지카키 L",
+    "stock_barcode": "PC4TMM01VKH000L",
+    "stock_name": "TECH SWEAT 피그먼트 프론트 그래픽 맨투맨_VINTAGE KHAKI_L",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 프론트 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "catalog_key": "code:S01605",
+    "catalog_name": "TECH SWEAT 피그먼트 프론트 그래픽 맨투맨_VINTAGE KHAKI_L",
+    "catalog_keys": [
+      "code:S01605"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 프론트 그래픽 맨투맨_VINTAGE KHAKI",
+    "catalog_size": "L",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)",
+    "color": "빈티지카키",
+    "size": "L",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "avg_unit": 0,
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "match_sku": "PC4PLM01VKH000L",
+    "received_qty": 0,
+    "stock_qty": 33,
+    "daily": [
+      {
+        "date": "2026-11-22",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "standard_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직) 빈티지카키 L",
+    "stock_barcode": "PC4PLM01VKH000L",
+    "stock_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI_L",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 프론트 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "catalog_key": "code:S01626",
+    "catalog_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI_L",
+    "catalog_keys": [
+      "code:S01626"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI",
+    "catalog_size": "L",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -182305,23 +186069,23 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠",
+    "name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠 세트 결제액 (구성품 배분 제외)",
     "color": "",
     "size": "후드 L 팬츠 L",
-    "qty": 1,
+    "qty": 0,
     "gross": 158000,
     "payment": 118500,
     "orders": 1,
     "avg_unit": 118500,
-    "source_type": "상품",
-    "match_status": "? 검토필요",
+    "source_type": "정산조정",
+    "match_status": "비상품",
     "match_sku": "",
     "received_qty": 0,
     "stock_qty": 0,
     "daily": [
       {
         "date": "2026-11-22",
-        "qty": 1,
+        "qty": 0,
         "gross": 158000,
         "payment": 118500,
         "orders": 1
@@ -182332,7 +186096,93 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "ESSENTIAL HEAT 기모 러닝 후드",
+    "color": "",
+    "size": "L",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "avg_unit": 0,
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "match_sku": "PD4THM01BLK000L",
+    "received_qty": 0,
+    "stock_qty": 64,
+    "daily": [
+      {
+        "date": "2026-11-22",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "standard_name": "ESSENTIAL HEAT 기모 러닝 후드  L",
+    "stock_barcode": "PD4THM01BLK000L",
+    "stock_name": "ESSENTIAL HEAT 기모 러닝 후드 L",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠",
+    "catalog_key": "code:SKU0000008862",
+    "catalog_name": "ESSENTIAL HEAT 기모 러닝 후드 L",
+    "catalog_keys": [
+      "code:SKU0000008862"
+    ],
+    "catalog_product": "ESSENTIAL HEAT 기모 러닝 후드",
+    "catalog_size": "L",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+    "color": "",
+    "size": "L",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "avg_unit": 0,
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "match_sku": "PD4PLM01BLK000L",
+    "received_qty": 0,
+    "stock_qty": 54,
+    "daily": [
+      {
+        "date": "2026-11-22",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "standard_name": "ESSENTIAL HEAT 기모 러닝팬츠  L",
+    "stock_barcode": "PD4PLM01BLK000L",
+    "stock_name": "ESSENTIAL HEAT 기모 러닝팬츠 L",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠",
+    "catalog_key": "code:SKU0000008866",
+    "catalog_name": "ESSENTIAL HEAT 기모 러닝팬츠 L",
+    "catalog_keys": [
+      "code:SKU0000008866"
+    ],
+    "catalog_product": "ESSENTIAL HEAT 기모 러닝팬츠",
+    "catalog_size": "L",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -182767,7 +186617,7 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠 세트 결제액 (구성품 배분 제외)",
     "standard_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠 상의 : 빈티지카키 L / 하의 : 빈티지카키 L",
     "color": "",
     "size": "상의 : 빈티지카키 L / 하의 : 빈티지카키 L",
@@ -182775,18 +186625,18 @@
     "stock_qty": 0,
     "received_qty": 0,
     "avg_unit": 52900,
-    "source_type": "상품",
-    "match_status": "검토필요",
+    "source_type": "정산조정",
+    "match_status": "비상품",
     "items_verified": true,
     "options_verified": true,
-    "qty": 1,
+    "qty": 0,
     "payment": 52900,
     "gross": 174000,
     "orders": 1,
     "daily": [
       {
         "date": "2026-11-23",
-        "qty": 1,
+        "qty": 0,
         "payment": 52900,
         "gross": 174000,
         "orders": 1
@@ -182803,7 +186653,109 @@
     "stock_match_exact": false,
     "catalog_status": "unresolved",
     "catalog_reason": "세트·팩 구성 확인",
-    "payment_verified": true
+    "payment_verified": true,
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨",
+    "standard_name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨 빈티지카키 L",
+    "color": "빈티지카키",
+    "size": "L",
+    "match_sku": "PC4TMM02VKH000L",
+    "stock_qty": 46,
+    "received_qty": 0,
+    "avg_unit": 0,
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "items_verified": true,
+    "options_verified": true,
+    "qty": 1,
+    "payment": 0,
+    "gross": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-11-23",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_item_id": "20261123-0000012-01",
+    "order_ids": [
+      "20261123-0000012"
+    ],
+    "qty_verified": true,
+    "source_note": "Cafe24 전체 주문 조회 > 품목주문별, 결제일 기준. 필터 초기화 후 원본 옵션 확인. 교환 추가품목 제외. 2026-12-08 주문상세 최초/상품별 할인 원본으로 상품별 결제액 확정. 배송비와 주문쿠폰은 분리.",
+    "stock_name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨_VINTAGE KHAKI_L",
+    "stock_barcode": "PC4TMM02VKH000L",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "catalog_key": "code:S01616",
+    "catalog_name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨_VINTAGE KHAKI_L",
+    "catalog_keys": [
+      "code:S01616"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 백 그래픽 맨투맨_VINTAGE KHAKI",
+    "catalog_size": "L",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)",
+    "standard_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직) 빈티지카키 L",
+    "color": "빈티지카키",
+    "size": "L",
+    "match_sku": "PC4PLM01VKH000L",
+    "stock_qty": 33,
+    "received_qty": 0,
+    "avg_unit": 0,
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "items_verified": true,
+    "options_verified": true,
+    "qty": 1,
+    "payment": 0,
+    "gross": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-11-23",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_item_id": "20261123-0000012-01",
+    "order_ids": [
+      "20261123-0000012"
+    ],
+    "qty_verified": true,
+    "source_note": "Cafe24 전체 주문 조회 > 품목주문별, 결제일 기준. 필터 초기화 후 원본 옵션 확인. 교환 추가품목 제외. 2026-12-08 주문상세 최초/상품별 할인 원본으로 상품별 결제액 확정. 배송비와 주문쿠폰은 분리.",
+    "stock_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI_L",
+    "stock_barcode": "PC4PLM01VKH000L",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "catalog_key": "code:S01626",
+    "catalog_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI_L",
+    "catalog_keys": [
+      "code:S01626"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI",
+    "catalog_size": "L",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -182856,7 +186808,7 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[SET] TECH SWEAT 피그먼트 프론트 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "name": "[SET] TECH SWEAT 피그먼트 프론트 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠 세트 결제액 (구성품 배분 제외)",
     "standard_name": "[SET] TECH SWEAT 피그먼트 프론트 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠 상의 : 빈티지카키 L / 하의 : 빈티지카키 L",
     "color": "",
     "size": "상의 : 빈티지카키 L / 하의 : 빈티지카키 L",
@@ -182864,18 +186816,18 @@
     "stock_qty": 0,
     "received_qty": 0,
     "avg_unit": 0,
-    "source_type": "상품",
-    "match_status": "검토필요",
+    "source_type": "정산조정",
+    "match_status": "비상품",
     "items_verified": true,
     "options_verified": true,
-    "qty": -1,
+    "qty": 0,
     "payment": -50610,
     "gross": 0,
     "orders": 0,
     "daily": [
       {
         "date": "2026-11-23",
-        "qty": -1,
+        "qty": 0,
         "payment": -50610,
         "gross": 0,
         "orders": 0
@@ -182889,7 +186841,105 @@
     "stock_barcode": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 프론트 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "TECH SWEAT 피그먼트 프론트 그래픽 맨투맨",
+    "standard_name": "TECH SWEAT 피그먼트 프론트 그래픽 맨투맨 빈티지카키 L",
+    "color": "빈티지카키",
+    "size": "L",
+    "match_sku": "PC4TMM01VKH000L",
+    "stock_qty": 50,
+    "received_qty": 0,
+    "avg_unit": 0,
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "items_verified": true,
+    "options_verified": true,
+    "qty": -1,
+    "payment": 0,
+    "gross": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-11-23",
+        "qty": -1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_item_id": "20261122-0000093-01",
+    "refund_id": "C20261123-0003661",
+    "qty_verified": true,
+    "source_note": "환불완료 2026-11-23 09:02:56, 50,610원. 취소 관리에서 원본 세트 1개 확인. 과거 판매일 수량은 보존.",
+    "stock_name": "TECH SWEAT 피그먼트 프론트 그래픽 맨투맨_VINTAGE KHAKI_L",
+    "stock_barcode": "PC4TMM01VKH000L",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 프론트 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "catalog_key": "code:S01605",
+    "catalog_name": "TECH SWEAT 피그먼트 프론트 그래픽 맨투맨_VINTAGE KHAKI_L",
+    "catalog_keys": [
+      "code:S01605"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 프론트 그래픽 맨투맨_VINTAGE KHAKI",
+    "catalog_size": "L",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)",
+    "standard_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직) 빈티지카키 L",
+    "color": "빈티지카키",
+    "size": "L",
+    "match_sku": "PC4PLM01VKH000L",
+    "stock_qty": 33,
+    "received_qty": 0,
+    "avg_unit": 0,
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "items_verified": true,
+    "options_verified": true,
+    "qty": -1,
+    "payment": 0,
+    "gross": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-11-23",
+        "qty": -1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_item_id": "20261122-0000093-01",
+    "refund_id": "C20261123-0003661",
+    "qty_verified": true,
+    "source_note": "환불완료 2026-11-23 09:02:56, 50,610원. 취소 관리에서 원본 세트 1개 확인. 과거 판매일 수량은 보존.",
+    "stock_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI_L",
+    "stock_barcode": "PC4PLM01VKH000L",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 프론트 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "catalog_key": "code:S01626",
+    "catalog_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI_L",
+    "catalog_keys": [
+      "code:S01626"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_VINTAGE KHAKI",
+    "catalog_size": "L",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "무신사",
@@ -184206,18 +188256,18 @@
   },
   {
     "retailer": "자사몰",
-    "name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠 세트 결제액 (구성품 배분 제외)",
     "standard_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠 상의 딥차콜 L / 하의 딥차콜 L",
     "mall_no": "",
     "color": "",
     "size": "상의 딥차콜 L / 하의 딥차콜 L",
-    "qty": 1,
+    "qty": 0,
     "gross": 174000,
     "payment": 0,
     "orders": 0,
     "source_note": "결제일 기준 전체 주문 조회 > 품목주문별. 배송비는 별도. 같은 주문 결제금액을 개별 상품에 배분하지 않음.",
-    "source_type": "상품",
-    "match_status": "검토필요",
+    "source_type": "정산조정",
+    "match_status": "비상품",
     "match_sku": "",
     "stock_qty": 0,
     "received_qty": 0,
@@ -184225,7 +188275,7 @@
     "daily": [
       {
         "date": "2026-11-24",
-        "qty": 1,
+        "qty": 0,
         "gross": 174000,
         "payment": 0,
         "orders": 0
@@ -184236,7 +188286,95 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨",
+    "standard_name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨 딥차콜 L",
+    "mall_no": "",
+    "color": "딥차콜",
+    "size": "L",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "source_note": "결제일 기준 전체 주문 조회 > 품목주문별. 배송비는 별도. 같은 주문 결제금액을 개별 상품에 배분하지 않음.",
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "match_sku": "PC4TMM02DCH000L",
+    "stock_qty": 63,
+    "received_qty": 0,
+    "avg_unit": 0,
+    "daily": [
+      {
+        "date": "2026-11-24",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "payment_verified": false,
+    "stock_barcode": "PC4TMM02DCH000L",
+    "stock_name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨_DEEP CHARCOAL_L",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "catalog_key": "code:S01611",
+    "catalog_name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨_DEEP CHARCOAL_L",
+    "catalog_keys": [
+      "code:S01611"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 백 그래픽 맨투맨_DEEP CHARCOAL",
+    "catalog_size": "L",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)",
+    "standard_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직) 딥차콜 L",
+    "mall_no": "",
+    "color": "딥차콜",
+    "size": "L",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "source_note": "결제일 기준 전체 주문 조회 > 품목주문별. 배송비는 별도. 같은 주문 결제금액을 개별 상품에 배분하지 않음.",
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "match_sku": "PC4PLM01DCH000L",
+    "stock_qty": 54,
+    "received_qty": 0,
+    "avg_unit": 0,
+    "daily": [
+      {
+        "date": "2026-11-24",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "payment_verified": false,
+    "stock_barcode": "PC4PLM01DCH000L",
+    "stock_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL_L",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "catalog_key": "code:S01622",
+    "catalog_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL_L",
+    "catalog_keys": [
+      "code:S01622"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL",
+    "catalog_size": "L",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -189411,7 +193549,7 @@
   },
   {
     "retailer": "자사몰",
-    "name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠",
+    "name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠 세트 결제액 (구성품 배분 제외)",
     "standard_name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠 후드 2XL 팬츠 2XL",
     "color": "",
     "size": "후드 2XL 팬츠 2XL",
@@ -189420,18 +193558,18 @@
     "stock_qty": 0,
     "received_qty": 0,
     "avg_unit": 0,
-    "match_status": "검토필요",
-    "source_type": "상품",
+    "match_status": "비상품",
+    "source_type": "정산조정",
     "items_verified": true,
     "qty_verified": true,
-    "qty": 1,
+    "qty": 0,
     "gross": 158000,
     "payment": 0,
     "orders": 1,
     "daily": [
       {
         "date": "2026-11-29",
-        "qty": 1,
+        "qty": 0,
         "gross": 158000,
         "payment": 0,
         "orders": 1
@@ -189449,7 +193587,111 @@
     "stock_barcode": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "name": "ESSENTIAL HEAT 기모 러닝 후드",
+    "standard_name": "ESSENTIAL HEAT 기모 러닝 후드  2XL",
+    "color": "",
+    "size": "2XL",
+    "mall_no": "P00000QU",
+    "match_sku": "PD4THM01BLK02XL",
+    "stock_qty": 45,
+    "received_qty": 0,
+    "avg_unit": 0,
+    "match_status": "검토필요",
+    "source_type": "세트분해",
+    "items_verified": true,
+    "qty_verified": true,
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-11-29",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "payment_verified": false,
+    "options_verified": true,
+    "orders_verified": true,
+    "order_ids": [
+      "20261129-0000014"
+    ],
+    "source_note": "결제일 기준 품목주문별 원본. 합산 결제액은 별도 보존.",
+    "source_item_id": "20261129-0000014-01",
+    "stock_name": "ESSENTIAL HEAT 기모 러닝 후드 2XL",
+    "stock_barcode": "PD4THM01BLK02XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠",
+    "catalog_key": "code:SKU0000008864",
+    "catalog_name": "ESSENTIAL HEAT 기모 러닝 후드 2XL",
+    "catalog_keys": [
+      "code:SKU0000008864"
+    ],
+    "catalog_product": "ESSENTIAL HEAT 기모 러닝 후드",
+    "catalog_size": "2XL",
+    "catalog_method": "name_option"
+  },
+  {
+    "retailer": "자사몰",
+    "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+    "standard_name": "ESSENTIAL HEAT 기모 러닝팬츠  2XL",
+    "color": "",
+    "size": "2XL",
+    "mall_no": "P00000QU",
+    "match_sku": "PD4PLM01BLK02XL",
+    "stock_qty": 42,
+    "received_qty": 0,
+    "avg_unit": 0,
+    "match_status": "검토필요",
+    "source_type": "세트분해",
+    "items_verified": true,
+    "qty_verified": true,
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "daily": [
+      {
+        "date": "2026-11-29",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "payment_verified": false,
+    "options_verified": true,
+    "orders_verified": true,
+    "order_ids": [
+      "20261129-0000014"
+    ],
+    "source_note": "결제일 기준 품목주문별 원본. 합산 결제액은 별도 보존.",
+    "source_item_id": "20261129-0000014-01",
+    "stock_name": "ESSENTIAL HEAT 기모 러닝팬츠 2XL",
+    "stock_barcode": "PD4PLM01BLK02XL",
+    "stock_match_exact": true,
+    "catalog_status": "matched",
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠",
+    "catalog_key": "code:SKU0000008868",
+    "catalog_name": "ESSENTIAL HEAT 기모 러닝팬츠 2XL",
+    "catalog_keys": [
+      "code:SKU0000008868"
+    ],
+    "catalog_product": "ESSENTIAL HEAT 기모 러닝팬츠",
+    "catalog_size": "2XL",
+    "catalog_method": "name_option"
   },
   {
     "retailer": "자사몰",
@@ -191092,15 +195334,15 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브 세트 결제액 (구성품 배분 제외)",
     "color": "화이트 / 블랙",
     "size": "3XL / 3XL",
-    "qty": 1,
+    "qty": 0,
     "gross": 96000,
     "payment": 45000,
     "orders": 1,
-    "source_type": "상품",
-    "match_status": "검토필요",
+    "source_type": "정산조정",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브 화이트 / 블랙 3XL / 3XL",
     "received_qty": 0,
@@ -191112,7 +195354,7 @@
     "daily": [
       {
         "date": "2026-11-30",
-        "qty": 1,
+        "qty": 0,
         "gross": 96000,
         "payment": 45000,
         "orders": 1
@@ -191126,7 +195368,113 @@
       "color": "화이트블랙",
       "size": "3XL"
     },
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "color": "화이트",
+    "size": "3XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "match_status": "검토필요",
+    "match_sku": "PB1TLM01WHTXXXL",
+    "standard_name": "KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브 화이트 3XL",
+    "received_qty": 0,
+    "stock_qty": 45,
+    "avg_unit": 0,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-11-30",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_order": "20261130-0000095",
+    "source_order_item": "20261130-0000095-01",
+    "catalog_status": "matched",
+    "catalog_identity": {
+      "product": "1+1KINTERRA퀵드라이베이직릴렉스롱슬리브",
+      "color": "화이트블랙",
+      "size": "3XL"
+    },
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "catalog_key": "code:S00849",
+    "catalog_name": "KINTERRA 베이직 릴렉스 롱슬리브_WHITE_XXXL",
+    "catalog_keys": [
+      "code:S00849"
+    ],
+    "catalog_product": "KINTERRA 베이직 릴렉스 롱슬리브_WHITE",
+    "catalog_size": "3XL",
+    "catalog_method": "name_option",
+    "stock_name": "KINTERRA 베이직 릴렉스 롱슬리브_WHITE_XXXL",
+    "stock_barcode": "PB1TLM01WHTXXXL",
+    "stock_match_exact": true
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "color": "블랙",
+    "size": "3XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "source_type": "팩분해",
+    "match_status": "검토필요",
+    "match_sku": "PB1TLM01BLKXXXL",
+    "standard_name": "KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브 블랙 3XL",
+    "received_qty": 0,
+    "stock_qty": 48,
+    "avg_unit": 0,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-11-30",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_order": "20261130-0000095",
+    "source_order_item": "20261130-0000095-01",
+    "catalog_status": "matched",
+    "catalog_identity": {
+      "product": "1+1KINTERRA퀵드라이베이직릴렉스롱슬리브",
+      "color": "화이트블랙",
+      "size": "3XL"
+    },
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+    "catalog_key": "code:S00845",
+    "catalog_name": "KINTERRA 베이직 릴렉스 롱슬리브_BLACK_XXXL",
+    "catalog_keys": [
+      "code:S00845"
+    ],
+    "catalog_product": "KINTERRA 베이직 릴렉스 롱슬리브_BLACK",
+    "catalog_size": "3XL",
+    "catalog_method": "name_option",
+    "stock_name": "KINTERRA 베이직 릴렉스 롱슬리브_BLACK_XXXL",
+    "stock_barcode": "PB1TLM01BLKXXXL",
+    "stock_match_exact": true
   },
   {
     "retailer": "자사몰",
@@ -196307,16 +200655,16 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠",
+    "name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠 세트 결제액 (구성품 배분 제외)",
     "color": "",
     "size": "후드 L 팬츠 L",
-    "qty": 1,
+    "qty": 0,
     "gross": 158000,
     "payment": 118500,
     "orders": 1,
     "avg_unit": 118500,
-    "source_type": "상품",
-    "match_status": "검토필요",
+    "source_type": "정산조정",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠  후드 L 팬츠 L",
     "received_qty": 0,
@@ -196327,7 +200675,7 @@
     "daily": [
       {
         "date": "2026-12-02",
-        "qty": 1,
+        "qty": 0,
         "gross": 158000,
         "payment": 118500,
         "orders": 1
@@ -196361,7 +200709,153 @@
       "color": "",
       "size": "L"
     },
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "ESSENTIAL HEAT 기모 러닝 후드",
+    "color": "",
+    "size": "L",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "avg_unit": 0,
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "match_sku": "PD4THM01BLK000L",
+    "standard_name": "ESSENTIAL HEAT 기모 러닝 후드  L",
+    "received_qty": 0,
+    "stock_qty": 64,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-12-02",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_order": "20261202-0000013",
+    "source_order_item": "20261202-0000013-01",
+    "source_note": "结제일12/2·결제업체 전체 목록과 상품별 할인 상세 대사. 배송비·주문쿠폰은 별도. 네이버포인트 포함.",
+    "catalog_component_plan": [
+      {
+        "date": "2026-12-02",
+        "components": [
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝 후드",
+            "color": "",
+            "size": "L",
+            "qty": 1
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "L",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "catalog_status": "matched",
+    "catalog_identity": {
+      "product": "SETESSENTIALHEAT기모러닝후드+팬츠",
+      "color": "",
+      "size": "L"
+    },
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠",
+    "catalog_key": "code:SKU0000008862",
+    "catalog_name": "ESSENTIAL HEAT 기모 러닝 후드 L",
+    "catalog_keys": [
+      "code:SKU0000008862"
+    ],
+    "catalog_product": "ESSENTIAL HEAT 기모 러닝 후드",
+    "catalog_size": "L",
+    "catalog_method": "name_option",
+    "stock_name": "ESSENTIAL HEAT 기모 러닝 후드 L",
+    "stock_barcode": "PD4THM01BLK000L",
+    "stock_match_exact": true
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+    "color": "",
+    "size": "L",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "avg_unit": 0,
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "match_sku": "PD4PLM01BLK000L",
+    "standard_name": "ESSENTIAL HEAT 기모 러닝팬츠  L",
+    "received_qty": 0,
+    "stock_qty": 54,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-12-02",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_order": "20261202-0000013",
+    "source_order_item": "20261202-0000013-01",
+    "source_note": "结제일12/2·결제업체 전체 목록과 상품별 할인 상세 대사. 배송비·주문쿠폰은 별도. 네이버포인트 포함.",
+    "catalog_component_plan": [
+      {
+        "date": "2026-12-02",
+        "components": [
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝 후드",
+            "color": "",
+            "size": "L",
+            "qty": 1
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "L",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "catalog_status": "matched",
+    "catalog_identity": {
+      "product": "SETESSENTIALHEAT기모러닝후드+팬츠",
+      "color": "",
+      "size": "L"
+    },
+    "catalog_reason": "세트·팩 구성 확인",
+    "payment_verified": false,
+    "original_source_name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠",
+    "catalog_key": "code:SKU0000008866",
+    "catalog_name": "ESSENTIAL HEAT 기모 러닝팬츠 L",
+    "catalog_keys": [
+      "code:SKU0000008866"
+    ],
+    "catalog_product": "ESSENTIAL HEAT 기모 러닝팬츠",
+    "catalog_size": "L",
+    "catalog_method": "name_option",
+    "stock_name": "ESSENTIAL HEAT 기모 러닝팬츠 L",
+    "stock_barcode": "PD4PLM01BLK000L",
+    "stock_match_exact": true
   },
   {
     "retailer": "자사몰",
@@ -198352,16 +202846,16 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠 세트 결제액 (구성품 배분 제외)",
     "color": "딥차콜",
     "size": "상의 L 하의 L",
-    "qty": 1,
+    "qty": 0,
     "gross": 174000,
     "payment": 52900,
     "orders": 1,
     "avg_unit": 52900,
-    "source_type": "상품",
-    "match_status": "검토필요",
+    "source_type": "정산조정",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠 딥차콜 상의 L 하의 L",
     "received_qty": 0,
@@ -198372,7 +202866,7 @@
     "daily": [
       {
         "date": "2026-12-04",
-        "qty": 1,
+        "qty": 0,
         "gross": 174000,
         "payment": 52900,
         "orders": 1
@@ -198407,7 +202901,153 @@
       "color": "DEEPCHARCOAL",
       "size": "L"
     },
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨",
+    "color": "딥차콜",
+    "size": "L",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "avg_unit": 0,
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "match_sku": "PC4TMM02DCH000L",
+    "standard_name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨 딥차콜 L",
+    "received_qty": 0,
+    "stock_qty": 63,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-12-04",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_order": "20261204-0000033",
+    "source_order_item": "20261204-0000033-01",
+    "payment_verified": false,
+    "source_note": "결제일 기준 결제업체전체 상품목록 및 확인된 상품별할인 상세. 선불금0표시를 무료상품으로 간주하지 않음.",
+    "catalog_component_plan": [
+      {
+        "date": "2026-12-04",
+        "components": [
+          {
+            "name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨",
+            "color": "딥차콜",
+            "size": "L",
+            "qty": 1
+          },
+          {
+            "name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠",
+            "color": "딥차콜",
+            "size": "L",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "catalog_status": "matched",
+    "catalog_identity": {
+      "product": "SETTECHSWEAT피그먼트백그래픽맨투맨+피그먼트소프트빈티지조거팬츠",
+      "color": "DEEPCHARCOAL",
+      "size": "L"
+    },
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "catalog_key": "code:S01611",
+    "catalog_name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨_DEEP CHARCOAL_L",
+    "catalog_keys": [
+      "code:S01611"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 백 그래픽 맨투맨_DEEP CHARCOAL",
+    "catalog_size": "L",
+    "catalog_method": "name_option",
+    "stock_name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨_DEEP CHARCOAL_L",
+    "stock_barcode": "PC4TMM02DCH000L",
+    "stock_match_exact": true
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)",
+    "color": "딥차콜",
+    "size": "L",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "avg_unit": 0,
+    "source_type": "세트분해",
+    "match_status": "검토필요",
+    "match_sku": "PC4PLM01DCH000L",
+    "standard_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직) 딥차콜 L",
+    "received_qty": 0,
+    "stock_qty": 54,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-12-04",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_order": "20261204-0000033",
+    "source_order_item": "20261204-0000033-01",
+    "payment_verified": false,
+    "source_note": "결제일 기준 결제업체전체 상품목록 및 확인된 상품별할인 상세. 선불금0표시를 무료상품으로 간주하지 않음.",
+    "catalog_component_plan": [
+      {
+        "date": "2026-12-04",
+        "components": [
+          {
+            "name": "TECH SWEAT 피그먼트 백 그래픽 맨투맨",
+            "color": "딥차콜",
+            "size": "L",
+            "qty": 1
+          },
+          {
+            "name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠",
+            "color": "딥차콜",
+            "size": "L",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "catalog_status": "matched",
+    "catalog_identity": {
+      "product": "SETTECHSWEAT피그먼트백그래픽맨투맨+피그먼트소프트빈티지조거팬츠",
+      "color": "DEEPCHARCOAL",
+      "size": "L"
+    },
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[SET] TECH SWEAT 피그먼트 백 그래픽 맨투맨 + 피그먼트 소프트 빈티지 조거팬츠",
+    "catalog_key": "code:S01622",
+    "catalog_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL_L",
+    "catalog_keys": [
+      "code:S01622"
+    ],
+    "catalog_product": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL",
+    "catalog_size": "L",
+    "catalog_method": "name_option",
+    "stock_name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)_DEEP CHARCOAL_L",
+    "stock_barcode": "PC4PLM01DCH000L",
+    "stock_match_exact": true
   },
   {
     "retailer": "자사몰",
@@ -199158,16 +203798,16 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[1+1] TECH SWEAT 크루 그래픽 맨투맨(기모버전)",
+    "name": "[1+1] TECH SWEAT 크루 그래픽 맨투맨(기모버전) 세트 결제액 (구성품 배분 제외)",
     "color": "블랙 멜란지그레이",
     "size": "XL",
-    "qty": 1,
+    "qty": 0,
     "gross": 119800,
     "payment": 49900,
     "orders": 1,
     "avg_unit": 49900,
-    "source_type": "상품",
-    "match_status": "검토필요",
+    "source_type": "정산조정",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[1+1] TECH SWEAT 크루 그래픽 맨투맨(기모버전) 블랙 멜란지그레이 XL",
     "received_qty": 0,
@@ -199178,7 +203818,7 @@
     "daily": [
       {
         "date": "2026-12-05",
-        "qty": 1,
+        "qty": 0,
         "gross": 119800,
         "payment": 49900,
         "orders": 1
@@ -199213,7 +203853,153 @@
       "color": "블랙멜란지그레이",
       "size": "XL"
     },
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] TECH SWEAT 크루 그래픽 맨투맨(기모버전)",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "TECH SWEAT 크루 그래픽 맨투맨(기모버전)",
+    "color": "블랙",
+    "size": "XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "avg_unit": 0,
+    "source_type": "팩분해",
+    "match_status": "검토필요",
+    "match_sku": "PC4TMM05BLK00XL",
+    "standard_name": "TECH SWEAT 크루 그래픽 맨투맨(기모버전) 블랙 XL",
+    "received_qty": 0,
+    "stock_qty": 52,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-12-05",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_order": "20261205-0000072",
+    "source_order_item": "20261205-0000072-01",
+    "payment_verified": false,
+    "source_note": "결제일 기준 결제업체전체 상품목록 및 확인된 상품별할인 상세. 선불금0표시를 무료상품으로 간주하지 않음.",
+    "catalog_component_plan": [
+      {
+        "date": "2026-12-05",
+        "components": [
+          {
+            "name": "TECH SWEAT 크루 그래픽 맨투맨(기모버전)",
+            "color": "블랙",
+            "size": "XL",
+            "qty": 1
+          },
+          {
+            "name": "TECH SWEAT 크루 그래픽 맨투맨(기모버전)",
+            "color": "멜란지그레이",
+            "size": "XL",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "catalog_status": "matched",
+    "catalog_identity": {
+      "product": "1+1TECHSWEAT크루그래픽맨투맨기모버전",
+      "color": "블랙멜란지그레이",
+      "size": "XL"
+    },
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] TECH SWEAT 크루 그래픽 맨투맨(기모버전)",
+    "catalog_key": "code:S01695",
+    "catalog_name": "TECH SWEAT 크루 그래픽 맨투맨(기모버전) BLACK_XL",
+    "catalog_keys": [
+      "code:S01695"
+    ],
+    "catalog_product": "TECH SWEAT 크루 그래픽 맨투맨(기모버전) BLACK",
+    "catalog_size": "XL",
+    "catalog_method": "name_option",
+    "stock_name": "TECH SWEAT 크루 그래픽 맨투맨(기모버전) BLACK_XL",
+    "stock_barcode": "PC4TMM05BLK00XL",
+    "stock_match_exact": true
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "TECH SWEAT 크루 그래픽 맨투맨(기모버전)",
+    "color": "멜란지그레이",
+    "size": "XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "avg_unit": 0,
+    "source_type": "팩분해",
+    "match_status": "검토필요",
+    "match_sku": "PC4TMM05MGR00XL",
+    "standard_name": "TECH SWEAT 크루 그래픽 맨투맨(기모버전) 멜란지그레이 XL",
+    "received_qty": 0,
+    "stock_qty": 52,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-12-05",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_order": "20261205-0000072",
+    "source_order_item": "20261205-0000072-01",
+    "payment_verified": false,
+    "source_note": "결제일 기준 결제업체전체 상품목록 및 확인된 상품별할인 상세. 선불금0표시를 무료상품으로 간주하지 않음.",
+    "catalog_component_plan": [
+      {
+        "date": "2026-12-05",
+        "components": [
+          {
+            "name": "TECH SWEAT 크루 그래픽 맨투맨(기모버전)",
+            "color": "블랙",
+            "size": "XL",
+            "qty": 1
+          },
+          {
+            "name": "TECH SWEAT 크루 그래픽 맨투맨(기모버전)",
+            "color": "멜란지그레이",
+            "size": "XL",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "catalog_status": "matched",
+    "catalog_identity": {
+      "product": "1+1TECHSWEAT크루그래픽맨투맨기모버전",
+      "color": "블랙멜란지그레이",
+      "size": "XL"
+    },
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] TECH SWEAT 크루 그래픽 맨투맨(기모버전)",
+    "catalog_key": "code:S01699",
+    "catalog_name": "TECH SWEAT 크루 그래픽 맨투맨(기모버전) M/GREY_XL",
+    "catalog_keys": [
+      "code:S01699"
+    ],
+    "catalog_product": "TECH SWEAT 크루 그래픽 맨투맨(기모버전) M/GREY",
+    "catalog_size": "XL",
+    "catalog_method": "name_option",
+    "stock_name": "TECH SWEAT 크루 그래픽 맨투맨(기모버전) M/GREY_XL",
+    "stock_barcode": "PC4TMM05MGR00XL",
+    "stock_match_exact": true
   },
   {
     "retailer": "자사몰",
@@ -199909,16 +204695,16 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "name": "[1+1] 퀵드라이 코어 로고 티셔츠 세트 결제액 (구성품 배분 제외)",
     "color": "화이트 화이트",
     "size": "S",
-    "qty": 1,
+    "qty": 0,
     "gross": 84000,
     "payment": 42000,
     "orders": 1,
     "avg_unit": 42000,
-    "source_type": "상품",
-    "match_status": "검토필요",
+    "source_type": "정산조정",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[1+1] 퀵드라이 코어 로고 티셔츠 화이트 화이트 S",
     "received_qty": 0,
@@ -199929,7 +204715,7 @@
     "daily": [
       {
         "date": "2026-12-06",
-        "qty": 1,
+        "qty": 0,
         "gross": 84000,
         "payment": 42000,
         "orders": 1
@@ -199958,7 +204744,141 @@
       "color": "화이트화이트",
       "size": "S"
     },
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "화이트",
+    "size": "S",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "avg_unit": 0,
+    "source_type": "팩분해",
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05WHT000S",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 화이트 S",
+    "received_qty": 0,
+    "stock_qty": 10,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-12-06",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_order": "20261206-0000121",
+    "source_order_item": "20261206-0000121-01",
+    "payment_verified": false,
+    "source_note": "결제일 기준 결제업체전체 상품목록 및 확인된 상품별할인 상세. 선불금0표시를 무료상품으로 간주하지 않음.",
+    "catalog_component_plan": [
+      {
+        "date": "2026-12-06",
+        "components": [
+          {
+            "name": "퀵드라이 코어 로고 티셔츠",
+            "color": "화이트",
+            "size": "S",
+            "qty": 2
+          }
+        ]
+      }
+    ],
+    "catalog_status": "matched",
+    "catalog_identity": {
+      "product": "1+1퀵드라이코어로고티셔츠",
+      "color": "화이트화이트",
+      "size": "S"
+    },
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "catalog_key": "code:SKU0000180243",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 화이트 S",
+    "catalog_keys": [
+      "code:SKU0000180243"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 화이트",
+    "catalog_size": "S",
+    "catalog_method": "name_option",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 화이트 S",
+    "stock_barcode": "PE2TSM05WHT000S",
+    "stock_match_exact": true
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "퀵드라이 코어 로고 티셔츠",
+    "color": "화이트",
+    "size": "S",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "avg_unit": 0,
+    "source_type": "팩분해",
+    "match_status": "검토필요",
+    "match_sku": "PE2TSM05WHT000S",
+    "standard_name": "퀵드라이 코어 로고 티셔츠 화이트 S",
+    "received_qty": 0,
+    "stock_qty": 10,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-12-06",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_order": "20261206-0000121",
+    "source_order_item": "20261206-0000121-01",
+    "payment_verified": false,
+    "source_note": "결제일 기준 결제업체전체 상품목록 및 확인된 상품별할인 상세. 선불금0표시를 무료상품으로 간주하지 않음.",
+    "catalog_component_plan": [
+      {
+        "date": "2026-12-06",
+        "components": [
+          {
+            "name": "퀵드라이 코어 로고 티셔츠",
+            "color": "화이트",
+            "size": "S",
+            "qty": 2
+          }
+        ]
+      }
+    ],
+    "catalog_status": "matched",
+    "catalog_identity": {
+      "product": "1+1퀵드라이코어로고티셔츠",
+      "color": "화이트화이트",
+      "size": "S"
+    },
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] 퀵드라이 코어 로고 티셔츠",
+    "catalog_key": "code:SKU0000180243",
+    "catalog_name": "퀵드라이 코어 로고 티셔츠 화이트 S",
+    "catalog_keys": [
+      "code:SKU0000180243"
+    ],
+    "catalog_product": "퀵드라이 코어 로고 티셔츠 화이트",
+    "catalog_size": "S",
+    "catalog_method": "name_option",
+    "stock_name": "퀵드라이 코어 로고 티셔츠 화이트 S",
+    "stock_barcode": "PE2TSM05WHT000S",
+    "stock_match_exact": true
   },
   {
     "retailer": "자사몰",
@@ -200101,16 +205021,16 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[1+1] QUICKDRY 러닝 롱슬리브",
+    "name": "[1+1] QUICKDRY 러닝 롱슬리브 세트 결제액 (구성품 배분 제외)",
     "color": "블랙 웜그레이",
     "size": "XL",
-    "qty": 1,
+    "qty": 0,
     "gross": 118000,
     "payment": 69000,
     "orders": 1,
     "avg_unit": 69000,
-    "source_type": "상품",
-    "match_status": "검토필요",
+    "source_type": "정산조정",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "[1+1] QUICKDRY 러닝 롱슬리브 블랙 웜그레이 XL",
     "received_qty": 0,
@@ -200121,7 +205041,7 @@
     "daily": [
       {
         "date": "2026-12-06",
-        "qty": 1,
+        "qty": 0,
         "gross": 118000,
         "payment": 69000,
         "orders": 1
@@ -200156,7 +205076,153 @@
       "color": "블랙웜그레이",
       "size": "XL"
     },
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] QUICKDRY 러닝 롱슬리브",
+    "pack_split_note": "대표님 2026-12-09 확정: 세트·팩 구성품 분해(수량만), 결제액은 이 조정행"
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "QUICKDRY 러닝 롱슬리브",
+    "color": "블랙",
+    "size": "XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "avg_unit": 0,
+    "source_type": "팩분해",
+    "match_status": "검토필요",
+    "match_sku": "PD4TLM01BLK00XL",
+    "standard_name": "QUICKDRY 러닝 롱슬리브 블랙 XL",
+    "received_qty": 0,
+    "stock_qty": 46,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-12-06",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_order": "20261206-0000095",
+    "source_order_item": "20261206-0000095-01",
+    "payment_verified": false,
+    "source_note": "결제일 기준 결제업체전체 상품목록 및 확인된 상품별할인 상세. 선불금0표시를 무료상품으로 간주하지 않음.",
+    "catalog_component_plan": [
+      {
+        "date": "2026-12-06",
+        "components": [
+          {
+            "name": "QUICKDRY 러닝 롱슬리브",
+            "color": "블랙",
+            "size": "XL",
+            "qty": 1
+          },
+          {
+            "name": "QUICKDRY 러닝 롱슬리브",
+            "color": "웜그레이",
+            "size": "XL",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "catalog_status": "matched",
+    "catalog_identity": {
+      "product": "1+1QUICKDRY러닝롱슬리브",
+      "color": "블랙웜그레이",
+      "size": "XL"
+    },
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] QUICKDRY 러닝 롱슬리브",
+    "catalog_key": "code:SKU0000008851",
+    "catalog_name": "QUICKDRY 러닝 롱슬리브 블랙 XL",
+    "catalog_keys": [
+      "code:SKU0000008851"
+    ],
+    "catalog_product": "QUICKDRY 러닝 롱슬리브 블랙",
+    "catalog_size": "XL",
+    "catalog_method": "name_option",
+    "stock_name": "QUICKDRY 러닝 롱슬리브 블랙 XL",
+    "stock_barcode": "PD4TLM01BLK00XL",
+    "stock_match_exact": true
+  },
+  {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "QUICKDRY 러닝 롱슬리브",
+    "color": "웜그레이",
+    "size": "XL",
+    "qty": 1,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "avg_unit": 0,
+    "source_type": "팩분해",
+    "match_status": "검토필요",
+    "match_sku": "PD4TLM01WGR00XL",
+    "standard_name": "QUICKDRY 러닝 롱슬리브 웜그레이 XL",
+    "received_qty": 0,
+    "stock_qty": 56,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "daily": [
+      {
+        "date": "2026-12-06",
+        "qty": 1,
+        "payment": 0,
+        "gross": 0,
+        "orders": 0
+      }
+    ],
+    "source_order": "20261206-0000095",
+    "source_order_item": "20261206-0000095-01",
+    "payment_verified": false,
+    "source_note": "결제일 기준 결제업체전체 상품목록 및 확인된 상품별할인 상세. 선불금0표시를 무료상품으로 간주하지 않음.",
+    "catalog_component_plan": [
+      {
+        "date": "2026-12-06",
+        "components": [
+          {
+            "name": "QUICKDRY 러닝 롱슬리브",
+            "color": "블랙",
+            "size": "XL",
+            "qty": 1
+          },
+          {
+            "name": "QUICKDRY 러닝 롱슬리브",
+            "color": "웜그레이",
+            "size": "XL",
+            "qty": 1
+          }
+        ]
+      }
+    ],
+    "catalog_status": "matched",
+    "catalog_identity": {
+      "product": "1+1QUICKDRY러닝롱슬리브",
+      "color": "블랙웜그레이",
+      "size": "XL"
+    },
+    "catalog_reason": "세트·팩 구성 확인",
+    "original_source_name": "[1+1] QUICKDRY 러닝 롱슬리브",
+    "catalog_key": "code:SKU0000008855",
+    "catalog_name": "QUICKDRY 러닝 롱슬리브 웜그레이 XL",
+    "catalog_keys": [
+      "code:SKU0000008855"
+    ],
+    "catalog_product": "QUICKDRY 러닝 롱슬리브 웜그레이",
+    "catalog_size": "XL",
+    "catalog_method": "name_option",
+    "stock_name": "QUICKDRY 러닝 롱슬리브 웜그레이 XL",
+    "stock_barcode": "PD4TLM01WGR00XL",
+    "stock_match_exact": true
   },
   {
     "retailer": "자사몰",

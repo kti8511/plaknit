@@ -5063,8 +5063,11 @@
         "retailer": "자사몰",
         "items": [],
         "payment": 770800,
-        "qty": 31,
-        "orders": 31
+        "qty": 32,
+        "orders": 31,
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
+        ]
       },
       {
         "retailer": "29cm",
@@ -5171,8 +5174,11 @@
         "retailer": "자사몰",
         "items": [],
         "payment": 833080,
-        "qty": 27,
-        "orders": 27
+        "qty": 28,
+        "orders": 27,
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
+        ]
       },
       {
         "retailer": "29cm",
@@ -5634,8 +5640,11 @@
         "retailer": "자사몰",
         "items": [],
         "payment": 237500,
-        "qty": 7,
-        "orders": 15
+        "qty": 8,
+        "orders": 15,
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
+        ]
       },
       {
         "retailer": "29cm",
@@ -5817,8 +5826,11 @@
         "retailer": "자사몰",
         "items": [],
         "payment": 1768000,
-        "qty": 89,
-        "orders": 89
+        "qty": 90,
+        "orders": 89,
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
+        ]
       },
       {
         "retailer": "29cm",
@@ -6176,8 +6188,11 @@
         "retailer": "자사몰",
         "items": [],
         "payment": 937860,
-        "qty": 54,
-        "orders": 61
+        "qty": 55,
+        "orders": 61,
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
+        ]
       },
       {
         "retailer": "무신사",
@@ -7013,8 +7028,11 @@
         "retailer": "자사몰",
         "items": [],
         "payment": 943600,
-        "qty": 45,
-        "orders": 45
+        "qty": 49,
+        "orders": 45,
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +4"
+        ]
       },
       {
         "retailer": "무신사",
@@ -7298,8 +7316,11 @@
         "retailer": "자사몰",
         "items": [],
         "payment": 1118660,
-        "qty": 49,
-        "orders": 51
+        "qty": 50,
+        "orders": 51,
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
+        ]
       },
       {
         "retailer": "29cm",
@@ -7802,8 +7823,11 @@
         "retailer": "자사몰",
         "items": [],
         "payment": 1151680,
-        "qty": 49,
-        "orders": 49
+        "qty": 50,
+        "orders": 49,
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
+        ]
       },
       {
         "retailer": "29cm",
@@ -9078,8 +9102,11 @@
         "retailer": "자사몰",
         "items": [],
         "payment": 158770,
-        "qty": 2,
-        "orders": 11
+        "qty": 3,
+        "orders": 11,
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
+        ]
       },
       {
         "retailer": "무신사",
@@ -9226,8 +9253,11 @@
         "retailer": "자사몰",
         "items": [],
         "payment": 139560,
-        "qty": 1,
-        "orders": 14
+        "qty": 2,
+        "orders": 14,
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
+        ]
       },
       {
         "retailer": "29cm",
@@ -9347,8 +9377,11 @@
         "retailer": "자사몰",
         "items": [],
         "payment": 927100,
-        "qty": 34,
-        "orders": 17
+        "qty": 35,
+        "orders": 17,
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
+        ]
       },
       {
         "retailer": "29cm",
@@ -9546,8 +9579,11 @@
         "retailer": "자사몰",
         "items": [],
         "payment": 348300,
-        "qty": 12,
-        "orders": 7
+        "qty": 13,
+        "orders": 7,
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
+        ]
       },
       {
         "retailer": "29cm",
@@ -10109,8 +10145,11 @@
         "retailer": "자사몰",
         "items": [],
         "payment": 502000,
-        "qty": 14,
-        "orders": 14
+        "qty": 15,
+        "orders": 14,
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
+        ]
       },
       {
         "retailer": "무신사",
@@ -10390,9 +10429,12 @@
       {
         "retailer": "자사몰",
         "payment": 455200,
-        "qty": 19,
+        "qty": 21,
         "orders": 8,
-        "items": []
+        "items": [],
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +2"
+        ]
       },
       {
         "retailer": "무신사",
@@ -11422,8 +11464,11 @@
           }
         ],
         "payment": 938960,
-        "qty": 25,
-        "orders": 13
+        "qty": 26,
+        "orders": 13,
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
+        ]
       },
       {
         "retailer": "29cm",
@@ -11624,8 +11669,11 @@
         "retailer": "자사몰",
         "items": [],
         "payment": 374600,
-        "qty": 12,
-        "orders": 10
+        "qty": 14,
+        "orders": 10,
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +2"
+        ]
       },
       {
         "retailer": "29cm",
@@ -11811,8 +11859,11 @@
         "retailer": "자사몰",
         "items": [],
         "payment": 1018070,
-        "qty": 41,
-        "orders": 19
+        "qty": 40,
+        "orders": 19,
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +-1"
+        ]
       },
       {
         "retailer": "29cm",
@@ -11889,8 +11940,11 @@
         "retailer": "자사몰",
         "items": [],
         "payment": 779200,
-        "qty": 29,
-        "orders": 13
+        "qty": 28,
+        "orders": 13,
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +-1"
+        ]
       },
       {
         "retailer": "29cm",
@@ -12161,8 +12215,11 @@
         "retailer": "자사몰",
         "items": [],
         "payment": 987590,
-        "qty": 29,
-        "orders": 15
+        "qty": 31,
+        "orders": 15,
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +2"
+        ]
       },
       {
         "retailer": "29cm",
@@ -12594,7 +12651,7 @@
       {
         "retailer": "자사몰",
         "payment": 1499741,
-        "qty": 39,
+        "qty": 40,
         "orders": 10,
         "items": [
           {
@@ -12767,6 +12824,9 @@
             "qty": 1,
             "payment": 57314
           }
+        ],
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
         ]
       },
       {
@@ -13422,8 +13482,11 @@
         "retailer": "자사몰",
         "items": [],
         "payment": 573300,
-        "qty": 23,
-        "orders": 12
+        "qty": 24,
+        "orders": 12,
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
+        ]
       },
       {
         "retailer": "29cm",
@@ -14011,8 +14074,11 @@
         "retailer": "자사몰",
         "items": [],
         "payment": 540600,
-        "qty": 20,
-        "orders": 8
+        "qty": 21,
+        "orders": 8,
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
+        ]
       },
       {
         "retailer": "29cm",
@@ -14182,8 +14248,11 @@
         "retailer": "자사몰",
         "items": [],
         "payment": 204900,
-        "qty": 6,
-        "orders": 8
+        "qty": 7,
+        "orders": 8,
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
+        ]
       },
       {
         "retailer": "29cm",
@@ -14484,8 +14553,11 @@
         "retailer": "자사몰",
         "items": [],
         "payment": 654400,
-        "qty": 21,
-        "orders": 12
+        "qty": 22,
+        "orders": 12,
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
+        ]
       },
       {
         "retailer": "29cm",
@@ -14618,8 +14690,11 @@
         "retailer": "자사몰",
         "items": [],
         "payment": 325300,
-        "qty": 17,
-        "orders": 7
+        "qty": 18,
+        "orders": 7,
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
+        ]
       },
       {
         "retailer": "무신사",
@@ -14661,8 +14736,11 @@
         "retailer": "자사몰",
         "items": [],
         "payment": 483200,
-        "qty": 19,
-        "orders": 9
+        "qty": 21,
+        "orders": 9,
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +2"
+        ]
       },
       {
         "retailer": "무신사",
@@ -15791,8 +15869,11 @@
         "retailer": "자사몰",
         "items": [],
         "payment": 543200,
-        "qty": 17,
-        "orders": 9
+        "qty": 18,
+        "orders": 9,
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
+        ]
       },
       {
         "retailer": "29cm",
@@ -17324,10 +17405,13 @@
       },
       {
         "retailer": "자사몰",
-        "qty": 18,
+        "qty": 20,
         "payment": 390600,
         "orders": 7,
-        "items": []
+        "items": [],
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +2"
+        ]
       }
     ]
   },
@@ -19510,7 +19594,7 @@
     "retailers": [
       {
         "retailer": "자사몰",
-        "qty": 0,
+        "qty": -2,
         "gross": -291800,
         "payment": -211540,
         "orders": 3,
@@ -19560,6 +19644,9 @@
             "qty": 0,
             "payment": 15000
           }
+        ],
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +-2"
         ]
       },
       {
@@ -20320,7 +20407,7 @@
     "retailers": [
       {
         "retailer": "자사몰",
-        "qty": 20,
+        "qty": 22,
         "gross": 1213200,
         "payment": 588340,
         "orders": 6,
@@ -20445,6 +20532,9 @@
             "qty": 0,
             "payment": -3000
           }
+        ],
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +2"
         ]
       },
       {
@@ -21923,7 +22013,7 @@
     "retailers": [
       {
         "retailer": "자사몰",
-        "qty": 15,
+        "qty": 17,
         "gross": 1110600,
         "payment": 366550,
         "orders": 6,
@@ -21993,6 +22083,9 @@
             "qty": 0,
             "payment": -17950
           }
+        ],
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +2"
         ]
       },
       {
@@ -22115,7 +22208,7 @@
     "retailers": [
       {
         "retailer": "자사몰",
-        "qty": 13,
+        "qty": 14,
         "gross": 716600,
         "payment": 235730,
         "orders": 6,
@@ -22185,6 +22278,9 @@
             "qty": 0,
             "payment": -20970
           }
+        ],
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
         ]
       },
       {
@@ -22702,7 +22798,7 @@
     "retailers": [
       {
         "retailer": "자사몰",
-        "qty": 4,
+        "qty": 6,
         "gross": 607000,
         "payment": 209600,
         "orders": 3,
@@ -22722,6 +22818,9 @@
             "qty": 1,
             "payment": 59900
           }
+        ],
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +2"
         ]
       },
       {
@@ -22982,7 +23081,7 @@
     "retailers": [
       {
         "retailer": "자사몰",
-        "qty": 3,
+        "qty": 4,
         "gross": 318000,
         "payment": 198500,
         "orders": 3,
@@ -23002,6 +23101,9 @@
             "qty": 1,
             "payment": 44500
           }
+        ],
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
         ]
       },
       {
@@ -23247,7 +23349,7 @@
     "retailers": [
       {
         "retailer": "자사몰",
-        "qty": -5,
+        "qty": -7,
         "gross": -279600,
         "payment": -99600,
         "orders": 1,
@@ -23292,6 +23394,9 @@
             "qty": 0,
             "payment": 5000
           }
+        ],
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +-2"
         ]
       },
       {
@@ -23381,7 +23486,7 @@
     "retailers": [
       {
         "retailer": "자사몰",
-        "qty": 9,
+        "qty": 10,
         "gross": 713800,
         "payment": 323100,
         "orders": 5,
@@ -23436,6 +23541,9 @@
             "qty": 0,
             "payment": -5000
           }
+        ],
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
         ]
       },
       {
@@ -23950,7 +24058,7 @@
     "retailers": [
       {
         "retailer": "자사몰",
-        "qty": 19,
+        "qty": 22,
         "gross": 1482000,
         "payment": 648900,
         "orders": 9,
@@ -24060,6 +24168,9 @@
             "qty": 0,
             "payment": -19400
           }
+        ],
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +3"
         ]
       },
       {
@@ -24155,7 +24266,7 @@
     "retailers": [
       {
         "retailer": "자사몰",
-        "qty": 9,
+        "qty": 10,
         "gross": 780000,
         "payment": 456800,
         "orders": 6,
@@ -24215,6 +24326,9 @@
             "qty": 0,
             "payment": -10000
           }
+        ],
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
         ]
       },
       {
@@ -24337,7 +24451,7 @@
     "retailers": [
       {
         "retailer": "자사몰",
-        "qty": 6,
+        "qty": 7,
         "gross": 525000,
         "payment": 287300,
         "orders": 5,
@@ -24422,6 +24536,9 @@
             "qty": 0,
             "payment": -3000
           }
+        ],
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
         ]
       },
       {
@@ -24575,7 +24692,10 @@
             "payment": 9000
           }
         ],
-        "qty": 4
+        "qty": 5,
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
+        ]
       },
       {
         "retailer": "무신사",
@@ -24888,7 +25008,10 @@
             "payment": -20800
           }
         ],
-        "qty": 12
+        "qty": 13,
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
+        ]
       },
       {
         "retailer": "무신사",
@@ -25236,7 +25359,7 @@
     "retailers": [
       {
         "retailer": "자사몰",
-        "qty": 4,
+        "qty": 5,
         "gross": 288800,
         "payment": 93860,
         "orders": 4,
@@ -25296,6 +25419,9 @@
             "qty": 0,
             "payment": 6000
           }
+        ],
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
         ]
       },
       {
@@ -25429,7 +25555,7 @@
     "retailers": [
       {
         "retailer": "자사몰",
-        "qty": 18,
+        "qty": 19,
         "gross": 1245600,
         "payment": 542590,
         "orders": 7,
@@ -25519,6 +25645,9 @@
             "qty": 0,
             "payment": -70210
           }
+        ],
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
         ]
       },
       {
@@ -26002,8 +26131,11 @@
           "refund": 6000,
           "net": 483700
         },
-        "qty": 10,
-        "sold_qty": 10
+        "qty": 11,
+        "sold_qty": 10,
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
+        ]
       },
       {
         "retailer": "롯데온",
@@ -26191,8 +26323,11 @@
           "refund": 0,
           "net": 668460
         },
-        "qty": 12,
-        "sold_qty": 12
+        "qty": 13,
+        "sold_qty": 12,
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
+        ]
       },
       {
         "retailer": "롯데온",
@@ -26407,8 +26542,11 @@
           "refund": 0,
           "net": 562210
         },
-        "qty": 10,
-        "sold_qty": 10
+        "qty": 12,
+        "sold_qty": 10,
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +2"
+        ]
       },
       {
         "retailer": "롯데온",
@@ -26905,7 +27043,10 @@
           "refund": 0,
           "net": 159700
         },
-        "qty": 4
+        "qty": 5,
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
+        ]
       },
       {
         "retailer": "러너블",
@@ -28330,7 +28471,7 @@
       {
         "retailer": "자사몰",
         "payment": 1487110,
-        "qty": 26,
+        "qty": 27,
         "gross": 2191200,
         "orders": 16,
         "items": [
@@ -28484,7 +28625,10 @@
         "items_verified": true,
         "qty_verified": true,
         "orders_verified": true,
-        "options_verified": true
+        "options_verified": true,
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
+        ]
       },
       {
         "retailer": "무신사",
@@ -28776,7 +28920,7 @@
     "retailers": [
       {
         "retailer": "자사몰",
-        "qty": 4,
+        "qty": 5,
         "gross": 510600,
         "payment": 311500,
         "orders": 8,
@@ -28994,7 +29138,10 @@
             "source_order": "20261120-0000015"
           }
         ],
-        "source": "통계 > 매출분석 > 일별 매출, 적립금·예치금·네이버포인트 포함 체크"
+        "source": "통계 > 매출분석 > 일별 매출, 적립금·예치금·네이버포인트 포함 체크",
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
+        ]
       },
       {
         "retailer": "무신사",
@@ -30017,7 +30164,7 @@
       {
         "retailer": "자사몰",
         "payment": 688800,
-        "qty": 19,
+        "qty": 20,
         "gross": 1318000,
         "orders": 9,
         "qty_verified": true,
@@ -30280,6 +30427,9 @@
             "source_order": null,
             "source_order_item": null
           }
+        ],
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
         ]
       },
       {
@@ -31613,7 +31763,7 @@
       {
         "retailer": "자사몰",
         "payment": 715500,
-        "qty": 15,
+        "qty": 16,
         "gross": 1285400,
         "orders": 9,
         "qty_verified": true,
@@ -31869,7 +32019,10 @@
         "refund_items_verified": true,
         "verified_refund_qty": 1,
         "pending_refund_amount": 0,
-        "qty_basis": "paid16_minus_completed_refund1"
+        "qty_basis": "paid16_minus_completed_refund1",
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
+        ]
       },
       {
         "retailer": "무신사",
@@ -32106,7 +32259,7 @@
       {
         "retailer": "자사몰",
         "payment": 605760,
-        "qty": 12,
+        "qty": 13,
         "gross": 1054000,
         "orders": 7,
         "qty_verified": true,
@@ -32284,6 +32437,9 @@
             "source_order_item": null,
             "option_quantities": null
           }
+        ],
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +1"
         ]
       },
       {
@@ -32438,7 +32594,7 @@
       {
         "retailer": "자사몰",
         "payment": 931800,
-        "qty": 17,
+        "qty": 19,
         "gross": 1455400,
         "orders": 14,
         "qty_verified": true,
@@ -32676,6 +32832,9 @@
             "source_order_item": null,
             "option_quantities": null
           }
+        ],
+        "qty_basis_notes": [
+          "2026-12-09 세트·팩 구성품 환산 +2"
         ]
       },
       {
