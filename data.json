@@ -208585,5 +208585,38 @@
     "stock_name": "ESSENTIAL HEAT 기모 러닝팬츠 XL",
     "stock_barcode": "PD4PLM01BLK00XL",
     "stock_match_exact": true
+  },
+  {
+    "retailer": "기타",
+    "mall_no": "",
+    "name": "100 ROAD 3월 단체주문 (후드티 207장)",
+    "color": "",
+    "size": "",
+    "qty": 0,
+    "gross": 0,
+    "payment": 7866000,
+    "orders": 1,
+    "avg_unit": 0,
+    "source_type": "단체주문",
+    "match_status": "미매칭",
+    "match_sku": "",
+    "standard_name": "100 ROAD 3월 단체주문 (후드티 207장)",
+    "received_qty": 0,
+    "stock_qty": 0,
+    "note": "사용자 확정 매출(2026-12-09). 전자세금계산서 2026-03-19 (공급가 7,150,909 + VAT 715,091 = 7,866,000), 후드티 207장. 수량과 재고 집계 제외.",
+    "stock_barcode": "",
+    "stock_name": "",
+    "stock_match_exact": false,
+    "catalog_status": "unresolved",
+    "catalog_reason": "원본 사이즈 미기재",
+    "daily": [
+      {
+        "date": "2026-03-19",
+        "qty": 0,
+        "gross": 0,
+        "payment": 7866000,
+        "orders": 1
+      }
+    ]
   }
 ]
