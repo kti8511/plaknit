@@ -34018,5 +34018,410 @@
       "환불·취소 완료건(자사몰·29CM·기타)은 agy 브라우저 미연결로 미조회. 진행중 건은 원칙대로 미차감."
     ],
     "not_completed_refunds_excluded": []
+  },
+  {
+    "date": "2026-12-09",
+    "status": "sales_updated",
+    "retailers": [
+      {
+        "retailer": "자사몰",
+        "payment": 774900,
+        "qty": 14,
+        "gross": 1134000,
+        "orders": 7,
+        "paid_qty": 13,
+        "items": [
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "S",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 87200,
+            "orders": 1,
+            "source_order": "20261209-0000072"
+          },
+          {
+            "name": "[4차 리오더] ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 79000,
+            "payment": 69000,
+            "orders": 0,
+            "source_order": "20261209-0000072"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 87200,
+            "orders": 0,
+            "source_order": "20261209-0000072"
+          },
+          {
+            "name": "[SET] ESSENTIAL HEAT 올인원 러닝탑 + 기모 러닝 팬츠 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 141000,
+            "orders": 1,
+            "source_order": "20261209-0000065"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261209-0000065"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261209-0000065"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 87200,
+            "orders": 1,
+            "source_order": "20261209-0000054"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝 하프집",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 75000,
+            "payment": 48700,
+            "orders": 1,
+            "source_order": "20261209-0000049"
+          },
+          {
+            "name": "[4차 리오더] ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 79000,
+            "payment": 69000,
+            "orders": 0,
+            "source_order": "20261209-0000049"
+          },
+          {
+            "name": "[3차 리오더] ESSENTIAL HEAT 기모 러닝 후드",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 79000,
+            "payment": 63200,
+            "orders": 1,
+            "source_order": "20261209-0000033"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "S",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 87200,
+            "orders": 1,
+            "source_order": "20261209-0000024"
+          },
+          {
+            "name": "ICE LITE 초냉감 오버핏 티셔츠",
+            "color": "블랙",
+            "size": "XL",
+            "qty": 1,
+            "gross": 45000,
+            "payment": 13500,
+            "orders": 1,
+            "source_order": "20261209-0000018"
+          },
+          {
+            "name": "ICE LITE 초냉감 세미오버핏 티셔츠",
+            "color": "블랙",
+            "size": "3XL",
+            "qty": 1,
+            "gross": 45000,
+            "payment": 19900,
+            "orders": 0,
+            "source_order": "20261209-0000018"
+          },
+          {
+            "name": "퀵드라이 B.B.B 티셔츠 차콜",
+            "color": "",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 59000,
+            "payment": 15900,
+            "orders": 0,
+            "source_order": "20261209-0000018"
+          },
+          {
+            "name": "퀵드라이 5MILE 티셔츠 블랙",
+            "color": "",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 49000,
+            "payment": 15900,
+            "orders": 0,
+            "source_order": "20261209-0000018"
+          },
+          {
+            "name": "주문 쿠폰 (상품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 0,
+            "payment": -30000,
+            "orders": 0,
+            "source_order": null
+          }
+        ],
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "qty_basis": "원본 13개(세트 1) 구성품 환산 14개",
+        "source": "통계 > 매출분석 > 일별 매출(결제합계 774,900, 환불합계 69,000, 순매출 705,900) 및 결제일 전체 주문 조회·주문 상세 품목할인. 상세는 상품할인 후·주문쿠폰 차감 전, 주문쿠폰 30,000원 별도 조정.",
+        "refund_review_status": "agy 환불·취소 완료건 조회 보류(Antigravity 앱 꺼짐, agy 한도). 완료 환불 미차감, 확인 후 완료일 기준 반영. 통계 환불합계 69,000원은 품목 미확인으로 미차감."
+      },
+      {
+        "retailer": "무신사",
+        "payment": 107220,
+        "qty": 3,
+        "gross": 0,
+        "orders": 3,
+        "items": [
+          {
+            "name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)",
+            "color": "딥차콜",
+            "size": "L",
+            "qty": 1,
+            "gross": 0,
+            "payment": 39900,
+            "orders": 1,
+            "source_order": "202612092152210001"
+          },
+          {
+            "name": "ICE LITE 카고 조거",
+            "color": "카키",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 38310,
+            "orders": 1,
+            "source_order": "202612091823190004"
+          },
+          {
+            "name": "ICE LITE 오버핏 맨투맨",
+            "color": "차콜",
+            "size": "XXL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 29010,
+            "orders": 1,
+            "source_order": "202612091553520002"
+          }
+        ],
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "gross_verified": false,
+        "source": "상품별 매출통계 과세 열(합계 107,220) 및 같은 세션 주문내역(스타일넘버로 주문 연결). 음수 반품 없음.",
+        "refund_review_status": "통계 음수 반품 없음"
+      },
+      {
+        "retailer": "29cm",
+        "payment": 145022,
+        "qty": 3,
+        "gross": 170600,
+        "orders": 3,
+        "items": [
+          {
+            "name": "[헤비쮸리] TECH SWEAT 피그먼트 빈티지 조거팬츠 (베이직)",
+            "color": "빈티지차콜",
+            "size": "L",
+            "qty": 1,
+            "gross": 50800,
+            "payment": 43182,
+            "orders": 1,
+            "source_order": "ORD20261209-3782958"
+          },
+          {
+            "name": "퀵드라이 투인원 러닝쇼츠 브라운",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 59900,
+            "payment": 50920,
+            "orders": 1,
+            "source_order": "ORD20261209-3593356"
+          },
+          {
+            "name": "퀵드라이 투인원 러닝쇼츠 브라운",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 59900,
+            "payment": 50920,
+            "orders": 1,
+            "source_order": "ORD20261209-3573707"
+          }
+        ],
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "주문/배송 > 전체 주문 조회",
+        "refund_review_status": "agy 환불·취소 완료건 조회 보류(Antigravity 앱 꺼짐, agy 한도). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "ABC마트",
+        "payment": 79800,
+        "qty": 2,
+        "gross": 138000,
+        "orders": 1,
+        "items": [
+          {
+            "name": "ICE LITE 시그니처 조거",
+            "color": "블랙",
+            "size": "L",
+            "qty": 1,
+            "gross": 69000,
+            "payment": 39900,
+            "orders": 1,
+            "source_order": "2026120942664"
+          },
+          {
+            "name": "ICE LITE 시그니처 조거",
+            "color": "차콜",
+            "size": "L",
+            "qty": 1,
+            "gross": 69000,
+            "payment": 39900,
+            "orders": 0,
+            "source_order": "2026120942664"
+          }
+        ],
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "주문관리 > 업체 주문배송관리",
+        "refund_review_status": "agy 환불·취소 완료건 조회 보류(Antigravity 앱 꺼짐, agy 한도). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "4XR",
+        "payment": 32900,
+        "qty": 1,
+        "gross": 32900,
+        "orders": 1,
+        "items": [
+          {
+            "name": "퀵드라이 9 탱크",
+            "color": "블랙",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 32900,
+            "payment": 32900,
+            "orders": 1,
+            "source_order": "20261209-1780065"
+          }
+        ],
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "주문서 리스트(검색된 주문 총 결제금액 32,900원)",
+        "refund_review_status": "agy 환불·취소 완료건 조회 보류(Antigravity 앱 꺼짐, agy 한도). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "글로리어스워커",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "공급사 주문 조회 0건",
+        "refund_review_status": "agy 환불·취소 완료건 조회 보류(Antigravity 앱 꺼짐, agy 한도). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "애슬러",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "주문 관리 0건",
+        "refund_review_status": "agy 환불·취소 완료건 조회 보류(Antigravity 앱 꺼짐, agy 한도). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "롯데온",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "주문/배송관리 > 통합주문조회 0건",
+        "refund_review_status": "agy 환불·취소 완료건 조회 보류(Antigravity 앱 꺼짐, agy 한도). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "러너블",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "전체 주문 조회 0건",
+        "refund_review_status": "agy 환불·취소 완료건 조회 보류(Antigravity 앱 꺼짐, agy 한도). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      }
+    ],
+    "excluded_retailers": [],
+    "pending_details": [],
+    "refund_review_status": "agy_unavailable_pending",
+    "notes": [
+      "Codex 앱 자동화 재취합(2026-12-10 09:48 KST 최종), 상세는 같은 대화 브라우저 조회 원문에서 팀장 대조. 9채널 결제금액 1,139,842원.",
+      "검사: agy 한도(2026-12-10)로 codex가 검사 - 독립 검사 못 함.",
+      "[SET] 올인원 러닝탑 + 기모 러닝 팬츠는 원문 옵션(상의 XL / 하의 XL) 구성품 분해, 결제액은 세트 조정행.",
+      "자사몰 통계 환불합계 69,000원(품목 미확인)과 환불·취소 완료건은 agy 미조회로 미차감. 진행중 건은 원칙대로 미차감."
+    ],
+    "not_completed_refunds_excluded": []
   }
 ]
