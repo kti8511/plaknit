@@ -18,24 +18,6 @@
     ]
   },
   {
-    "date": "2026-03-31",
-    "retailers": [
-      {
-        "retailer": "기타",
-        "qty": 0,
-        "payment": 9000000,
-        "orders": 1,
-        "items": [
-          {
-            "name": "대명인터내셔널 3월 납품",
-            "qty": 0,
-            "payment": 9000000
-          }
-        ]
-      }
-    ]
-  },
-  {
     "date": "2026-04-01",
     "retailers": [
       {
@@ -759,6 +741,19 @@
             "name": "퀵드라이 투인원 러닝쇼츠_브라운-XL",
             "qty": 1,
             "payment": 89000
+          }
+        ]
+      },
+      {
+        "retailer": "기타",
+        "qty": 0,
+        "payment": 9000000,
+        "orders": 1,
+        "items": [
+          {
+            "name": "KSPO 4월 단체주문 (대명 넥타이 납품)",
+            "qty": 0,
+            "payment": 9000000
           }
         ]
       }
