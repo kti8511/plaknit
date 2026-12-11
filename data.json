@@ -163137,7 +163137,7 @@
     "source_type": "단체주문",
     "daily": [
       {
-        "date": "2026-09-21",
+        "date": "2026-10-13",
         "qty": 0,
         "gross": 0,
         "payment": 6000000,
@@ -163149,7 +163149,7 @@
     "standard_name": "KSPO 9월 단체주문",
     "received_qty": 0,
     "stock_qty": 0,
-    "note": "사용자 확정 매출. 상품 수량 및 정가 미제공; 수량과 재고 집계 제외.",
+    "note": "사용자 확정 매출. 2026-10-13 국민체육진흥공단 입금 6,000,000(장부 9/30 공급가 5,454,546). 2026-12-11 입금일 기준으로 9/21에서 이동. 수량과 재고 집계 제외.",
     "stock_barcode": "",
     "stock_name": "",
     "stock_match_exact": false,
@@ -210853,5 +210853,137 @@
     "stock_name": "퀵드라이 벤틸레이션 러닝탑 브라운 L",
     "stock_barcode": "PE1TMM01BRN000L",
     "stock_match_exact": true
+  },
+  {
+    "retailer": "기타",
+    "mall_no": "",
+    "name": "홍춘 유니폼 단체주문",
+    "color": "",
+    "size": "",
+    "qty": 0,
+    "gross": 0,
+    "payment": 964800,
+    "orders": 1,
+    "avg_unit": 0,
+    "source_type": "단체주문",
+    "daily": [
+      {
+        "date": "2026-06-01",
+        "qty": 0,
+        "gross": 0,
+        "payment": 964800,
+        "orders": 1
+      }
+    ],
+    "match_status": "미매칭",
+    "match_sku": "",
+    "standard_name": "홍춘 유니폼 단체주문",
+    "received_qty": 0,
+    "stock_qty": 0,
+    "note": "사용자 확정 매출(2026-12-11 대표님 지시). 2026-06-01 입금 964,800. 장부 5/31 제로브랜딩 홍춘유니폼 공급가 877,091. 수량과 재고 집계 제외.",
+    "stock_barcode": "",
+    "stock_name": "",
+    "stock_match_exact": false,
+    "catalog_status": "unresolved",
+    "catalog_reason": "원본 사이즈 미기재"
+  },
+  {
+    "retailer": "기타",
+    "mall_no": "",
+    "name": "부산근대5종연맹 크루삭스 60족",
+    "color": "",
+    "size": "",
+    "qty": 0,
+    "gross": 0,
+    "payment": 250000,
+    "orders": 1,
+    "avg_unit": 0,
+    "source_type": "단체주문",
+    "daily": [
+      {
+        "date": "2026-09-07",
+        "qty": 0,
+        "gross": 0,
+        "payment": 250000,
+        "orders": 1
+      }
+    ],
+    "match_status": "미매칭",
+    "match_sku": "",
+    "standard_name": "부산근대5종연맹 크루삭스 60족",
+    "received_qty": 0,
+    "stock_qty": 0,
+    "note": "사용자 확정 매출(2026-12-11 대표님 지시). 2026-09-07 입금 250,000. 장부 9/2 공급가 227,273. 수량과 재고 집계 제외.",
+    "stock_barcode": "",
+    "stock_name": "",
+    "stock_match_exact": false,
+    "catalog_status": "unresolved",
+    "catalog_reason": "원본 사이즈 미기재"
+  },
+  {
+    "retailer": "기타",
+    "mall_no": "",
+    "name": "에이블리 2월 판매",
+    "color": "",
+    "size": "",
+    "qty": 0,
+    "gross": 0,
+    "payment": 61360,
+    "orders": 1,
+    "avg_unit": 0,
+    "source_type": "단체주문",
+    "daily": [
+      {
+        "date": "2026-02-28",
+        "qty": 0,
+        "gross": 0,
+        "payment": 61360,
+        "orders": 1
+      }
+    ],
+    "match_status": "미매칭",
+    "match_sku": "",
+    "standard_name": "에이블리 2월 판매",
+    "received_qty": 0,
+    "stock_qty": 0,
+    "note": "사용자 확정 매출(2026-12-11 대표님 지시). 장부 2/28 에이블리 매출 공급가 55,782 ×1.1. 정산 입금 2/25 63,108. 수량과 재고 집계 제외.",
+    "stock_barcode": "",
+    "stock_name": "",
+    "stock_match_exact": false,
+    "catalog_status": "unresolved",
+    "catalog_reason": "원본 사이즈 미기재"
+  },
+  {
+    "retailer": "기타",
+    "mall_no": "",
+    "name": "에이블리 4월 판매",
+    "color": "",
+    "size": "",
+    "qty": 0,
+    "gross": 0,
+    "payment": 36727,
+    "orders": 1,
+    "avg_unit": 0,
+    "source_type": "단체주문",
+    "daily": [
+      {
+        "date": "2026-04-30",
+        "qty": 0,
+        "gross": 0,
+        "payment": 36727,
+        "orders": 1
+      }
+    ],
+    "match_status": "미매칭",
+    "match_sku": "",
+    "standard_name": "에이블리 4월 판매",
+    "received_qty": 0,
+    "stock_qty": 0,
+    "note": "사용자 확정 매출(2026-12-11 대표님 지시). 장부 4/30 에이블리 매출 공급가 33,388 ×1.1. 정산 입금 4/27 30,093. 수량과 재고 집계 제외.",
+    "stock_barcode": "",
+    "stock_name": "",
+    "stock_match_exact": false,
+    "catalog_status": "unresolved",
+    "catalog_reason": "원본 사이즈 미기재"
   }
 ]

@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-02-28",
+    "retailers": [
+      {
+        "retailer": "기타",
+        "qty": 0,
+        "payment": 61360,
+        "orders": 1,
+        "items": [
+          {
+            "name": "에이블리 2월 판매",
+            "qty": 0,
+            "payment": 61360
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-03-19",
     "retailers": [
       {
@@ -1276,6 +1294,19 @@
         "payment": 86400,
         "qty": 2,
         "orders": 2
+      },
+      {
+        "retailer": "기타",
+        "qty": 0,
+        "payment": 36727,
+        "orders": 1,
+        "items": [
+          {
+            "name": "에이블리 4월 판매",
+            "qty": 0,
+            "payment": 36727
+          }
+        ]
       }
     ]
   },
@@ -4312,6 +4343,19 @@
         "payment": 60280,
         "qty": 1,
         "orders": 1
+      },
+      {
+        "retailer": "기타",
+        "qty": 0,
+        "payment": 964800,
+        "orders": 1,
+        "items": [
+          {
+            "name": "홍춘 유니폼 단체주문",
+            "qty": 0,
+            "payment": 964800
+          }
+        ]
       }
     ]
   },
@@ -16495,6 +16539,19 @@
             "payment": 59000
           }
         ]
+      },
+      {
+        "retailer": "기타",
+        "qty": 0,
+        "payment": 250000,
+        "orders": 1,
+        "items": [
+          {
+            "name": "부산근대5종연맹 크루삭스 60족",
+            "qty": 0,
+            "payment": 250000
+          }
+        ]
       }
     ]
   },
@@ -17551,14 +17608,9 @@
       {
         "retailer": "기타",
         "qty": 0,
-        "payment": 6262800,
-        "orders": 2,
+        "payment": 262800,
+        "orders": 1,
         "items": [
-          {
-            "name": "KSPO 9월 단체주문",
-            "qty": 0,
-            "payment": 6000000
-          },
           {
             "name": "아테네 9월 단체주문",
             "qty": 0,
@@ -19617,6 +19669,19 @@
         "payment": 0,
         "orders": 0,
         "items": []
+      },
+      {
+        "retailer": "기타",
+        "qty": 0,
+        "payment": 6000000,
+        "orders": 1,
+        "items": [
+          {
+            "name": "KSPO 9월 단체주문",
+            "qty": 0,
+            "payment": 6000000
+          }
+        ]
       }
     ]
   },
