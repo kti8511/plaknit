@@ -210985,5 +210985,45 @@
     "stock_match_exact": false,
     "catalog_status": "unresolved",
     "catalog_reason": "원본 사이즈 미기재"
+  },
+  {
+    "retailer": "기타",
+    "mall_no": "",
+    "name": "온당골 단체주문 입금 차액",
+    "color": "",
+    "size": "",
+    "qty": 0,
+    "gross": 0,
+    "payment": 2187425,
+    "orders": 2,
+    "avg_unit": 0,
+    "source_type": "단체주문",
+    "daily": [
+      {
+        "date": "2026-07-08",
+        "qty": 0,
+        "gross": 0,
+        "payment": 1557944,
+        "orders": 1
+      },
+      {
+        "date": "2026-08-04",
+        "qty": 0,
+        "gross": 0,
+        "payment": 629481,
+        "orders": 1
+      }
+    ],
+    "match_status": "미매칭",
+    "match_sku": "",
+    "standard_name": "온당골 단체주문 입금 차액",
+    "received_qty": 0,
+    "stock_qty": 0,
+    "note": "사용자 확정 매출(2026-12-11 대표님 지시). 온당골주식회사 입금 7/8 2,506,000·8/4 2,959,000 합 5,465,000에서 기존 대시보드 온당골분(7월 948,056·8월 2,329,519)을 뺀 차액. 수량과 재고 집계 제외.",
+    "stock_barcode": "",
+    "stock_name": "",
+    "stock_match_exact": false,
+    "catalog_status": "unresolved",
+    "catalog_reason": "원본 사이즈 미기재"
   }
 ]

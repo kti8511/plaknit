@@ -8416,6 +8416,19 @@
         "payment": 87100,
         "qty": 4,
         "orders": 4
+      },
+      {
+        "retailer": "기타",
+        "qty": 0,
+        "payment": 1557944,
+        "orders": 1,
+        "items": [
+          {
+            "name": "온당골 단체주문 입금 차액",
+            "qty": 0,
+            "payment": 1557944
+          }
+        ]
       }
     ]
   },
@@ -12122,6 +12135,19 @@
             "name": "퀵드라이 백레터링 세미오버핏 반팔티_블랙-L",
             "qty": 1,
             "payment": 19900
+          }
+        ]
+      },
+      {
+        "retailer": "기타",
+        "qty": 0,
+        "payment": 629481,
+        "orders": 1,
+        "items": [
+          {
+            "name": "온당골 단체주문 입금 차액",
+            "qty": 0,
+            "payment": 629481
           }
         ]
       }
