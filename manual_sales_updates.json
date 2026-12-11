@@ -34423,5 +34423,408 @@
       "자사몰 통계 환불합계 69,000원(품목 미확인)과 환불·취소 완료건은 agy 미조회로 미차감. 진행중 건은 원칙대로 미차감."
     ],
     "not_completed_refunds_excluded": []
+  },
+  {
+    "date": "2026-12-10",
+    "status": "sales_updated",
+    "retailers": [
+      {
+        "retailer": "자사몰",
+        "payment": 720610,
+        "qty": 12,
+        "gross": 1085200,
+        "orders": 8,
+        "paid_qty": 11,
+        "items": [
+          {
+            "name": "[SET] ESSENTIAL HEAT 올인원 러닝탑 + 기모 러닝 팬츠 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 141000,
+            "orders": 1,
+            "source_order": "20261210-0000087"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261210-0000087"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261210-0000087"
+          },
+          {
+            "name": "ICE LITE 벌크업 맨투맨",
+            "color": "블랙",
+            "size": "XL",
+            "qty": 1,
+            "gross": 72800,
+            "payment": 19900,
+            "orders": 1,
+            "source_order": "20261210-0000076"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 87200,
+            "orders": 1,
+            "source_order": "20261210-0000062"
+          },
+          {
+            "name": "ICE LITE 벌룬 조거",
+            "color": "차콜",
+            "size": "M",
+            "qty": 1,
+            "gross": 65600,
+            "payment": 25900,
+            "orders": 1,
+            "source_order": "20261210-0000052"
+          },
+          {
+            "name": "ICE LITE 세미오버핏 맨투맨",
+            "color": "차콜",
+            "size": "L",
+            "qty": 1,
+            "gross": 59800,
+            "payment": 11900,
+            "orders": 0,
+            "source_order": "20261210-0000052"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 87200,
+            "orders": 1,
+            "source_order": "20261210-0000049"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "S",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 87200,
+            "orders": 1,
+            "source_order": "20261210-0000038"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "S",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 87200,
+            "orders": 1,
+            "source_order": "20261210-0000021"
+          },
+          {
+            "name": "[3차 리오더] ESSENTIAL HEAT 기모 러닝 후드",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 79000,
+            "payment": 63200,
+            "orders": 0,
+            "source_order": "20261210-0000021"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝 하프집",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 75000,
+            "payment": 48700,
+            "orders": 0,
+            "source_order": "20261210-0000021"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "S",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 87200,
+            "orders": 1,
+            "source_order": "20261210-0000013"
+          },
+          {
+            "name": "주문 쿠폰 (상품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 0,
+            "payment": -31990,
+            "orders": 0,
+            "source_order": null
+          },
+          {
+            "name": "일별 매출 배송비",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 0,
+            "payment": 6000,
+            "orders": 0,
+            "source_order": null
+          }
+        ],
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "qty_basis": "원본 11개(세트 1) 구성품 환산 12개",
+        "source": "통계 > 매출분석 > 일별 매출(주문 8, 품목 11, 상품구매 1,085,200, 배송비 6,000, 할인 338,600, 쿠폰 31,990, 결제합계 720,610, 환불합계 0, 순매출 720,610) 및 결제일 품목주문별·주문 상세 품목할인. 상세는 품목할인 후·주문쿠폰 차감 전, 쿠폰·배송비 별도 조정.",
+        "refund_review_status": "환불·취소 완료건 미조회(12/11 10:00 기준 agy 결과 파일 없음). 완료 환불 미차감, 확인 후 완료일 기준 반영. 일별 매출 환불합계 0원."
+      },
+      {
+        "retailer": "무신사",
+        "payment": 230460,
+        "qty": 7,
+        "gross": 0,
+        "orders": 6,
+        "items": [
+          {
+            "name": "ICE LITE 데일리 쇼츠",
+            "color": "블랙",
+            "size": "L",
+            "qty": 1,
+            "gross": 0,
+            "payment": 31920,
+            "orders": 1,
+            "source_order": "202612102139430005"
+          },
+          {
+            "name": "ICE LITE 세미오버핏 맨투맨",
+            "color": "",
+            "size": "차콜 XL 1개 / 블랙 XL 1개",
+            "qty": 2,
+            "gross": 0,
+            "payment": 57250,
+            "orders": 1,
+            "source_order": "202612101556150003",
+            "option_quantities": [
+              {
+                "color": "차콜",
+                "size": "XL",
+                "qty": 1
+              },
+              {
+                "color": "블랙",
+                "size": "XL",
+                "qty": 1
+              }
+            ]
+          },
+          {
+            "name": "ICE LITE 베이직 팬츠",
+            "color": "블랙",
+            "size": "M",
+            "qty": 1,
+            "gross": 0,
+            "payment": 35110,
+            "orders": 1,
+            "source_order": "202612101356210002"
+          },
+          {
+            "name": "퀵드라이 셔링 티셔츠 블랙",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 0,
+            "payment": 31920,
+            "orders": 1,
+            "source_order": "202612101333400001"
+          },
+          {
+            "name": "[헤비쮸리] TECH SWEAT 세미오버핏 맨투맨",
+            "color": "멜란지그레이",
+            "size": "L",
+            "qty": 1,
+            "gross": 0,
+            "payment": 35550,
+            "orders": 1,
+            "source_order": "202612101248260001"
+          },
+          {
+            "name": "[헤비쮸리] TECH SWEAT 피그먼트 빈티지 조거팬츠 (베이직)",
+            "color": "빈티지차콜",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 38710,
+            "orders": 1,
+            "source_order": "202612101201040004"
+          }
+        ],
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "gross_verified": false,
+        "source": "상품별 매출통계 과세 열(합계 230,460, 결제금액 열 224,010) 및 같은 세션 주문내역(스타일넘버로 주문 연결). 음수 반품 없음.",
+        "refund_review_status": "통계 음수 반품 없음"
+      },
+      {
+        "retailer": "29cm",
+        "payment": 132860,
+        "qty": 3,
+        "gross": 156300,
+        "orders": 2,
+        "items": [
+          {
+            "name": "ICE LITE 세미오버핏 맨투맨",
+            "color": "차콜",
+            "size": "XL",
+            "qty": 1,
+            "gross": 29900,
+            "payment": 25420,
+            "orders": 1,
+            "source_order": "ORD20261210-4683205"
+          },
+          {
+            "name": "퀵드라이 벤틸레이션 러닝탑 브라운",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 63200,
+            "payment": 53720,
+            "orders": 1,
+            "source_order": "ORD20261210-4523425"
+          },
+          {
+            "name": "퀵드라이 벤틸레이션 러닝탑 브라운",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 63200,
+            "payment": 53720,
+            "orders": 0,
+            "source_order": null
+          }
+        ],
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "주문/배송 > 전체 주문 조회(주문일 2026-12-10, 실판매액)",
+        "refund_review_status": "환불·취소 완료건 미조회(12/11 10:00 기준 agy 결과 파일 없음). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "ABC마트",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "주문관리 > 업체 주문배송관리 0건",
+        "refund_review_status": "환불·취소 완료건 미조회(12/11 10:00 기준 agy 결과 파일 없음). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "4XR",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "주문통합 리스트 0건",
+        "refund_review_status": "환불·취소 완료건 미조회(12/11 10:00 기준 agy 결과 파일 없음). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "글로리어스워커",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "영업관리 > 전체 주문 조회 0건",
+        "refund_review_status": "환불·취소 완료건 미조회(12/11 10:00 기준 agy 결과 파일 없음). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "애슬러",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "주문 관리 0건",
+        "refund_review_status": "환불·취소 완료건 미조회(12/11 10:00 기준 agy 결과 파일 없음). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "롯데온",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "주문/배송관리 > 통합주문조회 0건",
+        "refund_review_status": "환불·취소 완료건 미조회(12/11 10:00 기준 agy 결과 파일 없음). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "러너블",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "전체 주문 조회 0건",
+        "refund_review_status": "환불·취소 완료건 미조회(12/11 10:00 기준 agy 결과 파일 없음). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      }
+    ],
+    "excluded_retailers": [],
+    "pending_details": [],
+    "refund_review_status": "agy_unavailable_pending",
+    "notes": [
+      "Codex 앱 대화 019e4330 취합(2026-12-11 08:39 KST, 대표님 직접 지시), 팀장이 같은 대화 브라우저 조회 원문과 1원 단위 대조. 9채널 결제금액 1,083,930원.",
+      "검사: 팀장(Claude) 직접(2026-12-10 대표님 지시).",
+      "[SET] 올인원 러닝탑 + 기모 러닝 팬츠는 원문 옵션(상의 XL / 하의 L) 구성품 분해, 결제액은 세트 조정행.",
+      "환불·취소 완료건은 미조회로 미차감. 자사몰 일별 매출 환불합계 0원, 무신사 음수 반품 없음."
+    ],
+    "not_completed_refunds_excluded": []
   }
 ]
