@@ -35251,28 +35251,88 @@
         "item_payments_verified": true,
         "source": "전체 주문 조회 0건(2026-12-11~13 전체 검색)",
         "refund_review_status": "환불·취소 완료건 미조회(12/14 09:38 Antigravity 앱 꺼짐, agy 결과 없음). 완료 환불 미차감, 확인 후 완료일 기준 반영."
-      }
-    ],
-    "excluded_retailers": [
-      "글로리어스워커",
-      "ABC마트"
-    ],
-    "pending_details": [
+      },
       {
         "retailer": "글로리어스워커",
-        "reason": "공급사 화면 판매가·실결제금액 비공개(****). 주문·옵션은 확보, 금액은 정산 자료 대기. 0원 처리하지 않음."
+        "payment": 198500,
+        "qty": 3,
+        "gross": 297000,
+        "orders": 2,
+        "paid_qty": 2,
+        "items": [
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 76300,
+            "orders": 1,
+            "source_order": "20261211-0000258"
+          },
+          {
+            "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 122200,
+            "orders": 1,
+            "source_order": "20261211-0000242"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261211-0000242"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261211-0000242"
+          }
+        ],
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "qty_basis": "원본 2개(세트 1) 구성품 환산 3개",
+        "source": "영업관리 > 전체 주문 조회 > 주문 상품 상세(주문·옵션). 금액은 공급사 화면 비공개(****)로 대표님 2026-12-14 제공 판매가(Top 76,300 / Top SET 122,200) 적용.",
+        "refund_review_status": "환불·취소 완료건 미조회. 완료 환불 미차감."
       },
       {
         "retailer": "ABC마트",
-        "reason": "업체 주문배송관리 기간 입력 실패로 대상일 미조회. 0원 처리하지 않음."
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "대표님 2026-12-14 지시: 매출 없음(0건). Codex 기간 조회는 실패했었음.",
+        "refund_review_status": "매출 없음"
       }
     ],
+    "excluded_retailers": [],
+    "pending_details": [],
     "refund_review_status": "agy_unavailable_pending",
     "notes": [
-      "Codex 앱 대화 019e4330 자동화 취합(2026-12-14 09:00 KST, 3일 일괄), 팀장이 같은 대화 브라우저 조회 원문과 1원 단위 대조. 반영 7채널 결제금액 641,160원.",
+      "Codex 앱 대화 019e4330 자동화 취합(2026-12-14 09:00 KST, 3일 일괄), 팀장이 같은 대화 브라우저 조회 원문과 1원 단위 대조.",
       "검사: 팀장(Claude) 직접(2026-12-10 대표님 지시).",
-      "보류: 글로리어스워커(금액 비공개), ABC마트(기간 조회 실패). 합계에서 제외.",
-      "환불·취소 완료건 미조회로 미차감."
+      "환불·취소 완료건 미조회로 미차감.",
+      "2026-12-14 보완: 글로리어스워커 2주문 198,500원(대표님 제공 판매가 적용, 세트 1개 구성품 분해), ABC마트 매출 없음(대표님 지시). 9채널 반영."
     ],
     "not_completed_refunds_excluded": []
   },
@@ -35626,28 +35686,478 @@
         "item_payments_verified": true,
         "source": "전체 주문 조회 0건(2026-12-11~13 전체 검색)",
         "refund_review_status": "환불·취소 완료건 미조회(12/14 09:38 Antigravity 앱 꺼짐, agy 결과 없음). 완료 환불 미차감, 확인 후 완료일 기준 반영."
-      }
-    ],
-    "excluded_retailers": [
-      "글로리어스워커",
-      "ABC마트"
-    ],
-    "pending_details": [
+      },
       {
         "retailer": "글로리어스워커",
-        "reason": "공급사 화면 판매가·실결제금액 비공개(****). 주문·옵션은 확보, 금액은 정산 자료 대기. 0원 처리하지 않음."
+        "payment": 2000500,
+        "qty": 31,
+        "gross": 3019000,
+        "orders": 19,
+        "paid_qty": 19,
+        "items": [
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 76300,
+            "orders": 1,
+            "source_order": "20261212-0000483"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "S",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 76300,
+            "orders": 1,
+            "source_order": "20261212-0000457"
+          },
+          {
+            "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 122200,
+            "orders": 1,
+            "source_order": "20261212-0000435"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261212-0000435"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261212-0000435"
+          },
+          {
+            "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 122200,
+            "orders": 1,
+            "source_order": "20261212-0000426"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "S",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261212-0000426"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261212-0000426"
+          },
+          {
+            "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 122200,
+            "orders": 1,
+            "source_order": "20261212-0000418"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261212-0000418"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261212-0000418"
+          },
+          {
+            "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 122200,
+            "orders": 1,
+            "source_order": "20261212-0000407"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261212-0000407"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261212-0000407"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 76300,
+            "orders": 1,
+            "source_order": "20261212-0000395"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 76300,
+            "orders": 1,
+            "source_order": "20261212-0000385"
+          },
+          {
+            "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 122200,
+            "orders": 1,
+            "source_order": "20261212-0000377"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261212-0000377"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261212-0000377"
+          },
+          {
+            "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 122200,
+            "orders": 1,
+            "source_order": "20261212-0000366"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261212-0000366"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261212-0000366"
+          },
+          {
+            "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 122200,
+            "orders": 1,
+            "source_order": "20261212-0000351"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261212-0000351"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261212-0000351"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 76300,
+            "orders": 1,
+            "source_order": "20261212-0000341"
+          },
+          {
+            "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 122200,
+            "orders": 1,
+            "source_order": "20261212-0000336"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261212-0000336"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261212-0000336"
+          },
+          {
+            "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 122200,
+            "orders": 1,
+            "source_order": "20261212-0000322"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "S",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261212-0000322"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261212-0000322"
+          },
+          {
+            "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 122200,
+            "orders": 1,
+            "source_order": "20261212-0000319"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261212-0000319"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261212-0000319"
+          },
+          {
+            "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 122200,
+            "orders": 1,
+            "source_order": "20261212-0000290"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261212-0000290"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261212-0000290"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 76300,
+            "orders": 1,
+            "source_order": "20261212-0000283"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 76300,
+            "orders": 1,
+            "source_order": "20261212-0000267"
+          },
+          {
+            "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 122200,
+            "orders": 1,
+            "source_order": "20261212-0000253"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261212-0000253"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261212-0000253"
+          }
+        ],
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "qty_basis": "원본 19개(세트 12) 구성품 환산 31개",
+        "source": "영업관리 > 전체 주문 조회 > 주문 상품 상세(주문·옵션). 금액은 공급사 화면 비공개(****)로 대표님 2026-12-14 제공 판매가(Top 76,300 / Top SET 122,200) 적용.",
+        "refund_review_status": "환불·취소 완료건 미조회. 완료 환불 미차감."
       },
       {
         "retailer": "ABC마트",
-        "reason": "업체 주문배송관리 기간 입력 실패로 대상일 미조회. 0원 처리하지 않음."
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "대표님 2026-12-14 지시: 매출 없음(0건). Codex 기간 조회는 실패했었음.",
+        "refund_review_status": "매출 없음"
       }
     ],
+    "excluded_retailers": [],
+    "pending_details": [],
     "refund_review_status": "agy_unavailable_pending",
     "notes": [
-      "Codex 앱 대화 019e4330 자동화 취합(2026-12-14 09:00 KST, 3일 일괄), 팀장이 같은 대화 브라우저 조회 원문과 1원 단위 대조. 반영 7채널 결제금액 1,011,810원.",
+      "Codex 앱 대화 019e4330 자동화 취합(2026-12-14 09:00 KST, 3일 일괄), 팀장이 같은 대화 브라우저 조회 원문과 1원 단위 대조.",
       "검사: 팀장(Claude) 직접(2026-12-10 대표님 지시).",
-      "보류: 글로리어스워커(금액 비공개), ABC마트(기간 조회 실패). 합계에서 제외.",
-      "환불·취소 완료건 미조회로 미차감."
+      "환불·취소 완료건 미조회로 미차감.",
+      "2026-12-14 보완: 글로리어스워커 19주문 2,000,500원(대표님 제공 판매가 적용, 세트 12개 구성품 분해), ABC마트 매출 없음(대표님 지시). 9채널 반영."
     ],
     "not_completed_refunds_excluded": []
   },
@@ -36213,28 +36723,518 @@
         "item_payments_verified": true,
         "source": "전체 주문 조회 0건(2026-12-11~13 전체 검색)",
         "refund_review_status": "환불·취소 완료건 미조회(12/14 09:38 Antigravity 앱 꺼짐, agy 결과 없음). 완료 환불 미차감, 확인 후 완료일 기준 반영."
-      }
-    ],
-    "excluded_retailers": [
-      "글로리어스워커",
-      "ABC마트"
-    ],
-    "pending_details": [
+      },
       {
         "retailer": "글로리어스워커",
-        "reason": "공급사 화면 판매가·실결제금액 비공개(****). 주문·옵션은 확보, 금액은 정산 자료 대기. 0원 처리하지 않음."
+        "payment": 2199000,
+        "qty": 34,
+        "gross": 3316000,
+        "orders": 20,
+        "paid_qty": 21,
+        "items": [
+          {
+            "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 122200,
+            "orders": 1,
+            "source_order": "20261213-0000504"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "S",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261213-0000504"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261213-0000504"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 76300,
+            "orders": 1,
+            "source_order": "20261213-0000459"
+          },
+          {
+            "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 122200,
+            "orders": 1,
+            "source_order": "20261213-0000372"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261213-0000372"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261213-0000372"
+          },
+          {
+            "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 122200,
+            "orders": 1,
+            "source_order": "20261213-0000365"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261213-0000365"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261213-0000365"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 76300,
+            "orders": 1,
+            "source_order": "20261213-0000347"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 76300,
+            "orders": 1,
+            "source_order": "20261213-0000321"
+          },
+          {
+            "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 122200,
+            "orders": 1,
+            "source_order": "20261213-0000287"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261213-0000287"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261213-0000287"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 76300,
+            "orders": 1,
+            "source_order": "20261213-0000277"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 76300,
+            "orders": 0,
+            "source_order": "20261213-0000277"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 76300,
+            "orders": 1,
+            "source_order": "20261213-0000255"
+          },
+          {
+            "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 122200,
+            "orders": 1,
+            "source_order": "20261213-0000247"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261213-0000247"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261213-0000247"
+          },
+          {
+            "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 122200,
+            "orders": 1,
+            "source_order": "20261213-0000232"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261213-0000232"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261213-0000232"
+          },
+          {
+            "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 122200,
+            "orders": 1,
+            "source_order": "20261213-0000227"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261213-0000227"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261213-0000227"
+          },
+          {
+            "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 122200,
+            "orders": 1,
+            "source_order": "20261213-0000202"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "S",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261213-0000202"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261213-0000202"
+          },
+          {
+            "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 122200,
+            "orders": 1,
+            "source_order": "20261213-0000175"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261213-0000175"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261213-0000175"
+          },
+          {
+            "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 122200,
+            "orders": 1,
+            "source_order": "20261213-0000167"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261213-0000167"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261213-0000167"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 76300,
+            "orders": 1,
+            "source_order": "20261213-0000142"
+          },
+          {
+            "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 122200,
+            "orders": 1,
+            "source_order": "20261213-0000126"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "S",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261213-0000126"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261213-0000126"
+          },
+          {
+            "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 122200,
+            "orders": 1,
+            "source_order": "20261213-0000113"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261213-0000113"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261213-0000113"
+          },
+          {
+            "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 122200,
+            "orders": 1,
+            "source_order": "20261213-0000098"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261213-0000098"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261213-0000098"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 76300,
+            "orders": 1,
+            "source_order": "20261213-0000061"
+          }
+        ],
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "qty_basis": "원본 21개(세트 13) 구성품 환산 34개",
+        "source": "영업관리 > 전체 주문 조회 > 주문 상품 상세(주문·옵션). 금액은 공급사 화면 비공개(****)로 대표님 2026-12-14 제공 판매가(Top 76,300 / Top SET 122,200) 적용.",
+        "refund_review_status": "환불·취소 완료건 미조회. 완료 환불 미차감."
       },
       {
         "retailer": "ABC마트",
-        "reason": "업체 주문배송관리 기간 입력 실패로 대상일 미조회. 0원 처리하지 않음."
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "대표님 2026-12-14 지시: 매출 없음(0건). Codex 기간 조회는 실패했었음.",
+        "refund_review_status": "매출 없음"
       }
     ],
+    "excluded_retailers": [],
+    "pending_details": [],
     "refund_review_status": "agy_unavailable_pending",
     "notes": [
-      "Codex 앱 대화 019e4330 자동화 취합(2026-12-14 09:00 KST, 3일 일괄), 팀장이 같은 대화 브라우저 조회 원문과 1원 단위 대조. 반영 7채널 결제금액 1,482,940원.",
+      "Codex 앱 대화 019e4330 자동화 취합(2026-12-14 09:00 KST, 3일 일괄), 팀장이 같은 대화 브라우저 조회 원문과 1원 단위 대조.",
       "검사: 팀장(Claude) 직접(2026-12-10 대표님 지시).",
-      "보류: 글로리어스워커(금액 비공개), ABC마트(기간 조회 실패). 합계에서 제외.",
-      "환불·취소 완료건 미조회로 미차감."
+      "환불·취소 완료건 미조회로 미차감.",
+      "2026-12-14 보완: 글로리어스워커 20주문 2,199,000원(대표님 제공 판매가 적용, 세트 13개 구성품 분해), ABC마트 매출 없음(대표님 지시). 9채널 반영."
     ],
     "not_completed_refunds_excluded": []
   }
