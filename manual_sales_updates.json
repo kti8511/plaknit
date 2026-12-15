@@ -37237,5 +37237,240 @@
       "2026-12-14 보완: 글로리어스워커 20주문 2,199,000원(대표님 제공 판매가 적용, 세트 13개 구성품 분해), ABC마트 매출 없음(대표님 지시). 9채널 반영."
     ],
     "not_completed_refunds_excluded": []
+  },
+  {
+    "date": "2026-12-14",
+    "status": "sales_updated",
+    "retailers": [
+      {
+        "retailer": "무신사",
+        "payment": 162100,
+        "qty": 5,
+        "gross": 0,
+        "orders": 5,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "상품별 매출통계 과세 열(합계 5개 162,100) 및 같은 세션 주문내역(스타일넘버로 주문 연결). 맨투맨 2개는 통계 1행 합계 59,960이라 옵션별 배분 없이 한 행(option_quantities).",
+        "refund_review_status": "통계 음수 반품 없음",
+        "gross_verified": false,
+        "items": [
+          {
+            "name": "TECH SWEAT 릴렉스드 반바지",
+            "color": "블랙",
+            "size": "L",
+            "qty": 1,
+            "gross": 0,
+            "payment": 29900,
+            "orders": 1,
+            "source_order": "202612142308450002"
+          },
+          {
+            "name": "ICE LITE 세미오버핏 맨투맨",
+            "color": "",
+            "size": "차콜 L 1개 / 블랙 XL 1개",
+            "qty": 2,
+            "gross": 0,
+            "payment": 59960,
+            "orders": 2,
+            "source_order": "202612141853010002, 202612141535570004",
+            "option_quantities": [
+              {
+                "color": "차콜",
+                "size": "L",
+                "qty": 1
+              },
+              {
+                "color": "블랙",
+                "size": "XL",
+                "qty": 1
+              }
+            ]
+          },
+          {
+            "name": "[헤비쮸리] TECH SWEAT 피그먼트 빈티지 조거팬츠 (베이직)",
+            "color": "빈티지차콜",
+            "size": "L",
+            "qty": 1,
+            "gross": 0,
+            "payment": 38710,
+            "orders": 1,
+            "source_order": "202612141703470004"
+          },
+          {
+            "name": "ICE LITE 카고 조거",
+            "color": "블랙",
+            "size": "XXL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 33530,
+            "orders": 1,
+            "source_order": "202612140140130001"
+          }
+        ]
+      },
+      {
+        "retailer": "29cm",
+        "payment": 220513,
+        "qty": 7,
+        "gross": 259420,
+        "orders": 6,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "주문/배송 > 전체 주문 조회(주문일 2026-12-14, 실판매액). 주문번호 미표시 1행은 임의 연결하지 않음.",
+        "refund_review_status": "환불·취소 완료건 미조회(12/15 09:38 Antigravity 앱 꺼짐, agy 결과 없음). 완료 환불 미차감, 확인 후 완료일 기준 반영.",
+        "items": [
+          {
+            "name": "퀵드라이 셔링 티셔츠 화이트",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 43000,
+            "payment": 36550,
+            "orders": 1,
+            "source_order": "ORD20261214-6966463"
+          },
+          {
+            "name": "퀵드라이 세미 오버핏 티셔츠",
+            "color": "화이트",
+            "size": "XL",
+            "qty": 1,
+            "gross": 25520,
+            "payment": 21693,
+            "orders": 1,
+            "source_order": "ORD20261214-6963197"
+          },
+          {
+            "name": "TECH SWEAT 우먼즈 피그먼트 스웻쇼츠 레드",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 49000,
+            "payment": 41650,
+            "orders": 1,
+            "source_order": "ORD20261214-6932544"
+          },
+          {
+            "name": "TECH SWEAT 우먼즈 피그먼트 스웻쇼츠 네이비",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 49000,
+            "payment": 41650,
+            "orders": 1,
+            "source_order": "ORD20261214-6931165"
+          },
+          {
+            "name": "퀵드라이 셔링 티셔츠 세이지",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 43000,
+            "payment": 36550,
+            "orders": 1,
+            "source_order": "ORD20261214-6714732"
+          },
+          {
+            "name": "퀵드라이 셔링 티셔츠 화이트",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 43000,
+            "payment": 36550,
+            "orders": 0,
+            "source_order": ""
+          },
+          {
+            "name": "스포츠 쿠션업 49 크루삭스",
+            "color": "화이트",
+            "size": "F",
+            "qty": 1,
+            "gross": 6900,
+            "payment": 5870,
+            "orders": 1,
+            "source_order": "ORD20261214-6604571"
+          }
+        ]
+      },
+      {
+        "retailer": "4XR",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "주문관리 > 주문통합 리스트 0건(2026-12-14 검색)",
+        "refund_review_status": "환불·취소 완료건 미조회(12/15 09:38 Antigravity 앱 꺼짐, agy 결과 없음). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "애슬러",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "주문 관리 0건(2026-12-15 Codex 자동화 앞선 조회 결과)",
+        "refund_review_status": "환불·취소 완료건 미조회(12/15 09:38 Antigravity 앱 꺼짐, agy 결과 없음). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "ABC마트",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "배송관리 > 업체주문배송관리 0건(2026-12-14 검색)",
+        "refund_review_status": "환불·취소 완료건 미조회(12/15 09:38 Antigravity 앱 꺼짐, agy 결과 없음). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      }
+    ],
+    "excluded_retailers": [
+      "자사몰",
+      "글로리어스워커",
+      "롯데온",
+      "러너블"
+    ],
+    "pending_details": [
+      {
+        "retailer": "자사몰",
+        "reason": "통계(주문 7, 품목 8, 상품구매 911,000, 결제합계 651,300, 환불합계 99,900, 순매출 551,400)와 품목 상세 불일치: 20261214-0000055 주문의 1번 품목(퀵드라이 코어 로고 티셔츠 블랙, 옵션·금액) 미취합. 통계 환불 99,900원 원 주문 미확인. 재취합 후 반영."
+      },
+      {
+        "retailer": "글로리어스워커",
+        "reason": "전체 주문 조회 22행 확보, 금액 비공개(****)·옵션·실판매수량 미확정. 0원 처리하지 않음."
+      },
+      {
+        "retailer": "롯데온",
+        "reason": "로그인 후 주문조회 이동 실패로 미조회. 0원 처리하지 않음."
+      },
+      {
+        "retailer": "러너블",
+        "reason": "로그인 후 조회 본문 미표시로 미조회. 0원 처리하지 않음."
+      }
+    ],
+    "refund_review_status": "agy_unavailable_pending",
+    "notes": [
+      "Codex 앱 대화 019e4330 자동화 취합(2026-12-15 09:00 KST, 대표님 09:03 재진행 지시), 팀장이 같은 대화 브라우저 조회 원문과 1원 단위 대조.",
+      "검사: 팀장(Claude) 직접(2026-12-10 대표님 지시).",
+      "환불·취소 완료건 미조회로 미차감.",
+      "반영 5채널(무신사·29CM·4XR·애슬러·ABC마트), 보류 4채널(자사몰·글로리어스워커·롯데온·러너블)."
+    ],
+    "not_completed_refunds_excluded": []
   }
 ]
