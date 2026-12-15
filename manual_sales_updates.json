@@ -37243,6 +37243,162 @@
     "status": "sales_updated",
     "retailers": [
       {
+        "retailer": "자사몰",
+        "payment": 651300,
+        "qty": 10,
+        "gross": 911000,
+        "orders": 7,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "통계 > 매출분석 > 일별 매출 및 주문 상세 품목할인. 상세는 품목할인 후·주문쿠폰 차감 전, 쿠폰·배송비 별도 조정.(주문 7, 품목 8, 상품구매 911,000, 배송비 15,000, 할인 261,700, 쿠폰 13,000, 결제합계 651,300, 환불합계 99,900, 순매출 551,400)",
+        "refund_review_status": "통계 환불합계 99,900원 원 주문 미확인으로 미차감(결제합계 반영). 20261214-0000055-01 티셔츠 블랙 2XL은 12/15 취소완료(C20261215-0003691) → 완료일 기준 차감 예정. 그 밖의 환불·취소 완료건 미조회(Antigravity 앱 꺼짐).",
+        "items": [
+          {
+            "name": "[SET] ESSENTIAL HEAT 올인원 러닝탑 + 기모 러닝 팬츠 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 141000,
+            "orders": 1,
+            "source_order": "20261214-0000015"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261214-0000015"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261214-0000015"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 87200,
+            "orders": 1,
+            "source_order": "20261214-0000021"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 87200,
+            "orders": 1,
+            "source_order": "20261214-0000041"
+          },
+          {
+            "name": "TECH SWEAT 피그먼트 후드집업 차콜",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 129000,
+            "payment": 69900,
+            "orders": 1,
+            "source_order": "20261214-0000055"
+          },
+          {
+            "name": "퀵드라이 코어 로고 티셔츠",
+            "color": "블랙",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 42000,
+            "payment": 29400,
+            "orders": 0,
+            "source_order": "20261214-0000055"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 87200,
+            "orders": 1,
+            "source_order": "20261214-0000067"
+          },
+          {
+            "name": "[1+1] ESSENTIAL HEAT 기모 러닝 하프집 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 150000,
+            "payment": 97500,
+            "orders": 1,
+            "source_order": "20261214-0000103"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝 하프집",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261214-0000103"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝 하프집",
+            "color": "",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261214-0000103"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝 하프집",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 75000,
+            "payment": 49900,
+            "orders": 1,
+            "source_order": "20261214-0000111"
+          },
+          {
+            "name": "주문 쿠폰 (상품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 0,
+            "payment": -13000,
+            "orders": 0,
+            "source_order": null
+          },
+          {
+            "name": "일별 매출 배송비",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 0,
+            "payment": 15000,
+            "orders": 0,
+            "source_order": null
+          }
+        ]
+      },
+      {
         "retailer": "무신사",
         "payment": 162100,
         "qty": 5,
@@ -37441,16 +37597,11 @@
       }
     ],
     "excluded_retailers": [
-      "자사몰",
       "글로리어스워커",
       "롯데온",
       "러너블"
     ],
     "pending_details": [
-      {
-        "retailer": "자사몰",
-        "reason": "통계(주문 7, 품목 8, 상품구매 911,000, 결제합계 651,300, 환불합계 99,900, 순매출 551,400)와 품목 상세 불일치: 20261214-0000055 주문의 1번 품목(퀵드라이 코어 로고 티셔츠 블랙, 옵션·금액) 미취합. 통계 환불 99,900원 원 주문 미확인. 재취합 후 반영."
-      },
       {
         "retailer": "글로리어스워커",
         "reason": "전체 주문 조회 22행 확보, 금액 비공개(****)·옵션·실판매수량 미확정. 0원 처리하지 않음."
@@ -37469,7 +37620,8 @@
       "Codex 앱 대화 019e4330 자동화 취합(2026-12-15 09:00 KST, 대표님 09:03 재진행 지시), 팀장이 같은 대화 브라우저 조회 원문과 1원 단위 대조.",
       "검사: 팀장(Claude) 직접(2026-12-10 대표님 지시).",
       "환불·취소 완료건 미조회로 미차감.",
-      "반영 5채널(무신사·29CM·4XR·애슬러·ABC마트), 보류 4채널(자사몰·글로리어스워커·롯데온·러너블)."
+      "반영 6채널(자사몰·무신사·29CM·4XR·애슬러·ABC마트), 보류 3채널(글로리어스워커·롯데온·러너블).",
+      "2026-12-15 10시대 보완: 자사몰 반영(20261214-0000055-01 품목은 같은 대화 10:36 주문 상세 원문으로 확인). 통계 환불 99,900원은 원 주문 미확인으로 미차감."
     ],
     "not_completed_refunds_excluded": []
   }
