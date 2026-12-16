@@ -37638,10 +37638,11 @@
     "status": "sales_updated",
     "excluded_retailers": [],
     "pending_details": [],
-    "refund_review_status": "agy_unavailable_pending",
+    "refund_review_status": "owner_confirmed_no_other_completed_refunds",
     "notes": [
       "Codex 앱 대화 019e4330 취합(2026-12-16 09:08 KST 대표님 진행 지시, 09:26 답), 팀장이 같은 대화 브라우저 조회 원문과 1원 단위 대조.",
-      "검사: 팀장(Claude) 직접(2026-12-10 대표님 지시)."
+      "검사: 팀장(Claude) 직접(2026-12-10 대표님 지시).",
+      "대표님 2026-12-16 확인: 자사몰 29,400원 외 환불·취소 완료건 없음."
     ],
     "not_completed_refunds_excluded": [],
     "retailers": [
@@ -37657,7 +37658,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "통계 > 매출분석 > 일별 매출 및 결제일 전체 주문·주문 상세 품목할인. 상세는 품목할인 후·주문쿠폰 차감 전, 쿠폰·배송비 별도 조정.(주문 7, 품목 7, 상품구매 743,600, 배송비 9,000, 할인 236,300, 쿠폰 10,000, 결제합계 506,300, 환불합계 29,400, 순매출 476,900)",
-        "refund_review_status": "통계 환불합계 29,400원 = 원 주문 20261214-0000055-01(퀵드라이 코어 로고 티셔츠 블랙 2XL) 취소완료 C20261215-0003691, 상품 행으로 차감 완료. 그 밖의 완료건은 미조회.",
+        "refund_review_status": "통계 환불합계 29,400원 = 원 주문 20261214-0000055-01(퀵드라이 코어 로고 티셔츠 블랙 2XL) 취소완료 C20261215-0003691, 상품 행으로 차감 완료. 그 밖의 완료건 없음(대표님 2026-12-16 확인).",
         "items": [
           {
             "name": "ESSENTIAL HEAT 올인원 러닝탑",
@@ -37890,7 +37891,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "주문/배송 > 전체 주문 조회 0건(주문일 2026-12-15)",
-        "refund_review_status": "환불·취소 완료건 미조회(12/16 09:37 Antigravity 앱 꺼짐, agy 결과 없음). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+        "refund_review_status": "환불·취소 완료건 없음(대표님 2026-12-16 확인)"
       },
       {
         "retailer": "4XR",
@@ -37904,7 +37905,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "주문관리 > 주문통합 리스트 0건(2026-12-15 검색)",
-        "refund_review_status": "환불·취소 완료건 미조회(12/16 09:37 Antigravity 앱 꺼짐, agy 결과 없음). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+        "refund_review_status": "환불·취소 완료건 없음(대표님 2026-12-16 확인)"
       },
       {
         "retailer": "애슬러",
@@ -37918,7 +37919,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "주문 관리 0건(2026-12-15 검색)",
-        "refund_review_status": "환불·취소 완료건 미조회(12/16 09:37 Antigravity 앱 꺼짐, agy 결과 없음). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+        "refund_review_status": "환불·취소 완료건 없음(대표님 2026-12-16 확인)"
       },
       {
         "retailer": "ABC마트",
@@ -37932,7 +37933,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "배송관리 > 업체주문배송관리 0건(2026-12-15 검색)",
-        "refund_review_status": "환불·취소 완료건 미조회(12/16 09:37 Antigravity 앱 꺼짐, agy 결과 없음). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+        "refund_review_status": "환불·취소 완료건 없음(대표님 2026-12-16 확인)"
       },
       {
         "retailer": "롯데온",
@@ -37946,7 +37947,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "주문/배송관리 > 통합주문조회 0건(주문접수일 2026-12-14~16 검색)",
-        "refund_review_status": "환불·취소 완료건 미조회(12/16 09:37 Antigravity 앱 꺼짐, agy 결과 없음). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+        "refund_review_status": "환불·취소 완료건 없음(대표님 2026-12-16 확인)"
       },
       {
         "retailer": "러너블",
@@ -37960,7 +37961,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "전체주문 조회 0건(2026-12-15 검색)",
-        "refund_review_status": "환불·취소 완료건 미조회(12/16 09:37 Antigravity 앱 꺼짐, agy 결과 없음). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+        "refund_review_status": "환불·취소 완료건 없음(대표님 2026-12-16 확인)"
       },
       {
         "retailer": "글로리어스워커",
@@ -37974,7 +37975,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "영업관리 > 전체 주문 조회 > 주문 상품 상세(주문·옵션, 18주문). 금액은 공급사 화면 비공개(****)로 대표님 제공 판매가(2026-12-14 이미지: Top 76,300 / Top SET 122,200 / Hoodie SET 102,700, 2026-12-16 확정: 롱슬리브 웜그레이 39,900) 적용. 실결제액 검증은 아님.",
-        "refund_review_status": "환불·취소 완료건 미조회(12/16 09:37 Antigravity 앱 꺼짐, agy 결과 없음). 완료 환불 미차감, 확인 후 완료일 기준 반영.",
+        "refund_review_status": "환불·취소 완료건 없음(대표님 2026-12-16 확인)",
         "paid_qty": 19,
         "qty_basis": "원본 19개(세트 9) 구성품 환산 28개",
         "items": [
