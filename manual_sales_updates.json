@@ -37619,7 +37619,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "영업관리 > 전체 주문 조회(쇼핑몰 전체·런업 포함, 22건) > 주문 상품 상세. 금액은 공급사 화면 비공개(****)로 대표님 제공 판매가(2026-12-14 이미지: Top 76,300 / Top SET 122,200 / Running Pants 55,300) 적용. 실결제액 검증은 아님.",
-        "refund_review_status": "환불·취소 완료건 미조회(Antigravity 앱 꺼짐, agy 결과 없음). 완료 환불 미차감, 확인 후 완료일 기준 반영.",
+        "refund_review_status": "환불·취소 완료건 없음(대표님 2026-12-16 확인)",
         "paid_qty": 22,
         "qty_basis": "원본 22개(세트 9) 구성품 환산 31개",
         "items": [
@@ -38024,17 +38024,24 @@
             "source_order": "20261214-0000012"
           }
         ]
-      }
-    ],
-    "excluded_retailers": [
-      "러너블"
-    ],
-    "pending_details": [
+      },
       {
         "retailer": "러너블",
-        "reason": "로그인 후 조회 본문 미표시로 미조회. 0원 처리하지 않음."
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "매출 없음(대표님 2026-12-16 확인, 몰 조회 결과 아님)",
+        "refund_review_status": "환불·취소 완료건 없음(대표님 2026-12-16 확인)"
       }
     ],
+    "excluded_retailers": [],
+    "pending_details": [],
     "refund_review_status": "agy_unavailable_pending",
     "notes": [
       "Codex 앱 대화 019e4330 자동화 취합(2026-12-15 09:00 KST, 대표님 09:03 재진행 지시), 팀장이 같은 대화 브라우저 조회 원문과 1원 단위 대조.",
@@ -38043,7 +38050,8 @@
       "반영 6채널(자사몰·무신사·29CM·4XR·애슬러·ABC마트), 보류 3채널(글로리어스워커·롯데온·러너블).",
       "2026-12-15 10시대 보완: 자사몰 반영(20261214-0000055-01 품목은 같은 대화 10:36 주문 상세 원문으로 확인). 통계 환불 99,900원은 원 주문 미확인으로 미차감.",
       "2026-12-16 보완: 롯데온 0건 확인, 무신사 맨투맨 2개 금액을 개당 29,980원으로 나눔(합계 불변).",
-      "2026-12-16 보완: 글로리어스워커 22주문 2,070,700원 반영(대표님 배포 지시). 쇼핑몰 전체 조건으로 재조회해 런업 주문 포함."
+      "2026-12-16 보완: 글로리어스워커 22주문 2,070,700원 반영(대표님 배포 지시). 쇼핑몰 전체 조건으로 재조회해 런업 주문 포함.",
+      "대표님 2026-12-16 확인: 러너블 12/14 매출 없음, 러너블·글로리어스워커 환불 없음."
     ],
     "not_completed_refunds_excluded": []
   },
