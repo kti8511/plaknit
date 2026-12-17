@@ -223847,6 +223847,52 @@
     ]
   },
   {
+    "retailer": "자사몰",
+    "mall_no": "",
+    "name": "ESSENTIAL HEAT 올인원 러닝탑",
+    "color": "",
+    "size": "S",
+    "qty": -1,
+    "gross": 0,
+    "payment": -87200,
+    "orders": 0,
+    "avg_unit": 87200,
+    "source_type": "상품",
+    "match_status": "검토필요",
+    "match_sku": "PE4OAM01BLK000S",
+    "standard_name": "ESSENTIAL HEAT 올인원 러닝탑  S",
+    "received_qty": 0,
+    "stock_qty": 103,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "payment_verified": true,
+    "gross_verified": true,
+    "source_order": "20261216-0000041",
+    "source_note": "취소완료(완료일 2026-12-16, 대표님 2026-12-17 확인), 원 주문 20261216-0000041-01. 상품구매 109,000 - 상품별할인 21,800 = 87,200. 12/16 일별 매출 통계 환불합계 87,200원과 일치하여 완료일 매출에서 상품 행으로 차감(이중 차감 아님).",
+    "daily": [
+      {
+        "date": "2026-12-16",
+        "qty": -1,
+        "gross": 0,
+        "payment": -87200,
+        "orders": 0
+      }
+    ],
+    "catalog_status": "matched",
+    "catalog_key": "code:SKU0000200343",
+    "catalog_name": "ESSENTIAL HEAT 올인원 러닝탑 S",
+    "catalog_keys": [
+      "code:SKU0000200343"
+    ],
+    "catalog_product": "ESSENTIAL HEAT 올인원 러닝탑",
+    "catalog_size": "S",
+    "catalog_method": "name_option",
+    "stock_name": "ESSENTIAL HEAT 올인원 러닝탑 S",
+    "stock_barcode": "PE4OAM01BLK000S",
+    "stock_match_exact": true
+  },
+  {
     "retailer": "무신사",
     "mall_no": "",
     "name": "ESSENTIAL HEAT 올인원 러닝탑",
