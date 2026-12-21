@@ -40584,7 +40584,7 @@
           },
           {
             "name": "스포츠 쿠션업 심볼 크루삭스",
-            "color": "블랙",
+            "color": "화이트",
             "size": "",
             "qty": 1,
             "gross": 0,
@@ -41042,6 +41042,601 @@
             "payment": 0,
             "orders": 0,
             "source_order": "20261220-0000067"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "status": "sales_updated",
+    "excluded_retailers": [],
+    "pending_details": [],
+    "refund_review_status": "weekly_refund_pending",
+    "notes": [
+      "Codex 앱 대화 019e4330 자동화 취합(2026-12-21 09:34 KST 답, 18~20일 일괄), 팀장이 같은 대화 브라우저 조회 원문과 1원 단위 대조.",
+      "검사: 팀장(Claude) 직접(2026-12-10 대표님 지시).",
+      "자사몰 통계-상세 차이 29,900원은 대표님 2026-12-21 지시로 무시하고 배포.",
+      "자사몰 20261218-0000056 전체취소(2026-12-21, 147,100)는 대표님 2026-12-21 지시로 12/18 매출에서 제외. 12/21 매출에서 다시 차감하지 않는다.",
+      "자사몰 외 채널 환불·취소 완료건은 주간 취합 대기(2026-12-21 주간 취합 브라우저 미연결로 보류)."
+    ],
+    "not_completed_refunds_excluded": [],
+    "retailers": [
+      {
+        "retailer": "자사몰",
+        "payment": 441000,
+        "qty": 9,
+        "gross": 723200,
+        "orders": 5,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "통계 > 매출분석 > 일별 매출 및 결제일 전체 주문·주문 상세 품목할인(주문 6, 품목 10, 상품구매 951,000, 배송비 3,000, 할인 337,900, 쿠폰 28,000, 결제합계 618,000, 환불합계 0). 통계 결제합계와 상세 산식(588,100)의 차이 29,900원은 대표님 2026-12-21 지시로 무시하고 주문 상세 기준 반영. 20261218-0000056(러닝탑 S·메쉬 윈드브레이커 워시드카키 M, 147,100)은 2026-12-21 09:18 신용카드 전체취소 → 대표님 2026-12-21 지시로 12/18 매출에서 제외(12/21에 다시 차감하지 않음). 상세 상품구매 합계는 통계보다 200원 많음(할인도 200원 많아 결제 동일).",
+        "refund_review_status": "통계 환불합계 0원. 0000056 전체취소(2026-12-21)는 12/18에서 제외 처리. 그 밖의 완료 환불은 주간 취합 대기.",
+        "gross_verified": false,
+        "items": [
+          {
+            "name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 158000,
+            "payment": 99900,
+            "orders": 1,
+            "source_order": "20261218-0000011"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝 후드",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261218-0000011"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261218-0000011"
+          },
+          {
+            "name": "TECH SWEAT 피그먼트 후드집업 레드",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 129000,
+            "payment": 69900,
+            "orders": 1,
+            "source_order": "20261218-0000027"
+          },
+          {
+            "name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 158000,
+            "payment": 99900,
+            "orders": 1,
+            "source_order": "20261218-0000031"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝 후드",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261218-0000031"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261218-0000031"
+          },
+          {
+            "name": "스포츠 러닝 크루삭스(가제)",
+            "color": "라임",
+            "size": "",
+            "qty": 1,
+            "gross": 9200,
+            "payment": 4900,
+            "orders": 1,
+            "source_order": "20261218-0000042"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑 X 명코치",
+            "color": "",
+            "size": "S",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 76300,
+            "orders": 0,
+            "source_order": "20261218-0000042"
+          },
+          {
+            "name": "TECH SWEAT 페이서스 웜업팬츠",
+            "color": "",
+            "size": "S",
+            "qty": 1,
+            "gross": 85000,
+            "payment": 55200,
+            "orders": 0,
+            "source_order": "20261218-0000042"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝 하프집",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 75000,
+            "payment": 49900,
+            "orders": 1,
+            "source_order": "20261218-0000063"
+          },
+          {
+            "name": "일별 매출 배송비",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 0,
+            "payment": 3000,
+            "orders": 0,
+            "source_order": null
+          },
+          {
+            "name": "주문 쿠폰 (상품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 0,
+            "payment": -18000,
+            "orders": 0,
+            "source_order": null
+          }
+        ]
+      },
+      {
+        "retailer": "무신사",
+        "payment": 261280,
+        "qty": 6,
+        "gross": 0,
+        "orders": 7,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "상품별 매출통계 과세 열(합계 6개 261,280, 결제금액 열 261,320) 및 같은 세션 주문내역 7건. 조거팬츠 2개는 통계 1행 72,160을 개당 36,080으로 나눔. 통계 음수 반품 PB4TSM01-2 퀵드라이 세미 오버핏 티셔츠 -2개 -48,750 포함.",
+        "refund_review_status": "통계 음수 반품 48,750(2개)은 통계 그대로 반영(원 주문 미확인). 별도 환불 메뉴는 주간 취합 대기.",
+        "gross_verified": false,
+        "items": [
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 77700,
+            "orders": 1,
+            "source_order": "202612182109270001"
+          },
+          {
+            "name": "[헤비쮸리] TECH SWEAT 피그먼트 빈티지 조거팬츠 (베이직)",
+            "color": "빈티지차콜",
+            "size": "L",
+            "qty": 1,
+            "gross": 0,
+            "payment": 36080,
+            "orders": 1,
+            "source_order": "202612181253320002"
+          },
+          {
+            "name": "[헤비쮸리] TECH SWEAT 피그먼트 빈티지 조거팬츠 (베이직)",
+            "color": "빈티지차콜",
+            "size": "L",
+            "qty": 1,
+            "gross": 0,
+            "payment": 36080,
+            "orders": 1,
+            "source_order": "202612181026240001"
+          },
+          {
+            "name": "ICE LITE 카고 조거",
+            "color": "블랙",
+            "size": "XXL",
+            "qty": 2,
+            "gross": 0,
+            "payment": 66240,
+            "orders": 1,
+            "source_order": "202612182355040001"
+          },
+          {
+            "name": "ICE LITE 벌룬 조거",
+            "color": "블랙",
+            "size": "M",
+            "qty": 1,
+            "gross": 0,
+            "payment": 38710,
+            "orders": 1,
+            "source_order": "202612182050340005"
+          },
+          {
+            "name": "KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+            "color": "블랙",
+            "size": "L",
+            "qty": 1,
+            "gross": 0,
+            "payment": 29800,
+            "orders": 1,
+            "source_order": "202612182359080001"
+          },
+          {
+            "name": "TECH SWEAT 릴렉스드 반바지",
+            "color": "블랙",
+            "size": "L",
+            "qty": 1,
+            "gross": 0,
+            "payment": 25420,
+            "orders": 1,
+            "source_order": "202612181539450001"
+          },
+          {
+            "name": "퀵드라이 세미 오버핏 티셔츠 통계 음수 반품 (옵션 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": -2,
+            "gross": 0,
+            "payment": -48750,
+            "orders": 0,
+            "source_order": null
+          }
+        ]
+      },
+      {
+        "retailer": "29cm",
+        "payment": 198350,
+        "qty": 3,
+        "gross": 233350,
+        "orders": 2,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "주문/배송 > 전체 주문 조회 18일 2주문 3행(실판매액 = 판매가 - 쿠폰, 적립금 별도)",
+        "refund_review_status": "주간 취합 대기(2026-12-21 주간 환불·취소 취합이 브라우저 미연결로 신규 조회 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영.",
+        "items": [
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 67150,
+            "payment": 57080,
+            "orders": 1,
+            "source_order": "ORD20261218-9565968"
+          },
+          {
+            "name": "퀵드라이 메쉬 윈드브레이커 워시드카키",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 79000,
+            "payment": 67150,
+            "orders": 1,
+            "source_order": "ORD20261218-9531226"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "S",
+            "qty": 1,
+            "gross": 87200,
+            "payment": 74120,
+            "orders": 0,
+            "source_order": "ORD20261218-9531226"
+          }
+        ]
+      },
+      {
+        "retailer": "4XR",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "주문관리 > 주문통합 리스트 0건(2026-12-18~20 기간 검색)",
+        "refund_review_status": "주간 취합 대기(2026-12-21 주간 환불·취소 취합이 브라우저 미연결로 신규 조회 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "애슬러",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "주문 관리 0건(2026-12-18~20 기간 검색)",
+        "refund_review_status": "주간 취합 대기(2026-12-21 주간 환불·취소 취합이 브라우저 미연결로 신규 조회 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "ABC마트",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "배송관리 > 업체주문배송관리 0건(일자별 검색)",
+        "refund_review_status": "주간 취합 대기(2026-12-21 주간 환불·취소 취합이 브라우저 미연결로 신규 조회 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "롯데온",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "주문/배송관리 > 통합주문조회 0건(최근 7일 2026-12-15~21 검색)",
+        "refund_review_status": "주간 취합 대기(2026-12-21 주간 환불·취소 취합이 브라우저 미연결로 신규 조회 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "러너블",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "전체주문 조회 0건(대상일 포함 기간 검색)",
+        "refund_review_status": "주간 취합 대기(2026-12-21 주간 환불·취소 취합이 브라우저 미연결로 신규 조회 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "글로리어스워커",
+        "payment": 973000,
+        "qty": 15,
+        "gross": 1455000,
+        "orders": 10,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "영업관리 > 전체 주문 조회(쇼핑몰 전체·런업 선택, 공급사 주문일 18일 10건: 한국어 쇼핑몰 7, 런업 3) > 주문 상품 상세. 금액은 공급사 화면 비공개(****)로 대표님 제공 판매가(Top 76,300 / Top SET 122,200 / Hoodie SET 102,700) 적용. 실결제액 검증은 아님.",
+        "refund_review_status": "주간 취합 대기(2026-12-21 주간 환불·취소 취합이 브라우저 미연결로 신규 조회 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영.",
+        "paid_qty": 10,
+        "qty_basis": "원본 10개(세트 5) 구성품 환산 15개",
+        "items": [
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 76300,
+            "orders": 1,
+            "source_order": "20261218-0000175"
+          },
+          {
+            "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 122200,
+            "orders": 1,
+            "source_order": "20261218-0000144"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261218-0000144"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261218-0000144"
+          },
+          {
+            "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 122200,
+            "orders": 1,
+            "source_order": "20261218-0000102"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261218-0000102"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261218-0000102"
+          },
+          {
+            "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 122200,
+            "orders": 1,
+            "source_order": "20261218-0000094"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261218-0000094"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261218-0000094"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 76300,
+            "orders": 1,
+            "source_order": "20261218-0000080"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 76300,
+            "orders": 1,
+            "source_order": "20261218-0000075"
+          },
+          {
+            "name": "Essential Heat All-in-one Running Hoodie SET_Black 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 158000,
+            "payment": 102700,
+            "orders": 1,
+            "source_order": "20261218-0000065"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝 후드",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261218-0000065"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261218-0000065"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 76300,
+            "orders": 1,
+            "source_order": "20261218-0000052"
+          },
+          {
+            "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 122200,
+            "orders": 1,
+            "source_order": "20261218-0000037"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261218-0000037"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261218-0000037"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 76300,
+            "orders": 1,
+            "source_order": "20261217-0000118"
           }
         ]
       }
