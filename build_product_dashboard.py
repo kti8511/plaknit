@@ -1702,6 +1702,12 @@ function buildDailyItemRows(retailer, start, end, year) {{
     group.qty += qty;
     group.payment += payment;
   }};
+  // Set/pack payment rows ("... 결제액 (구성품 배분 제외)") are split evenly per unit onto their
+  // component rows (세트분해/팩분해) of the same date, retailer and order (대표님 2026-12-21 지시: 반씩 배분).
+  // Display only: channel totals are unchanged. Left unallocated when the link is ambiguous
+  // (no order number and several set types that day) or the components net to zero units.
+  const entries = [];
+  const setGroups = new Map();
   rawRows.forEach(row => {{
     if (retailer && row.retailer !== retailer) return;
     (row.daily || []).forEach(day => {{
@@ -1713,9 +1719,33 @@ function buildDailyItemRows(retailer, start, end, year) {{
       totals.payment += Number(day.payment || 0);
       const kind = row.items_verified === false ? 'unverified' : row.source_type === '정산조정' || row.match_status === '비상품' ? 'adjustment' : 'product';
       const display = row.catalog_status === 'matched' ? {{...row,name:row.catalog_product,color:'',size:row.catalog_size}} : row;
-      add(display, Number(day.qty || 0), Number(day.payment || 0), kind);
+      const entry = {{display,qty:Number(day.qty || 0),payment:Number(day.payment || 0),kind}};
+      entries.push(entry);
+      const isSetPay = kind === 'adjustment' && String(row.name || '').includes('결제액 (구성품 배분 제외)');
+      const isComp = kind === 'product' && (row.source_type === '세트분해' || row.source_type === '팩분해');
+      if (!isSetPay && !isComp) return;
+      const gkey = JSON.stringify([day.date,row.retailer || '',row.source_order || null]);
+      if (!setGroups.has(gkey)) setGroups.set(gkey, {{noOrder:!row.source_order,setNames:new Set(),pays:[],comps:[]}});
+      const group = setGroups.get(gkey);
+      if (isSetPay) {{ group.pays.push(entry); group.setNames.add(row.name); }}
+      else group.comps.push(entry);
     }});
   }});
+  setGroups.forEach(group => {{
+    if (!group.pays.length || !group.comps.length) return;
+    if (group.noOrder && group.setNames.size > 1) return;
+    const units = group.comps.reduce((sum,entry) => sum + entry.qty, 0);
+    if (!units) return;
+    const total = group.pays.reduce((sum,entry) => sum + entry.payment, 0);
+    let given = 0;
+    group.comps.forEach((entry, index) => {{
+      const share = index === group.comps.length - 1 ? total - given : Math.round(total * entry.qty / units);
+      entry.payment += share;
+      given += share;
+    }});
+    group.pays.forEach(entry => {{ entry.payment = 0; }});
+  }});
+  entries.forEach(entry => add(entry.display, entry.qty, entry.payment, entry.kind));
   MANUAL_SALES.forEach(day => {{
     if (!included(day.date)) return;
     (day.retailers || []).forEach(row => {{
