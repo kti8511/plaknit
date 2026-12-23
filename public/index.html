@@ -311,7 +311,7 @@ tr:last-child td{border-bottom:none;} tr:hover td{background:#fafbfd;}
       </a>
     </nav>
     <div class="header-right">
-      <div class="status-chip"><div class="live-dot"></div>2026-12-23 01:14</div>
+      <div class="status-chip"><div class="live-dot"></div>2026-12-23 12:39</div>
     </div>
   </div>
 </header>
@@ -373,7 +373,7 @@ tr:last-child td{border-bottom:none;} tr:hover td{background:#fafbfd;}
         <div class="panel-hd"><span class="panel-title" id="unmatchedSection">미매칭 검토</span></div>
         <div class="table-wrap" style="max-height:240px">
           <table>
-            <thead><tr><th>유통사</th><th>상품번호</th><th>상품명</th><th class="num">수량</th><th class="num">금액</th></tr></thead>
+            <thead><tr><th>유통사</th><th>상품번호</th><th>상품명</th><th>사유</th><th class="num">수량</th><th class="num">금액</th></tr></thead>
             <tbody id="unmatchedRows"></tbody>
           </table>
         </div>
@@ -917,9 +917,11 @@ const avgUnitBase  = rawRows.reduce((a,r)=>{
 }, {qty:0,payment:0});
 const avgUnit      = avgUnitBase.qty ? Math.round(avgUnitBase.payment/avgUnitBase.qty) : 0;
 const avgDisc      = validGross ? (1-validPayment/validGross)*100 : null;
-const isMatchedRow = r => !String(r.match_status || '').includes('?');
-const matched      = rawRows.filter(isMatchedRow).length;
-const unmatched    = rawRows.length - matched;
+// 실제 재고 매칭 결과 기준. 세트·옵션이 구성품으로 모두 연결된 행은 매칭으로 본다.
+const isUnresolvedStock = r => r.catalog_status === 'unresolved' || r.catalog_status === 'multiple_options';
+const unmatchedRows = rawRows.filter((r, i) => isUnresolvedStock(r) && (COMPONENT_ROWS[i] || [r]).some(isUnresolvedStock));
+const unmatched    = unmatchedRows.length;
+const matched      = rawRows.length - unmatched;
 const matchRate    = rawRows.length ? matched/rawRows.length*100 : 0;
 const allDailyForKpi = buildDailyMap(null);
 const latestKpiDate = allDailyForKpi.length ? allDailyForKpi[allDailyForKpi.length - 1].date : null;
@@ -934,7 +936,7 @@ document.getElementById('kpiPayment').textContent  = fmt(weeklyPayment);
 document.getElementById('kpiAvgUnit').textContent  = fmt(avgUnit);
 document.getElementById('kpiDisc').textContent     = avgDisc === null ? '-' : pct(avgDisc);
 document.getElementById('kpiMatch').textContent    = pct(matchRate);
-document.getElementById('kpiMatchNote').textContent= matched+'/'+rawRows.length+' ???';
+document.getElementById('kpiMatchNote').textContent= matched+'/'+rawRows.length+' 건';
 document.getElementById('kpiUnmatch').textContent  = unmatched;
 document.getElementById('kpiDiscBar').style.width  = avgDisc === null ? '0%' : Math.max(0, Math.min(100, avgDisc)).toFixed(1)+'%';
 document.getElementById('kpiMatchBar').style.width = matchRate.toFixed(1)+'%';
@@ -1217,10 +1219,10 @@ const scl  = {x:{grid:{color:'#e2e6ed'},ticks:{maxRotation:0}},y:{grid:{color:'#
   `;
 
   // 미매칭
-  const um = rawRows.filter(r=>!isMatchedRow(r));
+  const um = unmatchedRows;
   document.getElementById('unmatchedRows').innerHTML = um.length
-    ? um.map(r=>`<tr><td><span class="badge badge-blue">${r.retailer}</span></td><td class="td-mono">${r.mall_no}</td><td class="td-main">${r.standard_name||r.name}</td><td class="num">${fmt(r.qty)}</td><td class="num">${fmt(r.payment)}</td></tr>`).join('')
-    : '<tr><td colspan="5" style="text-align:center;color:var(--ink3);padding:28px">✓ 미매칭 항목 없음</td></tr>';
+    ? um.map(r=>`<tr><td><span class="badge badge-blue">${r.retailer}</span></td><td class="td-mono">${escapeDailyItemText(r.mall_no||'-')}</td><td class="td-main">${escapeDailyItemText([r.name,r.color,r.size].filter(Boolean).join(' / '))}</td><td>${escapeDailyItemText(r.catalog_reason||'옵션별 수량 확인 필요')}</td><td class="num">${fmt(r.qty)}</td><td class="num">${fmt(r.payment)}</td></tr>`).join('')
+    : '<tr><td colspan="6" style="text-align:center;color:var(--ink3);padding:28px">✓ 미매칭 항목 없음</td></tr>';
 })();
 
 // ── CALENDAR TAB ───────────────────────────────────────────
