@@ -130077,7 +130077,7 @@
         "orders": 0
       }
     ],
-    "match_status": "매칭완료",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "ICE LITE 컴포트 쇼츠_라이트그레이-3XL",
     "received_qty": 0,
@@ -130085,8 +130085,9 @@
     "stock_barcode": "",
     "stock_name": "",
     "stock_match_exact": false,
-    "catalog_status": "unresolved",
-    "catalog_reason": "재고 원본 대응 품목 없음"
+    "catalog_status": "adjustment",
+    "non_stock": true,
+    "note": "판매 후 환불로 순수량 0. 상품은 재고에 있으나 이 사이즈가 재고표·입고내역·상품DATA에 없어 재고 비대상 처리(2026-12-23)."
   },
   {
     "retailer": "자사몰",
@@ -142525,7 +142526,7 @@
         "orders": 0
       }
     ],
-    "match_status": "매칭완료",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "ICE LITE 쿨메쉬 베이직 반팔티_화이트-2XL",
     "received_qty": 0,
@@ -142533,8 +142534,9 @@
     "stock_barcode": "",
     "stock_name": "",
     "stock_match_exact": false,
-    "catalog_status": "unresolved",
-    "catalog_reason": "재고 원본 대응 품목 없음"
+    "catalog_status": "adjustment",
+    "non_stock": true,
+    "note": "판매 후 환불로 순수량 0. 상품은 재고에 있으나 이 사이즈가 재고표·입고내역·상품DATA에 없어 재고 비대상 처리(2026-12-23)."
   },
   {
     "retailer": "자사몰",
@@ -149028,7 +149030,7 @@
         "orders": 0
       }
     ],
-    "match_status": "매칭완료",
+    "match_status": "비상품",
     "match_sku": "",
     "standard_name": "ICE LITE 초냉감 세미오버핏 티셔츠_블루-3XL",
     "received_qty": 0,
@@ -149036,8 +149038,9 @@
     "stock_name": "",
     "stock_barcode": "",
     "stock_match_exact": false,
-    "catalog_status": "unresolved",
-    "catalog_reason": "재고 원본 대응 품목 없음"
+    "catalog_status": "adjustment",
+    "non_stock": true,
+    "note": "판매 후 환불로 순수량 0. 상품은 재고에 있으나 이 사이즈가 재고표·입고내역·상품DATA에 없어 재고 비대상 처리(2026-12-23)."
   },
   {
     "retailer": "자사몰",
@@ -174944,7 +174947,32 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "재고 원본 대응 품목 없음"
+    "catalog_reason": "재고 원본 대응 품목 없음",
+    "catalog_component_plan": [
+      {
+        "date": "2026-11-02",
+        "evidence": {
+          "file": "sales-source-20261102.json",
+          "order": "202611021936210002",
+          "basis": "1+1 주문 차콜 L·블랙 L 각 1개. 통계 순수량 1은 반품 1개 포함, 반품 옵션은 추후 취합",
+          "approved": "대표님 2026-12-23"
+        },
+        "components": [
+          {
+            "name": "ICE LITE 세미오버핏 맨투맨",
+            "color": "차콜",
+            "size": "L",
+            "qty": 1
+          },
+          {
+            "name": "ICE LITE 세미오버핏 맨투맨",
+            "color": "블랙",
+            "size": "L",
+            "qty": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "retailer": "29cm",
