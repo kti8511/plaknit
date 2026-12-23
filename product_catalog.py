@@ -51,7 +51,7 @@ def norm(value):
         text = text.replace('스포츠', '')
         if '베이직' in text and '릴렉스' in text and '롱슬리브' in text:
             text = re.sub(r'퀵\s*드라이', '', text)
-    text = text.replace('(이너내장)', '').replace('(롱 슬리브)', '').replace('(롱슬리브)', '').replace('(베이직)', '')
+    text = text.replace('(이너내장)', '').replace('(롱 슬리브)', '').replace('(롱슬리브)', '').replace('(베이직)', '').replace('(가제)', '')
     aliases = {
         'ICELITE SEMI OVERFIT SHIRT JACKET':'ICE LITE 세미오버핏 셔켓',
         'QUICKDRY VENTILATION RUNNING TOP':'퀵드라이 벤틸레이션 러닝탑',
@@ -164,7 +164,8 @@ def canonicalize(rows, snapshot, rules):
         if not r.get('catalog_requires_source_options') and standard[0] == identity[0] and standard[2] and (not identity[2] or standard[2] == identity[2]) and (not identity[1] or standard[1] == identity[1]):
             identity = (identity[0], identity[1] or standard[1], identity[2] or standard[2])
         candidates = explicit.get((norm(r['name']), norm(color), size(option)), [])
-        candidates = [p for p in candidates if not identity[2] or parse(p['name'])[2] == identity[2]]
+        # An approved one-size item may be sold as FREE while the stock name omits its size.
+        candidates = [p for p in candidates if not identity[2] or (parse(p['name'])[2] or 'FREE') == identity[2]]
         method = 'approved_alias'
         if not candidates:
             candidates = by_option.get(identity, []) if identity[2] else []

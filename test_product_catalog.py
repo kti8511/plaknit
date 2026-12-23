@@ -181,5 +181,17 @@ class CatalogTests(unittest.TestCase):
         out, _ = canonicalize([a,b],self.snapshot,[])
         self.assertEqual(out[1]['catalog_status'],'unresolved')
 
+    def test_one_size_goods_match_but_missing_color_is_not_guessed(self):
+        snapshot={'products':[dict(key='cap',name='나일론 리플렉티브 심볼 볼캡',barcode='c',stock=7),
+                              dict(key='pink',name='스포츠 러닝 크루삭스(가제)_핑크',barcode='p',stock=3),
+                              dict(key='lime',name='스포츠 러닝 크루삭스(가제)_라임',barcode='l',stock=4)]}
+        rules=[dict(name='리플렉티브 심볼 볼캡',color='블랙',size='FREE',stock_name='나일론 리플렉티브 심볼 볼캡')]
+        rows=[dict(name='리플렉티브 심볼 볼캡',color='블랙',size='FREE',qty=1),
+              dict(name='스포츠 러닝 크루삭스',color='핑크',size='',qty=1),
+              dict(name='스포츠 러닝 크루삭스',color='',size='라임',qty=1),
+              dict(name='스포츠 러닝 크루삭스',color='',size='',qty=15)]
+        out,_=canonicalize(rows,snapshot,rules)
+        self.assertEqual([r.get('catalog_key') for r in out],['cap','pink','lime',None])
+
 if __name__ == '__main__':
     unittest.main()
