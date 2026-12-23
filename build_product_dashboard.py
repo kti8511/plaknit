@@ -1719,7 +1719,7 @@ function buildDailyItemRows(retailer, start, end, year) {{
       const totals = existing.get(key);
       totals.qty += Number(day.qty || 0);
       totals.payment += Number(day.payment || 0);
-      const kind = row.items_verified === false ? 'unverified' : row.source_type === '정산조정' || row.match_status === '비상품' ? 'adjustment' : 'product';
+      const kind = row.items_verified === false ? 'unverified' : row.non_stock ? 'nonstock' : row.source_type === '정산조정' || row.match_status === '비상품' ? 'adjustment' : 'product';
       const display = row.catalog_status === 'matched' ? {{...row,name:row.catalog_product,color:'',size:row.catalog_size}} : row;
       const entry = {{display,qty:Number(day.qty || 0),payment:Number(day.payment || 0),kind}};
       entries.push(entry);
@@ -1787,8 +1787,8 @@ function renderDailyItems() {{
   document.getElementById('dailyItemsMeta').textContent = historical ? '상세 자료 없음' : `${{fmt(rows.length)}}개 항목`;
   const empty = historical ? `${{calYear}}년 상품·사이즈 상세 자료 없음` : query ? '검색 결과 없음' : '선택 기간 판매내역 없음';
   document.getElementById('dailyItemRows').innerHTML = rows.length ? rows.map(row => {{
-    const option = value => escapeDailyItemText(value || (row.kind === 'adjustment' ? '-' : '미확인'));
-    const tag = row.kind === 'adjustment' ? '배송비·쿠폰 등 정산조정' : row.kind === 'unverified' ? '상세 확인 필요' : '';
+    const option = value => escapeDailyItemText(value || (row.kind === 'adjustment' || row.kind === 'nonstock' ? '-' : '미확인'));
+    const tag = row.kind === 'nonstock' ? '재고 비대상' : row.kind === 'adjustment' ? '배송비·쿠폰 등 정산조정' : row.kind === 'unverified' ? '상세 확인 필요' : '';
     return `<tr>
       <td>${{escapeDailyItemText(row.retailer)}}</td>
       <td class="td-main">${{escapeDailyItemText(row.name)}}${{tag ? `<span class="daily-items-kind">${{tag}}</span>` : ''}}</td>

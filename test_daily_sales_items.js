@@ -82,4 +82,9 @@ assert.equal(find('Pants', 'L').payment, 61100);
 assert.ok(!split.some(r => r.name === 'Top SET 세트 결제액 (구성품 배분 제외)'));
 assert.equal(find('A', 'M').payment, 0);
 assert.equal(split.filter(r => r.kind === 'adjustment').reduce((s, r) => s + r.payment, 0), 3000);
+// Non-stock sales (group orders etc.) keep their money and are labelled separately.
+context.rawRows = [{retailer: 'H', name: '단체주문', source_type: '단체주문', match_status: '비상품', non_stock: true, daily: [daily(date, 0, 5000)]}];
+const nonStock = context.buildDailyItemRows('', '', '', '2026');
+assert.equal(nonStock[0].kind, 'nonstock');
+assert.equal(sum(nonStock, 'payment'), 5000);
 console.log('PASS: generated HTML, daily/channel totals, refunds, adjustments, set split, unknown options, manual deduplication, date/year filters, escaping.');
