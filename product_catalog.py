@@ -265,6 +265,15 @@ def canonicalize(rows, snapshot, rules):
             assert a.get(key) == b.get(key)
     return output, dict(report)
 
+def option_list(options):
+    """Older imports stored {'블랙 : XL': 4}; use the same list form as newer rows."""
+    result = []
+    for label, qty in options.items():
+        parts = [part.strip() for part in label.split(' : ')]
+        result.append(dict(color=' '.join(p for p in parts if not size(p)),
+                           size=next((p for p in parts if size(p)), ''), qty=qty))
+    return result
+
 def load_catalog(rows, root=Path('.'), *, snapshot=None):
     path = root / 'inventory_snapshot.json'
     if snapshot is None and not path.exists():
@@ -276,6 +285,8 @@ def load_catalog(rows, root=Path('.'), *, snapshot=None):
     prepared = []
     split = 0
     for original in rows:
+        if isinstance(original.get('option_quantities'), dict):
+            original = dict(original, option_quantities=option_list(original['option_quantities']))
         opts = original.get('option_quantities')
         daily = original.get('daily', [])
         if not (isinstance(opts, list) and len(opts) > 1 and len(daily) == 1

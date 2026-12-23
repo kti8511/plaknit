@@ -193,5 +193,10 @@ class CatalogTests(unittest.TestCase):
         out,_=canonicalize(rows,snapshot,rules)
         self.assertEqual([r.get('catalog_key') for r in out],['cap','pink','lime',None])
 
+    def test_dictionary_option_quantities_are_read(self):
+        from product_catalog import option_list
+        self.assertEqual(option_list({'블랙 : XL':4,'XL : 블랙':1,'2XL':1}),
+                         [dict(color='블랙',size='XL',qty=4),dict(color='블랙',size='XL',qty=1),dict(color='',size='2XL',qty=1)])
+
 if __name__ == '__main__':
     unittest.main()
