@@ -42096,5 +42096,767 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "status": "sales_updated",
+    "excluded_retailers": [],
+    "pending_details": [],
+    "refund_review_status": "weekly_refund_pending",
+    "notes": [
+      "Codex 앱 대화 019e4330 자동화 취합(2026-12-23 10:06 KST 저장), 팀장이 같은 대화 브라우저 조회 원문과 1원 단위 대조.",
+      "검사: 팀장(Claude) 직접(2026-12-10 대표님 지시).",
+      "자사몰은 적립금 10,520·네이버포인트 228,200을 결제수단으로 보아 포함한 1,371,680(주문 상세 = 통계 결제합계).",
+      "자사몰 통계 환불 164,400은 원 주문 미확인으로 미차감.",
+      "자사몰·무신사 외 채널 환불·취소 완료건은 주간 취합 대기."
+    ],
+    "not_completed_refunds_excluded": [],
+    "retailers": [
+      {
+        "retailer": "자사몰",
+        "payment": 1371680,
+        "qty": 40,
+        "gross": 2667800,
+        "orders": 13,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "통계 > 매출분석 > 일별 매출(주문 13, 품목 32, 상품구매 2,667,800, 배송비 9,000, 할인 1,283,200, 쿠폰 21,920, 결제합계 1,371,680, 환불합계 164,400, 순매출 1,207,280) 및 결제일 전체 주문·주문 상세. 주문 상세 결제액(상품 할인 후 - 쿠폰 + 배송비)과 통계 결제합계 일치. 결제합계 = 실결제 1,132,960 + 적립금 10,520 + 네이버포인트 228,200(결제수단이라 매출에 포함).",
+        "refund_review_status": "통계 환불합계 164,400원은 원 주문 미확인으로 차감 안 함(추정 금지, 대표님께 보고). 완료 환불은 주간 취합 대기.",
+        "items": [
+          {
+            "name": "QUICKDRY 러닝 롱슬리브 블랙",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 59000,
+            "payment": 39000,
+            "orders": 1,
+            "source_order": "20261222-0000014"
+          },
+          {
+            "name": "펜타플렉스 우먼즈 숏타이즈",
+            "color": "",
+            "size": "S",
+            "qty": 1,
+            "gross": 65000,
+            "payment": 52000,
+            "orders": 0,
+            "source_order": "20261222-0000014"
+          },
+          {
+            "name": "TECH SWEAT 베이직 조거팬츠 블랙",
+            "color": "",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 69000,
+            "payment": 34900,
+            "orders": 0,
+            "source_order": "20261222-0000014"
+          },
+          {
+            "name": "TECH SWEAT 베이직 조거팬츠 멜란지그레이",
+            "color": "",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 69000,
+            "payment": 34900,
+            "orders": 0,
+            "source_order": "20261222-0000014"
+          },
+          {
+            "name": "ICE LITE 세미오버핏 맨투맨",
+            "color": "블랙",
+            "size": "XL",
+            "qty": 2,
+            "gross": 119600,
+            "payment": 39800,
+            "orders": 0,
+            "source_order": "20261222-0000014"
+          },
+          {
+            "name": "ICE LITE 세미오버핏 맨투맨",
+            "color": "차콜",
+            "size": "XL",
+            "qty": 2,
+            "gross": 119600,
+            "payment": 39800,
+            "orders": 0,
+            "source_order": "20261222-0000014"
+          },
+          {
+            "name": "퀵드라이 퍼포먼스 롱슬리브 블랙",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 65000,
+            "payment": 36900,
+            "orders": 0,
+            "source_order": "20261222-0000014"
+          },
+          {
+            "name": "펜타플렉스 로고 하프타이즈",
+            "color": "",
+            "size": "S",
+            "qty": 1,
+            "gross": 75000,
+            "payment": 60000,
+            "orders": 0,
+            "source_order": "20261222-0000014"
+          },
+          {
+            "name": "TECH SWEAT 페이서스 웜업팬츠",
+            "color": "",
+            "size": "S",
+            "qty": 1,
+            "gross": 85000,
+            "payment": 68000,
+            "orders": 0,
+            "source_order": "20261222-0000014"
+          },
+          {
+            "name": "QUICKDRY 러닝 롱슬리브 웜그레이",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 59000,
+            "payment": 39000,
+            "orders": 0,
+            "source_order": "20261222-0000014"
+          },
+          {
+            "name": "[SET] ESSENTIAL HEAT 올인원 러닝탑 + 기모 러닝 팬츠 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 141000,
+            "orders": 1,
+            "source_order": "20261222-0000025"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261222-0000025"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261222-0000025"
+          },
+          {
+            "name": "[SET] ESSENTIAL HEAT 올인원 러닝탑 + 기모 러닝 팬츠 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 188000,
+            "payment": 141000,
+            "orders": 1,
+            "source_order": "20261222-0000034"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261222-0000034"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261222-0000034"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "S",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 87200,
+            "orders": 1,
+            "source_order": "20261222-0000041"
+          },
+          {
+            "name": "퀵드라이 5MILE 티셔츠 블랙",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 49000,
+            "payment": 9900,
+            "orders": 1,
+            "source_order": "20261222-0000059"
+          },
+          {
+            "name": "TECH SWEAT 페이서스 웜업팬츠",
+            "color": "",
+            "size": "S",
+            "qty": 1,
+            "gross": 85000,
+            "payment": 49900,
+            "orders": 0,
+            "source_order": "20261222-0000059"
+          },
+          {
+            "name": "[채코제에디션]퀵드라이 그린퓨처 티셔츠",
+            "color": "블랙",
+            "size": "M",
+            "qty": 1,
+            "gross": 39800,
+            "payment": 9900,
+            "orders": 0,
+            "source_order": "20261222-0000059"
+          },
+          {
+            "name": "퀵드라이 마운틴 세미오버핏 반팔티",
+            "color": "라이트블루",
+            "size": "M",
+            "qty": 1,
+            "gross": 39800,
+            "payment": 9900,
+            "orders": 0,
+            "source_order": "20261222-0000059"
+          },
+          {
+            "name": "[1+1] TECH SWEAT 크루 그래픽 맨투맨(기모버전) 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 119800,
+            "payment": 49900,
+            "orders": 1,
+            "source_order": "20261222-0000078"
+          },
+          {
+            "name": "TECH SWEAT 크루 그래픽 맨투맨(기모버전)",
+            "color": "멜란지그레이",
+            "size": "L",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261222-0000078"
+          },
+          {
+            "name": "TECH SWEAT 크루 그래픽 맨투맨(기모버전)",
+            "color": "백멜란지그레이",
+            "size": "L",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261222-0000078"
+          },
+          {
+            "name": "퀵드라이 벤틸레이션 러닝탑 블랙",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 79000,
+            "payment": 19900,
+            "orders": 1,
+            "source_order": "20261222-0000090"
+          },
+          {
+            "name": "퀵드라이 코어 로고 티셔츠 화이트",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 42000,
+            "payment": 19900,
+            "orders": 0,
+            "source_order": "20261222-0000090"
+          },
+          {
+            "name": "퀵드라이 코어 로고 티셔츠 블랙",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 42000,
+            "payment": 19900,
+            "orders": 0,
+            "source_order": "20261222-0000090"
+          },
+          {
+            "name": "ICE LITE 멀티쇼츠(이너내장)",
+            "color": "블랙",
+            "size": "XL",
+            "qty": 1,
+            "gross": 59000,
+            "payment": 19900,
+            "orders": 0,
+            "source_order": "20261222-0000090"
+          },
+          {
+            "name": "[3차 리오더] ESSENTIAL HEAT 기모 러닝 후드",
+            "color": "",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 79000,
+            "payment": 59900,
+            "orders": 1,
+            "source_order": "20261222-0000101"
+          },
+          {
+            "name": "퀵드라이 백레터링 세미오버핏 반팔티",
+            "color": "화이트",
+            "size": "M",
+            "qty": 1,
+            "gross": 39800,
+            "payment": 9900,
+            "orders": 1,
+            "source_order": "20261222-0000112"
+          },
+          {
+            "name": "퀵드라이 세미 오버핏 그래픽 티셔츠",
+            "color": "블랙",
+            "size": "M",
+            "qty": 1,
+            "gross": 39800,
+            "payment": 9900,
+            "orders": 0,
+            "source_order": "20261222-0000112"
+          },
+          {
+            "name": "[1+1] TECH SWEAT 크루 그래픽 맨투맨(기모버전) 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 119800,
+            "payment": 29900,
+            "orders": 0,
+            "source_order": "20261222-0000112"
+          },
+          {
+            "name": "TECH SWEAT 크루 그래픽 맨투맨(기모버전)",
+            "color": "멜란지그레이",
+            "size": "M",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261222-0000112"
+          },
+          {
+            "name": "TECH SWEAT 크루 그래픽 맨투맨(기모버전)",
+            "color": "백멜란지그레이",
+            "size": "M",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261222-0000112"
+          },
+          {
+            "name": "[1+1] KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 96000,
+            "payment": 19200,
+            "orders": 1,
+            "source_order": "20261222-0000143"
+          },
+          {
+            "name": "KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+            "color": "블랙",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261222-0000143"
+          },
+          {
+            "name": "KINTERRA 퀵드라이 베이직 릴렉스 롱슬리브",
+            "color": "화이트",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261222-0000143"
+          },
+          {
+            "name": "TECH SWEAT 벌크업 후디 아노락",
+            "color": "블랙",
+            "size": "L",
+            "qty": 1,
+            "gross": 86800,
+            "payment": 20000,
+            "orders": 0,
+            "source_order": "20261222-0000143"
+          },
+          {
+            "name": "ESSENTIAL HEAT 소프트 기모 맨투맨",
+            "color": "블랙",
+            "size": "L",
+            "qty": 1,
+            "gross": 79000,
+            "payment": 19900,
+            "orders": 0,
+            "source_order": "20261222-0000143"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 87200,
+            "orders": 1,
+            "source_order": "20261222-0000166"
+          },
+          {
+            "name": "[1+1] 퀵드라이 코어 로고 티셔츠 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 84000,
+            "payment": 18900,
+            "orders": 1,
+            "source_order": "20261222-0000171"
+          },
+          {
+            "name": "퀵드라이 코어 로고 티셔츠",
+            "color": "블랙",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261222-0000171"
+          },
+          {
+            "name": "퀵드라이 코어 로고 티셔츠",
+            "color": "화이트",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261222-0000171"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 87200,
+            "orders": 1,
+            "source_order": "20261222-0000185"
+          },
+          {
+            "name": "일별 매출 배송비",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 0,
+            "payment": 9000,
+            "orders": 0,
+            "source_order": null
+          },
+          {
+            "name": "주문 쿠폰 (상품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 0,
+            "payment": -21920,
+            "orders": 0,
+            "source_order": null
+          }
+        ]
+      },
+      {
+        "retailer": "무신사",
+        "payment": 143320,
+        "qty": 5,
+        "gross": 0,
+        "orders": 4,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "상품별 매출통계 과세 열(합계 4개 143,320, 결제금액 열 146,170) 및 같은 세션 주문내역 4건 5행.",
+        "refund_review_status": "통계 음수 반품 1개 -79,080(ESSENTIAL HEAT 올인원 러닝탑) 정산조정 행으로 반영, 재차감 금지. 원 주문·옵션은 주간 취합 대기.",
+        "gross_verified": false,
+        "items": [
+          {
+            "name": "[헤비쮸리] TECH SWEAT 피그먼트 빈티지 조거팬츠 (베이직)",
+            "color": "빈티지차콜",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 39900,
+            "orders": 1,
+            "source_order": "202612222242170002"
+          },
+          {
+            "name": "[헤비쮸리] TECH SWEAT 피그먼트 빈티지 맨투맨 (세미오버핏)",
+            "color": "빈티지차콜",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 39900,
+            "orders": 0,
+            "source_order": "202612222242170002"
+          },
+          {
+            "name": "[2PACK] 퀵드라이 세미오버핏 아치로고 티셔츠 팩 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 0,
+            "payment": 47910,
+            "orders": 1,
+            "source_order": "202612222220210005"
+          },
+          {
+            "name": "퀵드라이 세미오버핏 아치로고 티셔츠",
+            "color": "블랙",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "202612222220210005"
+          },
+          {
+            "name": "퀵드라이 세미오버핏 아치로고 티셔츠",
+            "color": "화이트",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "202612222220210005"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 56380,
+            "orders": 1,
+            "source_order": "202612221118340003"
+          },
+          {
+            "name": "TECH SWEAT 와이드 스트레이트 팬츠",
+            "color": "멜란지 그레이",
+            "size": "M",
+            "qty": 1,
+            "gross": 0,
+            "payment": 38310,
+            "orders": 1,
+            "source_order": "202612220953020002"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑 통계 음수 반품 (옵션 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": -1,
+            "gross": 0,
+            "payment": -79080,
+            "orders": 0,
+            "source_order": null
+          }
+        ]
+      },
+      {
+        "retailer": "29cm",
+        "payment": 242008,
+        "qty": 4,
+        "gross": 282300,
+        "orders": 4,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "주문/배송 > 전체 주문 조회 22일 4주문(실판매액).",
+        "refund_review_status": "주간 취합 대기(다음 주간 환불·취소 취합 2026-12-28). 완료 환불 미차감, 확인 후 완료일 기준 반영.",
+        "items": [
+          {
+            "name": "TECH SWEAT 피그먼트 후드집업 차콜",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 103200,
+            "payment": 87720,
+            "orders": 1,
+            "source_order": "ORD20261222-2217840"
+          },
+          {
+            "name": "퀵드라이 셔링 티셔츠 세이지",
+            "color": "",
+            "size": "S",
+            "qty": 1,
+            "gross": 43000,
+            "payment": 38598,
+            "orders": 1,
+            "source_order": "ORD20261222-2006426"
+          },
+          {
+            "name": "TECH SWEAT 페이서스 크롭 후드",
+            "color": "",
+            "size": "FREE",
+            "qty": 1,
+            "gross": 48900,
+            "payment": 41570,
+            "orders": 1,
+            "source_order": "ORD20261222-1884815"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "S",
+            "qty": 1,
+            "gross": 87200,
+            "payment": 74120,
+            "orders": 1,
+            "source_order": "ORD20261222-1745796"
+          }
+        ]
+      },
+      {
+        "retailer": "4XR",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "주문관리 > 주문통합 리스트 0건",
+        "refund_review_status": "주간 취합 대기(다음 주간 환불·취소 취합 2026-12-28). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "애슬러",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "주문 관리 0건",
+        "refund_review_status": "주간 취합 대기(다음 주간 환불·취소 취합 2026-12-28). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "ABC마트",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "배송관리 > 업체주문배송관리 0건",
+        "refund_review_status": "주간 취합 대기(다음 주간 환불·취소 취합 2026-12-28). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "롯데온",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "주문/배송관리 > 통합주문조회 0건",
+        "refund_review_status": "주간 취합 대기(다음 주간 환불·취소 취합 2026-12-28). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "러너블",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "전체주문 조회 0건",
+        "refund_review_status": "주간 취합 대기(다음 주간 환불·취소 취합 2026-12-28). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "글로리어스워커",
+        "payment": 284200,
+        "qty": 4,
+        "gross": 406000,
+        "orders": 3,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "영업관리 > 전체 주문 조회(전체·기본몰·런업 선택, 22일 3건: 기본몰 3, 런업 0) > 주문 상품 상세. 금액은 공급사 화면 비공개로 대표님 제공 판매가(Top 76,300 / Running Pants 55,300) 적용. 실결제액 검증은 아님.",
+        "refund_review_status": "주간 취합 대기(다음 주간 환불·취소 취합 2026-12-28). 완료 환불 미차감, 확인 후 완료일 기준 반영.",
+        "items": [
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 76300,
+            "orders": 1,
+            "source_order": "20261222-0000066"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "M",
+            "qty": 2,
+            "gross": 218000,
+            "payment": 152600,
+            "orders": 1,
+            "source_order": "20261222-0000018"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 79000,
+            "payment": 55300,
+            "orders": 1,
+            "source_order": "20261222-0000054"
+          }
+        ]
+      }
+    ]
   }
 ]
