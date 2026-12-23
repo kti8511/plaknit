@@ -132167,7 +132167,141 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "catalog_component_plan": [
+      {
+        "date": "2026-06-06",
+        "evidence": {
+          "basis": "올인원 PACK 4족 전부 화이트",
+          "approved": "대표님 2026-12-23"
+        },
+        "components": [
+          {
+            "name": "스포츠 쿠션업 49 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": 1
+          },
+          {
+            "name": "스포츠 쿠션업 PLNT 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": 1
+          },
+          {
+            "name": "스포츠 쿠션업 심볼 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": 1
+          },
+          {
+            "name": "스포츠 쿠션업 로고 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-08-17",
+        "evidence": {
+          "basis": "올인원 PACK 4족 전부 화이트",
+          "approved": "대표님 2026-12-23"
+        },
+        "components": [
+          {
+            "name": "스포츠 쿠션업 49 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": 2
+          },
+          {
+            "name": "스포츠 쿠션업 PLNT 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": 2
+          },
+          {
+            "name": "스포츠 쿠션업 심볼 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": 2
+          },
+          {
+            "name": "스포츠 쿠션업 로고 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": 2
+          }
+        ]
+      },
+      {
+        "date": "2026-08-18",
+        "evidence": {
+          "basis": "올인원 PACK 4족 전부 화이트",
+          "approved": "대표님 2026-12-23"
+        },
+        "components": [
+          {
+            "name": "스포츠 쿠션업 49 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": -1
+          },
+          {
+            "name": "스포츠 쿠션업 PLNT 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": -1
+          },
+          {
+            "name": "스포츠 쿠션업 심볼 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": -1
+          },
+          {
+            "name": "스포츠 쿠션업 로고 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": -1
+          }
+        ]
+      },
+      {
+        "date": "2026-09-16",
+        "evidence": {
+          "basis": "올인원 PACK 4족 전부 화이트",
+          "approved": "대표님 2026-12-23"
+        },
+        "components": [
+          {
+            "name": "스포츠 쿠션업 49 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": 1
+          },
+          {
+            "name": "스포츠 쿠션업 PLNT 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": 1
+          },
+          {
+            "name": "스포츠 쿠션업 심볼 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": 1
+          },
+          {
+            "name": "스포츠 쿠션업 로고 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "retailer": "자사몰",
@@ -151567,7 +151701,75 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "catalog_component_plan": [
+      {
+        "date": "2026-07-26",
+        "evidence": {
+          "basis": "올인원 PACK 4족 전부 화이트",
+          "approved": "대표님 2026-12-23"
+        },
+        "components": [
+          {
+            "name": "스포츠 쿠션업 49 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": 2
+          },
+          {
+            "name": "스포츠 쿠션업 PLNT 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": 2
+          },
+          {
+            "name": "스포츠 쿠션업 심볼 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": 2
+          },
+          {
+            "name": "스포츠 쿠션업 로고 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": 2
+          }
+        ]
+      },
+      {
+        "date": "2026-10-12",
+        "evidence": {
+          "basis": "올인원 PACK 4족 전부 화이트",
+          "approved": "대표님 2026-12-23"
+        },
+        "components": [
+          {
+            "name": "스포츠 쿠션업 49 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": 1
+          },
+          {
+            "name": "스포츠 쿠션업 PLNT 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": 1
+          },
+          {
+            "name": "스포츠 쿠션업 심볼 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": 1
+          },
+          {
+            "name": "스포츠 쿠션업 로고 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "retailer": "자사몰",
@@ -164422,7 +164624,42 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "catalog_component_plan": [
+      {
+        "date": "2026-10-03",
+        "evidence": {
+          "basis": "올인원 PACK 4족 전부 화이트",
+          "approved": "대표님 2026-12-23"
+        },
+        "components": [
+          {
+            "name": "스포츠 쿠션업 49 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": 2
+          },
+          {
+            "name": "스포츠 쿠션업 PLNT 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": 2
+          },
+          {
+            "name": "스포츠 쿠션업 심볼 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": 2
+          },
+          {
+            "name": "스포츠 쿠션업 로고 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": 2
+          }
+        ]
+      }
+    ]
   },
   {
     "retailer": "자사몰",
@@ -177267,7 +177504,42 @@
     "stock_name": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "catalog_component_plan": [
+      {
+        "date": "2026-11-10",
+        "evidence": {
+          "basis": "올인원 PACK 4족 전부 화이트",
+          "approved": "대표님 2026-12-23"
+        },
+        "components": [
+          {
+            "name": "스포츠 쿠션업 49 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": 1
+          },
+          {
+            "name": "스포츠 쿠션업 PLNT 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": 1
+          },
+          {
+            "name": "스포츠 쿠션업 심볼 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": 1
+          },
+          {
+            "name": "스포츠 쿠션업 로고 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "retailer": "자사몰",
@@ -191146,7 +191418,42 @@
     "stock_barcode": "",
     "stock_match_exact": false,
     "catalog_status": "unresolved",
-    "catalog_reason": "세트·팩 구성 확인"
+    "catalog_reason": "세트·팩 구성 확인",
+    "catalog_component_plan": [
+      {
+        "date": "2026-11-28",
+        "evidence": {
+          "basis": "올인원 PACK 4족 전부 화이트",
+          "approved": "대표님 2026-12-23"
+        },
+        "components": [
+          {
+            "name": "스포츠 쿠션업 49 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": 1
+          },
+          {
+            "name": "스포츠 쿠션업 PLNT 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": 1
+          },
+          {
+            "name": "스포츠 쿠션업 심볼 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": 1
+          },
+          {
+            "name": "스포츠 쿠션업 로고 크루삭스",
+            "color": "화이트",
+            "size": "FREE",
+            "qty": 1
+          }
+        ]
+      }
+    ]
   },
   {
     "retailer": "자사몰",
