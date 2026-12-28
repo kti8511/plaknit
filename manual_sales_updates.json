@@ -43644,7 +43644,7 @@
     "pending_details": [
       {
         "retailer": "글로리어스워커",
-        "reason": "롱슬리브 블랙 주문 20261224-0000123·0000161: 교환 표시(0161은 블랙 M 1개 확인, 0123은 상세 미확인). 신규 매출 여부 미확정이라 미반영."
+        "reason": "롱슬리브 블랙 주문 20261224-0000123: 옵션·수량 미확인이라 미반영(단가 39,900 확정). 0000161 블랙 M 1개는 반영."
       }
     ],
     "refund_review_status": "weekly_refund_pending",
@@ -44094,10 +44094,10 @@
       },
       {
         "retailer": "글로리어스워커",
-        "payment": 76300,
-        "qty": 1,
-        "gross": 109000,
-        "orders": 1,
+        "payment": 116200,
+        "qty": 2,
+        "gross": 168000,
+        "orders": 2,
         "items_verified": false,
         "paid_qty_verified": true,
         "options_verified": true,
@@ -44115,6 +44115,16 @@
             "payment": 76300,
             "orders": 1,
             "source_order": "20261224-0000231"
+          },
+          {
+            "name": "QUICKDRY 러닝 롱슬리브",
+            "color": "블랙",
+            "size": "M",
+            "qty": 1,
+            "gross": 59000,
+            "payment": 39900,
+            "orders": 1,
+            "source_order": "20261224-0000161"
           }
         ]
       }
@@ -44659,23 +44669,23 @@
     "notes": [
       "Codex 앱 대화 019e4330 재취합(2026-12-28), 팀장이 같은 대화 브라우저 조회 원문과 1원 단위 대조.",
       "검사: 팀장(Claude) 직접(2026-12-10 대표님 지시).",
-      "자사몰 20261226-0000028(155,000)은 취소완료 상태이나 완료일 미확인, 12/26·27 통계 환불 0이라 12/26 매출에 포함. 완료일 매출에서 차감할 것.",
-      "자사몰·무신사 외 채널 환불·취소 완료건은 주간 취합 대기."
+      "자사몰·무신사 외 채널 환불·취소 완료건은 주간 취합 대기.",
+      "자사몰 20261226-0000028(155,000)은 취소완료라 매출에서 제외(대표님 2026-12-28 지시). 이후 완료일 매출에서 다시 빼지 않는다."
     ],
     "not_completed_refunds_excluded": [],
     "retailers": [
       {
         "retailer": "자사몰",
-        "payment": 564290,
-        "qty": 31,
-        "gross": 1667800,
-        "orders": 4,
+        "payment": 409290,
+        "qty": 20,
+        "gross": 1115800,
+        "orders": 3,
         "items_verified": true,
         "paid_qty_verified": true,
         "options_verified": true,
         "qty_verified": true,
         "item_payments_verified": true,
-        "source": "통계 > 매출분석 > 일별 매출(주문 4, 품목 19, 상품구매 1,667,800, 배송비 0, 할인 1,103,510, 쿠폰 0, 결제합계 564,290, 환불합계 0, 순매출 564,290) 및 결제일 전체 주문·주문 상세. 적립금·네이버포인트 결제분 포함. 주문 상세 합계와 통계 결제합계 일치.",
+        "source": "통계 > 매출분석 > 일별 매출(주문 4, 품목 19, 상품구매 1,667,800, 배송비 0, 할인 1,103,510, 쿠폰 0, 결제합계 564,290, 환불합계 0, 순매출 564,290) 및 결제일 전체 주문·주문 상세. 적립금·네이버포인트 결제분 포함. 주문 상세 합계와 통계 결제합계 일치. 취소완료 주문 20261226-0000028(155,000)은 완료일과 관계없이 제외(대표님 2026-12-28 지시), 재차감 금지.",
         "refund_review_status": "통계 환불합계 0. 완료 환불은 주간 취합 대기.",
         "items": [
           {
@@ -44807,86 +44817,6 @@
             "payment": 0,
             "orders": 0,
             "source_order": "20261226-0000036"
-          },
-          {
-            "name": "[SET] TECH SWEAT 세미 오버핏 백 그래픽 맨투맨 + 와이드 스트레이트 팬츠 세트 결제액 (구성품 배분 제외)",
-            "color": "",
-            "size": "",
-            "qty": 0,
-            "gross": 150000,
-            "payment": 45900,
-            "orders": 1,
-            "source_order": "20261226-0000028"
-          },
-          {
-            "name": "TECH SWEAT 세미오버핏 백그래픽 맨투맨",
-            "color": "블랙",
-            "size": "L",
-            "qty": 1,
-            "gross": 0,
-            "payment": 0,
-            "orders": 0,
-            "source_order": "20261226-0000028"
-          },
-          {
-            "name": "TECH SWEAT 와이드 스트레이트 팬츠",
-            "color": "블랙",
-            "size": "M",
-            "qty": 1,
-            "gross": 0,
-            "payment": 0,
-            "orders": 0,
-            "source_order": "20261226-0000028"
-          },
-          {
-            "name": "퀵드라이 9 탱크",
-            "color": "블랙",
-            "size": "M",
-            "qty": 3,
-            "gross": 126000,
-            "payment": 29700,
-            "orders": 0,
-            "source_order": "20261226-0000028"
-          },
-          {
-            "name": "퀵드라이 세미 오버핏 티셔츠",
-            "color": "블랙",
-            "size": "L",
-            "qty": 2,
-            "gross": 76000,
-            "payment": 19800,
-            "orders": 0,
-            "source_order": "20261226-0000028"
-          },
-          {
-            "name": "퀵드라이 세미 오버핏 티셔츠",
-            "color": "화이트",
-            "size": "L",
-            "qty": 2,
-            "gross": 76000,
-            "payment": 19800,
-            "orders": 0,
-            "source_order": "20261226-0000028"
-          },
-          {
-            "name": "TECH SWEAT 페이서스 후드",
-            "color": "",
-            "size": "S",
-            "qty": 1,
-            "gross": 65000,
-            "payment": 29900,
-            "orders": 0,
-            "source_order": "20261226-0000028"
-          },
-          {
-            "name": "퀵드라이 RUNNER`S FEET 티셔츠 차콜",
-            "color": "",
-            "size": "M",
-            "qty": 1,
-            "gross": 59000,
-            "payment": 9900,
-            "orders": 0,
-            "source_order": "20261226-0000028"
           },
           {
             "name": "ICE LITE 베이직 팬츠",
@@ -45183,18 +45113,13 @@
     "date": "2026-12-27",
     "status": "sales_updated",
     "excluded_retailers": [],
-    "pending_details": [
-      {
-        "retailer": "글로리어스워커",
-        "reason": "주문 20261227-0000084의 Essential Heat Running Hoodie_Black 2XL 1개: 단품 판매가 미확정이라 미반영(러닝팬츠 2XL 55,300은 반영)."
-      }
-    ],
+    "pending_details": [],
     "refund_review_status": "weekly_refund_pending",
     "notes": [
       "Codex 앱 대화 019e4330 재취합(2026-12-28), 팀장이 같은 대화 브라우저 조회 원문과 1원 단위 대조.",
       "검사: 팀장(Claude) 직접(2026-12-10 대표님 지시).",
-      "무신사 202612271532070002(피그먼트 빈티지 조거팬츠 빈티지차콜 XL 1개)는 통계 순수량·금액 0이라 행 미반영. 같은 날 다른 건 반품과 상계 여부 미확인.",
-      "자사몰·무신사 외 채널 환불·취소 완료건은 주간 취합 대기."
+      "자사몰·무신사 외 채널 환불·취소 완료건은 주간 취합 대기.",
+      "무신사 202612271532070002는 통계 수량·금액 0이라 반영하지 않음(대표님 2026-12-28 확정)."
     ],
     "not_completed_refunds_excluded": [],
     "retailers": [
@@ -45327,7 +45252,7 @@
       {
         "retailer": "무신사",
         "payment": 460450,
-        "qty": 8,
+        "qty": 9,
         "gross": 0,
         "orders": 6,
         "items_verified": true,
@@ -45400,13 +45325,23 @@
             "source_order": "202612270501380001"
           },
           {
-            "name": "[2PACK] 퀵드라이 세미오버핏 아치로고 티셔츠",
-            "color": "블랙",
-            "size": "L",
-            "qty": 1,
+            "name": "[2PACK] 퀵드라이 세미오버핏 아치로고 티셔츠 팩 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
             "gross": 0,
             "payment": 47430,
             "orders": 1,
+            "source_order": "202612271810230006"
+          },
+          {
+            "name": "퀵드라이 세미오버핏 아치로고 티셔츠",
+            "color": "블랙",
+            "size": "L",
+            "qty": 2,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
             "source_order": "202612271810230006"
           },
           {
@@ -45539,11 +45474,11 @@
       },
       {
         "retailer": "글로리어스워커",
-        "payment": 177500,
-        "qty": 3,
-        "gross": 267000,
+        "payment": 232800,
+        "qty": 4,
+        "gross": 346000,
         "orders": 2,
-        "items_verified": false,
+        "items_verified": true,
         "paid_qty_verified": true,
         "options_verified": true,
         "qty_verified": true,
@@ -45589,6 +45524,16 @@
             "gross": 79000,
             "payment": 55300,
             "orders": 1,
+            "source_order": "20261227-0000084"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝 후드",
+            "color": "",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 79000,
+            "payment": 55300,
+            "orders": 0,
             "source_order": "20261227-0000084"
           }
         ]

@@ -239722,10 +239722,10 @@
     "avg_unit": 45000,
     "source_type": "상품",
     "match_status": "검토필요",
-    "match_sku": "",
+    "match_sku": "PB4THM01MGR0XXL",
     "standard_name": "[헤비쮸리] TECH SWEAT 세미오버핏 후드 라이트그레이 XXL",
     "received_qty": 0,
-    "stock_qty": 0,
+    "stock_qty": 18,
     "qty_verified": true,
     "items_verified": true,
     "options_verified": true,
@@ -239742,13 +239742,18 @@
         "orders": 0
       }
     ],
-    "catalog_status": "unresolved",
-    "catalog_identity": {
-      "product": "TECHSWEAT세미오버핏후드",
-      "color": "LIGHTGREY",
-      "size": "2XL"
-    },
-    "catalog_reason": "재고 원본 대응 품목 없음"
+    "catalog_status": "matched",
+    "catalog_key": "code:S00028",
+    "catalog_name": "TECH SWEAT 세미오버핏 후드_M/GREY_XXL",
+    "catalog_keys": [
+      "code:S00028"
+    ],
+    "catalog_product": "TECH SWEAT 세미오버핏 후드_M/GREY",
+    "catalog_size": "2XL",
+    "catalog_method": "approved_alias",
+    "stock_name": "TECH SWEAT 세미오버핏 후드_M/GREY_XXL",
+    "stock_barcode": "PB4THM01MGR0XXL",
+    "stock_match_exact": true
   },
   {
     "retailer": "29cm",
@@ -241762,10 +241767,10 @@
     "avg_unit": 29900,
     "source_type": "상품",
     "match_status": "검토필요",
-    "match_sku": "",
+    "match_sku": "PD4TMM01BLK000L",
     "standard_name": "[플래니트X박영감] 빈티지 세미크롭 스웻셔츠 블랙  L",
     "received_qty": 0,
-    "stock_qty": 0,
+    "stock_qty": 20,
     "qty_verified": true,
     "items_verified": true,
     "options_verified": true,
@@ -241782,13 +241787,18 @@
         "orders": 0
       }
     ],
-    "catalog_status": "unresolved",
-    "catalog_identity": {
-      "product": "플래니트X박영감빈티지세미크롭스웻셔츠",
-      "color": "BLACK",
-      "size": "L"
-    },
-    "catalog_reason": "재고 원본 대응 품목 없음"
+    "catalog_status": "matched",
+    "catalog_key": "code:SKU0000020672",
+    "catalog_name": "[플래니트X박영감] 빈티지 워싱 스웻셔츠 블랙 L",
+    "catalog_keys": [
+      "code:SKU0000020672"
+    ],
+    "catalog_product": "[플래니트X박영감] 빈티지 워싱 스웻셔츠 블랙",
+    "catalog_size": "L",
+    "catalog_method": "approved_alias",
+    "stock_name": "[플래니트X박영감] 빈티지 워싱 스웻셔츠 블랙 L",
+    "stock_barcode": "PD4TMM01BLK000L",
+    "stock_match_exact": true
   },
   {
     "retailer": "자사몰",
@@ -243911,362 +243921,6 @@
   {
     "retailer": "자사몰",
     "mall_no": "",
-    "name": "[SET] TECH SWEAT 세미 오버핏 백 그래픽 맨투맨 + 와이드 스트레이트 팬츠 세트 결제액 (구성품 배분 제외)",
-    "color": "",
-    "size": "",
-    "qty": 0,
-    "gross": 150000,
-    "payment": 45900,
-    "orders": 1,
-    "avg_unit": 0,
-    "source_type": "정산조정",
-    "match_status": "비상품",
-    "match_sku": "",
-    "standard_name": "[SET] TECH SWEAT 세미 오버핏 백 그래픽 맨투맨 + 와이드 스트레이트 팬츠 세트 결제액 (구성품 배분 제외)",
-    "received_qty": 0,
-    "stock_qty": 0,
-    "qty_verified": true,
-    "items_verified": true,
-    "options_verified": true,
-    "payment_verified": true,
-    "gross_verified": true,
-    "source_order": "20261226-0000028",
-    "source_note": "Codex 앱 대화 019e4330 2026-12-28 재취합, 팀장 원문 대조. 원문 상품명 앞 (Family Sale). 주문 상태 취소완료이나 완료일 미확인(12/26·27 통계 환불 0) → 결제일 매출로 반영, 완료일 확인 후 완료일 매출에서 차감. 원문 옵션: 상의 : 블랙 L / 하의 : 블랙 M",
-    "daily": [
-      {
-        "date": "2026-12-26",
-        "qty": 0,
-        "gross": 150000,
-        "payment": 45900,
-        "orders": 1
-      }
-    ]
-  },
-  {
-    "retailer": "자사몰",
-    "mall_no": "",
-    "name": "TECH SWEAT 세미오버핏 백그래픽 맨투맨",
-    "color": "블랙",
-    "size": "L",
-    "qty": 1,
-    "gross": 0,
-    "payment": 0,
-    "orders": 0,
-    "avg_unit": 0,
-    "source_type": "세트분해",
-    "match_status": "검토필요",
-    "match_sku": "PC4TMM03BLK000L",
-    "standard_name": "TECH SWEAT 세미오버핏 백그래픽 맨투맨 블랙 L",
-    "received_qty": 0,
-    "stock_qty": 71,
-    "qty_verified": true,
-    "items_verified": true,
-    "options_verified": true,
-    "payment_verified": false,
-    "gross_verified": false,
-    "source_order": "20261226-0000028",
-    "source_note": "Codex 앱 대화 019e4330 2026-12-28 재취합, 팀장 원문 대조. 원문 상품명 앞 (Family Sale). 주문 상태 취소완료이나 완료일 미확인(12/26·27 통계 환불 0) → 결제일 매출로 반영, 완료일 확인 후 완료일 매출에서 차감",
-    "daily": [
-      {
-        "date": "2026-12-26",
-        "qty": 1,
-        "gross": 0,
-        "payment": 0,
-        "orders": 0
-      }
-    ],
-    "catalog_status": "matched",
-    "catalog_key": "code:S01631",
-    "catalog_name": "TECH SWEAT 세미오버핏 백그래픽 맨투맨_BLACK_L",
-    "catalog_keys": [
-      "code:S01631"
-    ],
-    "catalog_product": "TECH SWEAT 세미오버핏 백그래픽 맨투맨_BLACK",
-    "catalog_size": "L",
-    "catalog_method": "name_option",
-    "stock_name": "TECH SWEAT 세미오버핏 백그래픽 맨투맨_BLACK_L",
-    "stock_barcode": "PC4TMM03BLK000L",
-    "stock_match_exact": true
-  },
-  {
-    "retailer": "자사몰",
-    "mall_no": "",
-    "name": "TECH SWEAT 와이드 스트레이트 팬츠",
-    "color": "블랙",
-    "size": "M",
-    "qty": 1,
-    "gross": 0,
-    "payment": 0,
-    "orders": 0,
-    "avg_unit": 0,
-    "source_type": "세트분해",
-    "match_status": "검토필요",
-    "match_sku": "PC4PLM02BLK000M",
-    "standard_name": "TECH SWEAT 와이드 스트레이트 팬츠 블랙 M",
-    "received_qty": 0,
-    "stock_qty": 10,
-    "qty_verified": true,
-    "items_verified": true,
-    "options_verified": true,
-    "payment_verified": false,
-    "gross_verified": false,
-    "source_order": "20261226-0000028",
-    "source_note": "Codex 앱 대화 019e4330 2026-12-28 재취합, 팀장 원문 대조. 원문 상품명 앞 (Family Sale). 주문 상태 취소완료이나 완료일 미확인(12/26·27 통계 환불 0) → 결제일 매출로 반영, 완료일 확인 후 완료일 매출에서 차감",
-    "daily": [
-      {
-        "date": "2026-12-26",
-        "qty": 1,
-        "gross": 0,
-        "payment": 0,
-        "orders": 0
-      }
-    ],
-    "catalog_status": "matched",
-    "catalog_key": "code:S01639",
-    "catalog_name": "TECH SWEAT 와이드 스트레이트 팬츠_BLACK_M",
-    "catalog_keys": [
-      "code:S01639"
-    ],
-    "catalog_product": "TECH SWEAT 와이드 스트레이트 팬츠_BLACK",
-    "catalog_size": "M",
-    "catalog_method": "name_option",
-    "stock_name": "TECH SWEAT 와이드 스트레이트 팬츠_BLACK_M",
-    "stock_barcode": "PC4PLM02BLK000M",
-    "stock_match_exact": true
-  },
-  {
-    "retailer": "자사몰",
-    "mall_no": "",
-    "name": "퀵드라이 9 탱크",
-    "color": "블랙",
-    "size": "M",
-    "qty": 3,
-    "gross": 126000,
-    "payment": 29700,
-    "orders": 0,
-    "avg_unit": 9900,
-    "source_type": "상품",
-    "match_status": "검토필요",
-    "match_sku": "PC2STM01BLK000M",
-    "standard_name": "퀵드라이 9 탱크 블랙 M",
-    "received_qty": 0,
-    "stock_qty": 71,
-    "qty_verified": true,
-    "items_verified": true,
-    "options_verified": true,
-    "payment_verified": true,
-    "gross_verified": true,
-    "source_order": "20261226-0000028",
-    "source_note": "Codex 앱 대화 019e4330 2026-12-28 재취합, 팀장 원문 대조. 원문 상품명 앞 (Family Sale). 주문 상태 취소완료이나 완료일 미확인(12/26·27 통계 환불 0) → 결제일 매출로 반영, 완료일 확인 후 완료일 매출에서 차감",
-    "daily": [
-      {
-        "date": "2026-12-26",
-        "qty": 3,
-        "gross": 126000,
-        "payment": 29700,
-        "orders": 0
-      }
-    ],
-    "catalog_status": "matched",
-    "catalog_key": "code:S01522",
-    "catalog_name": "퀵드라이 9 탱크_BLACK_M",
-    "catalog_keys": [
-      "code:S01522"
-    ],
-    "catalog_product": "퀵드라이 9 탱크_BLACK",
-    "catalog_size": "M",
-    "catalog_method": "name_option",
-    "stock_name": "퀵드라이 9 탱크_BLACK_M",
-    "stock_barcode": "PC2STM01BLK000M",
-    "stock_match_exact": true
-  },
-  {
-    "retailer": "자사몰",
-    "mall_no": "",
-    "name": "퀵드라이 세미 오버핏 티셔츠",
-    "color": "블랙",
-    "size": "L",
-    "qty": 2,
-    "gross": 76000,
-    "payment": 19800,
-    "orders": 0,
-    "avg_unit": 9900,
-    "source_type": "상품",
-    "match_status": "검토필요",
-    "match_sku": "PB4TSM01BLK000L",
-    "standard_name": "퀵드라이 세미 오버핏 티셔츠 블랙 L",
-    "received_qty": 0,
-    "stock_qty": 52,
-    "qty_verified": true,
-    "items_verified": true,
-    "options_verified": true,
-    "payment_verified": true,
-    "gross_verified": true,
-    "source_order": "20261226-0000028",
-    "source_note": "Codex 앱 대화 019e4330 2026-12-28 재취합, 팀장 원문 대조. 원문 상품명 앞 (Family Sale). 주문 상태 취소완료이나 완료일 미확인(12/26·27 통계 환불 0) → 결제일 매출로 반영, 완료일 확인 후 완료일 매출에서 차감",
-    "daily": [
-      {
-        "date": "2026-12-26",
-        "qty": 2,
-        "gross": 76000,
-        "payment": 19800,
-        "orders": 0
-      }
-    ],
-    "catalog_status": "matched",
-    "catalog_key": "code:S00049",
-    "catalog_name": "퀵드라이 세미 오버핏 티셔츠_BLACK_L",
-    "catalog_keys": [
-      "code:S00049"
-    ],
-    "catalog_product": "퀵드라이 세미 오버핏 티셔츠_BLACK",
-    "catalog_size": "L",
-    "catalog_method": "name_option",
-    "stock_name": "퀵드라이 세미 오버핏 티셔츠_BLACK_L",
-    "stock_barcode": "PB4TSM01BLK000L",
-    "stock_match_exact": true
-  },
-  {
-    "retailer": "자사몰",
-    "mall_no": "",
-    "name": "퀵드라이 세미 오버핏 티셔츠",
-    "color": "화이트",
-    "size": "L",
-    "qty": 2,
-    "gross": 76000,
-    "payment": 19800,
-    "orders": 0,
-    "avg_unit": 9900,
-    "source_type": "상품",
-    "match_status": "검토필요",
-    "match_sku": "PB4TSM01WHT000L",
-    "standard_name": "퀵드라이 세미 오버핏 티셔츠 화이트 L",
-    "received_qty": 0,
-    "stock_qty": 106,
-    "qty_verified": true,
-    "items_verified": true,
-    "options_verified": true,
-    "payment_verified": true,
-    "gross_verified": true,
-    "source_order": "20261226-0000028",
-    "source_note": "Codex 앱 대화 019e4330 2026-12-28 재취합, 팀장 원문 대조. 원문 상품명 앞 (Family Sale). 주문 상태 취소완료이나 완료일 미확인(12/26·27 통계 환불 0) → 결제일 매출로 반영, 완료일 확인 후 완료일 매출에서 차감",
-    "daily": [
-      {
-        "date": "2026-12-26",
-        "qty": 2,
-        "gross": 76000,
-        "payment": 19800,
-        "orders": 0
-      }
-    ],
-    "catalog_status": "matched",
-    "catalog_key": "code:S00053",
-    "catalog_name": "퀵드라이 세미 오버핏 티셔츠_WHITE_L",
-    "catalog_keys": [
-      "code:S00053"
-    ],
-    "catalog_product": "퀵드라이 세미 오버핏 티셔츠_WHITE",
-    "catalog_size": "L",
-    "catalog_method": "name_option",
-    "stock_name": "퀵드라이 세미 오버핏 티셔츠_WHITE_L",
-    "stock_barcode": "PB4TSM01WHT000L",
-    "stock_match_exact": true
-  },
-  {
-    "retailer": "자사몰",
-    "mall_no": "",
-    "name": "TECH SWEAT 페이서스 후드",
-    "color": "",
-    "size": "S",
-    "qty": 1,
-    "gross": 65000,
-    "payment": 29900,
-    "orders": 0,
-    "avg_unit": 29900,
-    "source_type": "상품",
-    "match_status": "검토필요",
-    "match_sku": "PE4THU01BLK000S",
-    "standard_name": "TECH SWEAT 페이서스 후드  S",
-    "received_qty": 0,
-    "stock_qty": 20,
-    "qty_verified": true,
-    "items_verified": true,
-    "options_verified": true,
-    "payment_verified": true,
-    "gross_verified": true,
-    "source_order": "20261226-0000028",
-    "source_note": "Codex 앱 대화 019e4330 2026-12-28 재취합, 팀장 원문 대조. 원문 상품명 앞 (Family Sale). 주문 상태 취소완료이나 완료일 미확인(12/26·27 통계 환불 0) → 결제일 매출로 반영, 완료일 확인 후 완료일 매출에서 차감",
-    "daily": [
-      {
-        "date": "2026-12-26",
-        "qty": 1,
-        "gross": 65000,
-        "payment": 29900,
-        "orders": 0
-      }
-    ],
-    "catalog_status": "matched",
-    "catalog_key": "code:SKU0000202023",
-    "catalog_name": "TECH SWEAT 페이서스 후드 S",
-    "catalog_keys": [
-      "code:SKU0000202023"
-    ],
-    "catalog_product": "TECH SWEAT 페이서스 후드",
-    "catalog_size": "S",
-    "catalog_method": "name_option",
-    "stock_name": "TECH SWEAT 페이서스 후드 S",
-    "stock_barcode": "PE4THU01BLK000S",
-    "stock_match_exact": true
-  },
-  {
-    "retailer": "자사몰",
-    "mall_no": "",
-    "name": "퀵드라이 RUNNER`S FEET 티셔츠 차콜",
-    "color": "",
-    "size": "M",
-    "qty": 1,
-    "gross": 59000,
-    "payment": 9900,
-    "orders": 0,
-    "avg_unit": 9900,
-    "source_type": "상품",
-    "match_status": "검토필요",
-    "match_sku": "PE2TSM03CHA000M",
-    "standard_name": "퀵드라이 RUNNER`S FEET 티셔츠 차콜  M",
-    "received_qty": 0,
-    "stock_qty": 24,
-    "qty_verified": true,
-    "items_verified": true,
-    "options_verified": true,
-    "payment_verified": true,
-    "gross_verified": true,
-    "source_order": "20261226-0000028",
-    "source_note": "Codex 앱 대화 019e4330 2026-12-28 재취합, 팀장 원문 대조. 원문 상품명 앞 (Family Sale). 주문 상태 취소완료이나 완료일 미확인(12/26·27 통계 환불 0) → 결제일 매출로 반영, 완료일 확인 후 완료일 매출에서 차감",
-    "daily": [
-      {
-        "date": "2026-12-26",
-        "qty": 1,
-        "gross": 59000,
-        "payment": 9900,
-        "orders": 0
-      }
-    ],
-    "catalog_status": "matched",
-    "catalog_key": "code:SKU0000099909",
-    "catalog_name": "퀵드라이 RUNNER'S FEET 티셔츠 차콜 M",
-    "catalog_keys": [
-      "code:SKU0000099909"
-    ],
-    "catalog_product": "퀵드라이 RUNNER'S FEET 티셔츠 차콜",
-    "catalog_size": "M",
-    "catalog_method": "name_option",
-    "stock_name": "퀵드라이 RUNNER'S FEET 티셔츠 차콜 M",
-    "stock_barcode": "PE2TSM03CHA000M",
-    "stock_match_exact": true
-  },
-  {
-    "retailer": "자사몰",
-    "mall_no": "",
     "name": "ICE LITE 베이직 팬츠",
     "color": "블랙",
     "size": "L",
@@ -245354,10 +245008,10 @@
     "avg_unit": 55200,
     "source_type": "상품",
     "match_status": "검토필요",
-    "match_sku": "",
+    "match_sku": "PE4PLM01BLK000S",
     "standard_name": "TECH SWEAT 페이서스 웜업팬츠 X 명코치  S",
     "received_qty": 0,
-    "stock_qty": 0,
+    "stock_qty": 15,
     "qty_verified": true,
     "items_verified": true,
     "options_verified": true,
@@ -245374,13 +245028,18 @@
         "orders": 1
       }
     ],
-    "catalog_status": "unresolved",
-    "catalog_identity": {
-      "product": "TECHSWEAT페이서스웜업팬츠X명코치",
-      "color": "",
-      "size": "S"
-    },
-    "catalog_reason": "원본 색상 미기재"
+    "catalog_status": "matched",
+    "catalog_key": "code:SKU0000202028",
+    "catalog_name": "TECH SWEAT 페이서스 웜업팬츠 S",
+    "catalog_keys": [
+      "code:SKU0000202028"
+    ],
+    "catalog_product": "TECH SWEAT 페이서스 웜업팬츠",
+    "catalog_size": "S",
+    "catalog_method": "approved_alias",
+    "stock_name": "TECH SWEAT 페이서스 웜업팬츠 S",
+    "stock_barcode": "PE4PLM01BLK000S",
+    "stock_match_exact": true
   },
   {
     "retailer": "자사몰",
@@ -245781,18 +245440,18 @@
   {
     "retailer": "무신사",
     "mall_no": "",
-    "name": "[2PACK] 퀵드라이 세미오버핏 아치로고 티셔츠",
-    "color": "블랙",
-    "size": "L",
-    "qty": 1,
+    "name": "[2PACK] 퀵드라이 세미오버핏 아치로고 티셔츠 팩 결제액 (구성품 배분 제외)",
+    "color": "",
+    "size": "",
+    "qty": 0,
     "gross": 0,
     "payment": 47430,
     "orders": 1,
-    "avg_unit": 47430,
-    "source_type": "상품",
-    "match_status": "검토필요",
+    "avg_unit": 0,
+    "source_type": "정산조정",
+    "match_status": "비상품",
     "match_sku": "",
-    "standard_name": "[2PACK] 퀵드라이 세미오버핏 아치로고 티셔츠 블랙 L",
+    "standard_name": "[2PACK] 퀵드라이 세미오버핏 아치로고 티셔츠 팩 결제액 (구성품 배분 제외)",
     "received_qty": 0,
     "stock_qty": 0,
     "qty_verified": true,
@@ -245801,24 +245460,63 @@
     "payment_verified": true,
     "gross_verified": false,
     "source_order": "202612271810230006",
-    "source_note": "Codex 앱 대화 019e4330 2026-12-28 재취합, 팀장 원문 대조. 원문 옵션: 블랙 : L",
+    "source_note": "Codex 앱 대화 019e4330 2026-12-28 재취합, 팀장 원문 대조. 원문 옵션: 블랙 : L. 1팩 = 블랙 L 2장(대표님 2026-12-28 승인)",
     "daily": [
       {
         "date": "2026-12-27",
-        "qty": 1,
+        "qty": 0,
         "gross": 0,
         "payment": 47430,
         "orders": 1
       }
     ],
-    "style_no": "PC2TSM01-1",
-    "catalog_status": "unresolved",
-    "catalog_identity": {
-      "product": "2PACK퀵드라이세미오버핏아치로고티셔츠",
-      "color": "BLACK",
-      "size": "L"
-    },
-    "catalog_reason": "세트·팩 구성 확인"
+    "style_no": "PC2TSM01-1"
+  },
+  {
+    "retailer": "무신사",
+    "mall_no": "",
+    "name": "퀵드라이 세미오버핏 아치로고 티셔츠",
+    "color": "블랙",
+    "size": "L",
+    "qty": 2,
+    "gross": 0,
+    "payment": 0,
+    "orders": 0,
+    "avg_unit": 0,
+    "source_type": "팩분해",
+    "match_status": "검토필요",
+    "match_sku": "PC2TSM01BLK000L",
+    "standard_name": "퀵드라이 세미오버핏 아치로고 티셔츠 블랙 L",
+    "received_qty": 0,
+    "stock_qty": 135,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "payment_verified": false,
+    "gross_verified": false,
+    "source_order": "202612271810230006",
+    "source_note": "Codex 앱 대화 019e4330 2026-12-28 재취합, 팀장 원문 대조. 원문 옵션: 블랙 : L. 1팩 = 블랙 L 2장(대표님 2026-12-28 승인)",
+    "daily": [
+      {
+        "date": "2026-12-27",
+        "qty": 2,
+        "gross": 0,
+        "payment": 0,
+        "orders": 0
+      }
+    ],
+    "catalog_status": "matched",
+    "catalog_key": "code:S01551",
+    "catalog_name": "퀵드라이 세미오버핏 아치로고 티셔츠_BLACK_L",
+    "catalog_keys": [
+      "code:S01551"
+    ],
+    "catalog_product": "퀵드라이 세미오버핏 아치로고 티셔츠_BLACK",
+    "catalog_size": "L",
+    "catalog_method": "name_option",
+    "stock_name": "퀵드라이 세미오버핏 아치로고 티셔츠_BLACK_L",
+    "stock_barcode": "PC2TSM01BLK000L",
+    "stock_match_exact": true
   },
   {
     "retailer": "무신사",
@@ -246175,6 +245873,98 @@
     "catalog_method": "name_option",
     "stock_name": "ESSENTIAL HEAT 기모 러닝팬츠 2XL",
     "stock_barcode": "PD4PLM01BLK02XL",
+    "stock_match_exact": true
+  },
+  {
+    "retailer": "글로리어스워커",
+    "mall_no": "",
+    "name": "ESSENTIAL HEAT 기모 러닝 후드",
+    "color": "",
+    "size": "2XL",
+    "qty": 1,
+    "gross": 79000,
+    "payment": 55300,
+    "orders": 0,
+    "avg_unit": 55300,
+    "source_type": "단품",
+    "match_status": "검토필요",
+    "match_sku": "PD4THM01BLK02XL",
+    "standard_name": "ESSENTIAL HEAT 기모 러닝 후드  2XL",
+    "received_qty": 0,
+    "stock_qty": 45,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "payment_verified": true,
+    "gross_verified": true,
+    "source_order": "20261227-0000084",
+    "source_note": "주문·옵션: Codex 앱 대화 019e4330 2026-12-28 추가 확인분. 금액: 공급사 화면 비공개로 대표님 확정 판매가 55,300(2026-12-28). 원문: Essential Heat Running Hoodie_Black 사이즈 : 2XL",
+    "daily": [
+      {
+        "date": "2026-12-27",
+        "qty": 1,
+        "gross": 79000,
+        "payment": 55300,
+        "orders": 0
+      }
+    ],
+    "catalog_status": "matched",
+    "catalog_key": "code:SKU0000008864",
+    "catalog_name": "ESSENTIAL HEAT 기모 러닝 후드 2XL",
+    "catalog_keys": [
+      "code:SKU0000008864"
+    ],
+    "catalog_product": "ESSENTIAL HEAT 기모 러닝 후드",
+    "catalog_size": "2XL",
+    "catalog_method": "name_option",
+    "stock_name": "ESSENTIAL HEAT 기모 러닝 후드 2XL",
+    "stock_barcode": "PD4THM01BLK02XL",
+    "stock_match_exact": true
+  },
+  {
+    "retailer": "글로리어스워커",
+    "mall_no": "",
+    "name": "QUICKDRY 러닝 롱슬리브",
+    "color": "블랙",
+    "size": "M",
+    "qty": 1,
+    "gross": 59000,
+    "payment": 39900,
+    "orders": 1,
+    "avg_unit": 39900,
+    "source_type": "단품",
+    "match_status": "검토필요",
+    "match_sku": "PD4TLM01BLK000M",
+    "standard_name": "QUICKDRY 러닝 롱슬리브 블랙 M",
+    "received_qty": 0,
+    "stock_qty": 61,
+    "qty_verified": true,
+    "items_verified": true,
+    "options_verified": true,
+    "payment_verified": true,
+    "gross_verified": true,
+    "source_order": "20261224-0000161",
+    "source_note": "주문·옵션: Codex 앱 대화 019e4330 2026-12-28 추가 확인분. 금액: 공급사 화면 비공개로 대표님 확정 판매가 39,900(2026-12-28). 원문: Quickdry Running Long Sleeve_Black 사이즈 : M. 주문 목록 교환 열 1 표시",
+    "daily": [
+      {
+        "date": "2026-12-24",
+        "qty": 1,
+        "gross": 59000,
+        "payment": 39900,
+        "orders": 1
+      }
+    ],
+    "catalog_status": "matched",
+    "catalog_key": "code:SKU0000008849",
+    "catalog_name": "QUICKDRY 러닝 롱슬리브 블랙 M",
+    "catalog_keys": [
+      "code:SKU0000008849"
+    ],
+    "catalog_product": "QUICKDRY 러닝 롱슬리브 블랙",
+    "catalog_size": "M",
+    "catalog_method": "name_option",
+    "stock_name": "QUICKDRY 러닝 롱슬리브 블랙 M",
+    "stock_barcode": "PD4TLM01BLK000M",
     "stock_match_exact": true
   }
 ]
