@@ -248722,51 +248722,5 @@
     "catalog_product": "ESSENTIAL HEAT 기모 러닝 후드",
     "catalog_size": "2XL",
     "catalog_method": "name_option"
-  },
-  {
-    "retailer": "글로리어스워커",
-    "mall_no": "",
-    "name": "QUICKDRY 러닝 롱슬리브",
-    "color": "블랙",
-    "size": "M",
-    "qty": 1,
-    "gross": 59000,
-    "payment": 39900,
-    "orders": 1,
-    "avg_unit": 39900,
-    "source_type": "단품",
-    "match_status": "검토필요",
-    "match_sku": "PD4TLM01BLK000M",
-    "standard_name": "QUICKDRY 러닝 롱슬리브 블랙 M",
-    "received_qty": 0,
-    "stock_qty": 60,
-    "qty_verified": true,
-    "items_verified": true,
-    "options_verified": true,
-    "payment_verified": true,
-    "gross_verified": true,
-    "source_order": "20261224-0000161",
-    "source_note": "주문·옵션: Codex 앱 대화 019e4330 2026-12-28 추가 확인분. 금액: 공급사 화면 비공개로 대표님 확정 판매가 39,900(2026-12-28). 원문: Quickdry Running Long Sleeve_Black 사이즈 : M. 주문 목록 교환 열 1 표시",
-    "daily": [
-      {
-        "date": "2026-12-24",
-        "qty": 1,
-        "gross": 59000,
-        "payment": 39900,
-        "orders": 1
-      }
-    ],
-    "stock_name": "QUICKDRY 러닝 롱슬리브 블랙 M",
-    "stock_barcode": "PD4TLM01BLK000M",
-    "stock_match_exact": true,
-    "catalog_status": "matched",
-    "catalog_key": "code:SKU0000008849",
-    "catalog_name": "QUICKDRY 러닝 롱슬리브 블랙 M",
-    "catalog_keys": [
-      "code:SKU0000008849"
-    ],
-    "catalog_product": "QUICKDRY 러닝 롱슬리브 블랙",
-    "catalog_size": "M",
-    "catalog_method": "name_option"
   }
 ]
