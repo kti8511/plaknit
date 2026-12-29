@@ -45526,5 +45526,237 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "status": "sales_updated",
+    "excluded_retailers": [],
+    "pending_details": [
+      {
+        "retailer": "자사몰",
+        "reason": "통계 환불합계 204,900의 원 주문·구성 미확인, 미차감"
+      }
+    ],
+    "refund_review_status": "weekly_refund_pending",
+    "notes": [
+      "Codex 앱 대화 019e4330 2026-12-29 09:17 KST 취합, 팀장 원문 대조.",
+      "검사: 팀장(Claude) 직접(2026-12-10 대표님 지시).",
+      "자사몰은 주문 상세 기준 152,600(통계 결제합계 158,600, 배송비 6,000 차이).",
+      "자사몰 통계 환불 204,900은 원 주문·구성 미확인으로 미차감. 20261226-0000028(155,000)은 재차감 금지."
+    ],
+    "not_completed_refunds_excluded": [],
+    "retailers": [
+      {
+        "retailer": "자사몰",
+        "payment": 152600,
+        "qty": 2,
+        "gross": 218000,
+        "orders": 1,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "통계 > 매출분석 > 일별 매출(주문 1, 품목 2, 상품구매 218,000, 배송비 6,000, 할인 65,400, 쿠폰 0, 결제합계 158,600, 환불합계 204,900, 순매출 -46,300) 및 주문 상세. 주문 상세 결제합계 152,600(배송비 0) 기준 반영.",
+        "refund_review_status": "통계 환불합계 204,900: 원 주문·구성 미확인이라 미차감(보고). 20261226-0000028(155,000)은 12/26 매출에서 이미 제외돼 재차감 금지.",
+        "items": [
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑 X 명코치",
+            "color": "",
+            "size": "S",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 76300,
+            "orders": 1,
+            "source_order": "20261228-0000012"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑 X 명코치",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 109000,
+            "payment": 76300,
+            "orders": 0,
+            "source_order": "20261228-0000012"
+          }
+        ]
+      },
+      {
+        "retailer": "무신사",
+        "payment": 144420,
+        "qty": 4,
+        "gross": 0,
+        "orders": 4,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "상품별 매출통계 과세 열(합계 4개 144,420, 결제금액 열 139,770) 및 같은 세션 주문내역 4건.",
+        "refund_review_status": "통계 음수 행 2개(-68,170) 반영 완료. 재차감 금지. 원 주문·옵션 미확인.",
+        "gross_verified": false,
+        "items": [
+          {
+            "name": "퀵드라이 세미 오버핏 티셔츠",
+            "color": "화이트",
+            "size": "L",
+            "qty": 3,
+            "gross": 0,
+            "payment": 80565,
+            "orders": 1,
+            "source_order": "202612282335460002"
+          },
+          {
+            "name": "퀵드라이 세미 오버핏 티셔츠",
+            "color": "블랙",
+            "size": "XXL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 26855,
+            "orders": 1,
+            "source_order": "202612282145150004"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "XL",
+            "qty": 1,
+            "gross": 0,
+            "payment": 52585,
+            "orders": 1,
+            "source_order": "202612281715160003"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "M",
+            "qty": 1,
+            "gross": 0,
+            "payment": 52585,
+            "orders": 1,
+            "source_order": "202612281236510002"
+          },
+          {
+            "name": "TECH SWEAT 크루 그래픽 맨투맨(기모버전) 통계 음수 반품 (옵션 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": -1,
+            "gross": 0,
+            "payment": -29460,
+            "orders": 0,
+            "source_order": null
+          },
+          {
+            "name": "[헤비쮸리] TECH SWEAT 피그먼트 빈티지 조거팬츠 (베이직) 통계 음수 반품 (옵션 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": -1,
+            "gross": 0,
+            "payment": -38710,
+            "orders": 0,
+            "source_order": null
+          }
+        ]
+      },
+      {
+        "retailer": "29cm",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "12/28 주문 조회 0건",
+        "refund_review_status": "주간 취합 대기(2026-12-28 주간 환불·취소 취합은 브라우저 미연결로 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "4XR",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "12/28 주문 조회 0건",
+        "refund_review_status": "주간 취합 대기(2026-12-28 주간 환불·취소 취합은 브라우저 미연결로 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "애슬러",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "12/28 주문 조회 0건",
+        "refund_review_status": "주간 취합 대기(2026-12-28 주간 환불·취소 취합은 브라우저 미연결로 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "ABC마트",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "12/28 주문 조회 0건",
+        "refund_review_status": "주간 취합 대기(2026-12-28 주간 환불·취소 취합은 브라우저 미연결로 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "롯데온",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "12/28 주문 조회 0건",
+        "refund_review_status": "주간 취합 대기(2026-12-28 주간 환불·취소 취합은 브라우저 미연결로 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "러너블",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "12/28 주문 조회 0건",
+        "refund_review_status": "주간 취합 대기(2026-12-28 주간 환불·취소 취합은 브라우저 미연결로 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "글로리어스워커",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "12/28 주문 조회 0건 (전체·한국어 쇼핑몰·런업 선택)",
+        "refund_review_status": "주간 취합 대기(2026-12-28 주간 환불·취소 취합은 브라우저 미연결로 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      }
+    ]
   }
 ]
