@@ -30134,7 +30134,8 @@
         "options_verified": true,
         "orders_verified": true,
         "source": "전체 주문 조회 12/1 검색 결과 없음; 반품 탭 12/1 완료건 없음",
-        "refunds_verified": true
+        "refunds_verified": true,
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음."
       },
       {
         "retailer": "애슬러",
@@ -30176,7 +30177,8 @@
         "options_verified": true,
         "orders_verified": true,
         "source": "대표님 2026-12-02 확인: 12/1 주문 없음",
-        "refunds_verified": false
+        "refunds_verified": false,
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음."
       },
       {
         "retailer": "러너블",
@@ -31061,8 +31063,8 @@
       },
       {
         "retailer": "29cm",
-        "payment": 27120,
-        "qty": 1,
+        "payment": 10204,
+        "qty": 0,
         "gross": 31900,
         "orders": 1,
         "qty_verified": true,
@@ -31084,8 +31086,19 @@
             "option_quantities": null,
             "source_order": "ORD20261202-9474162",
             "source_order_item": null
+          },
+          {
+            "name": "퀵드라이 짐나시",
+            "color": "옐로우",
+            "size": "L",
+            "qty": -1,
+            "gross": 0,
+            "payment": -16916,
+            "orders": 0,
+            "source_order": "ORD20261119-0342553"
           }
-        ]
+        ],
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료 반품 ORD20261119-0342553 차감 완료."
       },
       {
         "retailer": "ABC마트",
@@ -31163,7 +31176,8 @@
         "items_verified": true,
         "orders_verified": true,
         "source": "대표님2026-12-03 확인: 12/2매출없음; 열린 공급사 주문목록도0건",
-        "refunds_verified": false
+        "refunds_verified": false,
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음."
       }
     ],
     "excluded_retailers": [],
@@ -31666,8 +31680,8 @@
       },
       {
         "retailer": "29cm",
-        "payment": 16915,
-        "qty": 1,
+        "payment": -70285,
+        "qty": 0,
         "gross": 19900,
         "orders": 1,
         "qty_verified": true,
@@ -31687,8 +31701,19 @@
             "option_quantities": null,
             "source_order": "ORD20261203-0078407",
             "source_order_item": null
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "S",
+            "qty": -1,
+            "gross": 0,
+            "payment": -87200,
+            "orders": 0,
+            "source_order": "ORD20261122-3801122"
           }
-        ]
+        ],
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료 반품 ORD20261122-3801122 차감 완료."
       },
       {
         "retailer": "ABC마트",
@@ -31766,7 +31791,8 @@
         "orders_verified": true,
         "options_verified": true,
         "source": "대표님 2026-12-04 확인: 12/3주문 없음. 추가조회하지않음.",
-        "items": []
+        "items": [],
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음."
       }
     ],
     "excluded_retailers": [],
@@ -32176,7 +32202,8 @@
             "source_order_item": null,
             "option_quantities": null
           }
-        ]
+        ],
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음."
       },
       {
         "retailer": "4XR",
@@ -32260,7 +32287,8 @@
         "options_verified": true,
         "item_payments_verified": true,
         "source": "대표님2026-12-07 확인: 대상기간 매출 없음. 캡차 및 추가조회 중지.",
-        "items": []
+        "items": [],
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음."
       }
     ],
     "excluded_retailers": [],
@@ -32545,7 +32573,8 @@
         "options_verified": true,
         "item_payments_verified": true,
         "source": "주문배송 전체주문조회12/4~6 실판매액. 적립금 선할인 중복차감하지않음.",
-        "items": []
+        "items": [],
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음."
       },
       {
         "retailer": "4XR",
@@ -32629,7 +32658,8 @@
         "options_verified": true,
         "item_payments_verified": true,
         "source": "대표님2026-12-07 확인: 대상기간 매출 없음. 캡차 및 추가조회 중지.",
-        "items": []
+        "items": [],
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음."
       }
     ],
     "excluded_retailers": [],
@@ -32995,7 +33025,8 @@
             "source_order_item": null,
             "option_quantities": null
           }
-        ]
+        ],
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음."
       },
       {
         "retailer": "4XR",
@@ -33092,7 +33123,8 @@
         "options_verified": true,
         "item_payments_verified": true,
         "source": "대표님2026-12-07 확인: 대상기간 매출 없음. 캡차 및 추가조회 중지.",
-        "items": []
+        "items": [],
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음."
       }
     ],
     "excluded_retailers": [],
@@ -33467,7 +33499,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "대표님 지정 조회",
-        "refund_review_status": "반품 탭 조회 완료: 대상일 완료 기록 없음, 최신 완료일 2026-12-03",
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음.",
         "items": [
           {
             "name": "퀵드라이 세미오버핏 아치로고 티셔츠",
@@ -33554,7 +33586,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "대표님 매출 없음 확인",
-        "refund_review_status": "month_end_data_pending",
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음.",
         "items": []
       },
       {
@@ -33943,7 +33975,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "주문/배송 > 전체 주문 조회",
-        "refund_review_status": "agy 환불·취소 완료건 조회 보류(agy 브라우저 미연결). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음."
       },
       {
         "retailer": "글로리어스워커",
@@ -33957,7 +33989,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "영업관리 > 전체 주문 조회 0건",
-        "refund_review_status": "환불·취소 완료건 없음(대표님 2026-12-16 확인)"
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음."
       },
       {
         "retailer": "4XR",
@@ -34315,7 +34347,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "주문/배송 > 전체 주문 조회",
-        "refund_review_status": "agy 환불·취소 완료건 조회 보류(Antigravity 앱 꺼짐, agy 한도). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음."
       },
       {
         "retailer": "ABC마트",
@@ -34391,7 +34423,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "공급사 주문 조회 0건",
-        "refund_review_status": "환불·취소 완료건 없음(대표님 2026-12-16 확인)"
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음."
       },
       {
         "retailer": "애슬러",
@@ -34753,7 +34785,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "주문/배송 > 전체 주문 조회(주문일 2026-12-10, 실판매액)",
-        "refund_review_status": "환불·취소 완료건 미조회(12/11 10:00 기준 agy 결과 파일 없음). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음."
       },
       {
         "retailer": "ABC마트",
@@ -34795,7 +34827,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "영업관리 > 전체 주문 조회 0건",
-        "refund_review_status": "환불·취소 완료건 없음(대표님 2026-12-16 확인)"
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음."
       },
       {
         "retailer": "애슬러",
@@ -35133,7 +35165,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "주문/배송 > 전체 주문 조회(주문일, 실판매액)",
-        "refund_review_status": "환불·취소 완료건 미조회(12/14 09:38 Antigravity 앱 꺼짐, agy 결과 없음). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음."
       },
       {
         "retailer": "4XR",
@@ -35247,7 +35279,7 @@
         "item_payments_verified": true,
         "qty_basis": "원본 2개(세트 1) 구성품 환산 3개",
         "source": "영업관리 > 전체 주문 조회 > 주문 상품 상세(주문·옵션). 금액은 공급사 화면 비공개(****)로 대표님 2026-12-14 제공 판매가(Top 76,300 / Top SET 122,200) 적용.",
-        "refund_review_status": "환불·취소 완료건 없음(대표님 2026-12-16 확인)"
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음."
       },
       {
         "retailer": "ABC마트",
@@ -35569,7 +35601,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "주문/배송 > 전체 주문 조회(주문일, 실판매액)",
-        "refund_review_status": "환불·취소 완료건 미조회(12/14 09:38 Antigravity 앱 꺼짐, agy 결과 없음). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음."
       },
       {
         "retailer": "4XR",
@@ -36073,7 +36105,7 @@
         "item_payments_verified": true,
         "qty_basis": "원본 19개(세트 12) 구성품 환산 31개",
         "source": "영업관리 > 전체 주문 조회 > 주문 상품 상세(주문·옵션). 금액은 공급사 화면 비공개(****)로 대표님 2026-12-14 제공 판매가(Top 76,300 / Top SET 122,200) 적용.",
-        "refund_review_status": "환불·취소 완료건 없음(대표님 2026-12-16 확인)"
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음."
       },
       {
         "retailer": "ABC마트",
@@ -36607,7 +36639,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "주문/배송 > 전체 주문 조회(주문일, 실판매액)",
-        "refund_review_status": "환불·취소 완료건 미조회(12/14 09:38 Antigravity 앱 꺼짐, agy 결과 없음). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음."
       },
       {
         "retailer": "4XR",
@@ -37151,7 +37183,7 @@
         "item_payments_verified": true,
         "qty_basis": "원본 21개(세트 13) 구성품 환산 34개",
         "source": "영업관리 > 전체 주문 조회 > 주문 상품 상세(주문·옵션). 금액은 공급사 화면 비공개(****)로 대표님 2026-12-14 제공 판매가(Top 76,300 / Top SET 122,200) 적용.",
-        "refund_review_status": "환불·취소 완료건 없음(대표님 2026-12-16 확인)"
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음."
       },
       {
         "retailer": "ABC마트",
@@ -37449,7 +37481,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "주문/배송 > 전체 주문 조회(주문일 2026-12-14, 실판매액). 주문번호 미표시 1행은 임의 연결하지 않음.",
-        "refund_review_status": "환불·취소 완료건 미조회(12/15 09:38 Antigravity 앱 꺼짐, agy 결과 없음). 완료 환불 미차감, 확인 후 완료일 기준 반영.",
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음.",
         "items": [
           {
             "name": "퀵드라이 셔링 티셔츠 화이트",
@@ -37581,17 +37613,17 @@
       },
       {
         "retailer": "글로리어스워커",
-        "payment": 2070700,
-        "qty": 31,
-        "gross": 3079000,
-        "orders": 22,
+        "payment": 1948500,
+        "qty": 29,
+        "gross": 2891000,
+        "orders": 21,
         "items_verified": true,
         "paid_qty_verified": true,
         "options_verified": true,
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "영업관리 > 전체 주문 조회(쇼핑몰 전체·런업 포함, 22건) > 주문 상품 상세. 금액은 공급사 화면 비공개(****)로 대표님 제공 판매가(2026-12-14 이미지: Top 76,300 / Top SET 122,200 / Running Pants 55,300) 적용. 실결제액 검증은 아님.",
-        "refund_review_status": "환불·취소 완료건 없음(대표님 2026-12-16 확인)",
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음.",
         "paid_qty": 22,
         "qty_basis": "원본 22개(세트 9) 구성품 환산 31개",
         "items": [
@@ -37833,36 +37865,6 @@
             "gross": 188000,
             "payment": 122200,
             "orders": 1,
-            "source_order": "20261214-0000198"
-          },
-          {
-            "name": "ESSENTIAL HEAT 올인원 러닝탑",
-            "color": "",
-            "size": "L",
-            "qty": 1,
-            "gross": 0,
-            "payment": 0,
-            "orders": 0,
-            "source_order": "20261214-0000198"
-          },
-          {
-            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
-            "color": "",
-            "size": "L",
-            "qty": 1,
-            "gross": 0,
-            "payment": 0,
-            "orders": 0,
-            "source_order": "20261214-0000198"
-          },
-          {
-            "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
-            "color": "",
-            "size": "",
-            "qty": 0,
-            "gross": 188000,
-            "payment": 122200,
-            "orders": 1,
             "source_order": "20261214-0000189"
           },
           {
@@ -38024,7 +38026,8 @@
       "2026-12-16 보완: 롯데온 0건 확인, 무신사 맨투맨 2개 금액을 개당 29,980원으로 나눔(합계 불변).",
       "2026-12-16 보완: 글로리어스워커 22주문 2,070,700원 반영(대표님 배포 지시). 쇼핑몰 전체 조건으로 재조회해 런업 주문 포함.",
       "대표님 2026-12-16 확인: 러너블 12/14 매출 없음, 러너블·글로리어스워커 환불 없음.",
-      "2026-12-18 보완: 자사몰 통계 환불 99,900원(20261213-0000082 세트 취소완료 12/14)을 상품 행으로 차감. 자사몰 651,300 → 551,400(통계 순매출과 일치)."
+      "2026-12-18 보완: 자사몰 통계 환불 99,900원(20261213-0000082 세트 취소완료 12/14)을 상품 행으로 차감. 자사몰 651,300 → 551,400(통계 순매출과 일치).",
+      "글로리어스워커 런업 주문 20261214-0000198(러닝탑 세트 122,200)은 취소완료라 매출에서 제외. 환불완료 2026-12-15 11:46(C20261215-0010719). 몰 조회로 확인(2026-12-31), 재차감 금지."
     ],
     "not_completed_refunds_excluded": []
   },
@@ -38037,7 +38040,8 @@
     "notes": [
       "Codex 앱 대화 019e4330 취합(2026-12-16 09:08 KST 대표님 진행 지시, 09:26 답), 팀장이 같은 대화 브라우저 조회 원문과 1원 단위 대조.",
       "검사: 팀장(Claude) 직접(2026-12-10 대표님 지시).",
-      "대표님 2026-12-16 확인: 자사몰 29,400원 외 환불·취소 완료건 없음."
+      "대표님 2026-12-16 확인: 자사몰 29,400원 외 환불·취소 완료건 없음.",
+      "글로리어스워커 런업 주문 20261215-0000109(러닝탑 세트 122,200)은 취소완료라 매출에서 제외. 환불완료 2026-12-16 14:31(C20261216-0010738). 몰 조회로 확인(2026-12-31), 재차감 금지."
     ],
     "not_completed_refunds_excluded": [],
     "retailers": [
@@ -38286,7 +38290,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "주문/배송 > 전체 주문 조회 0건(주문일 2026-12-15)",
-        "refund_review_status": "환불·취소 완료건 없음(대표님 2026-12-16 확인)"
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음."
       },
       {
         "retailer": "4XR",
@@ -38360,17 +38364,17 @@
       },
       {
         "retailer": "글로리어스워커",
-        "payment": 1806900,
-        "qty": 28,
-        "gross": 2643000,
-        "orders": 18,
+        "payment": 1684700,
+        "qty": 26,
+        "gross": 2455000,
+        "orders": 17,
         "items_verified": true,
         "paid_qty_verified": true,
         "options_verified": true,
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "영업관리 > 전체 주문 조회 > 주문 상품 상세(주문·옵션, 18주문). 금액은 공급사 화면 비공개(****)로 대표님 제공 판매가(2026-12-14 이미지: Top 76,300 / Top SET 122,200 / Hoodie SET 102,700, 2026-12-16 확정: 롱슬리브 웜그레이 39,900) 적용. 실결제액 검증은 아님.",
-        "refund_review_status": "환불·취소 완료건 없음(대표님 2026-12-16 확인)",
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음.",
         "paid_qty": 19,
         "qty_basis": "원본 19개(세트 9) 구성품 환산 28개",
         "items": [
@@ -38593,36 +38597,6 @@
             "payment": 0,
             "orders": 0,
             "source_order": "20261215-0000122"
-          },
-          {
-            "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
-            "color": "",
-            "size": "",
-            "qty": 0,
-            "gross": 188000,
-            "payment": 122200,
-            "orders": 1,
-            "source_order": "20261215-0000109"
-          },
-          {
-            "name": "ESSENTIAL HEAT 올인원 러닝탑",
-            "color": "",
-            "size": "S",
-            "qty": 1,
-            "gross": 0,
-            "payment": 0,
-            "orders": 0,
-            "source_order": "20261215-0000109"
-          },
-          {
-            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
-            "color": "",
-            "size": "M",
-            "qty": 1,
-            "gross": 0,
-            "payment": 0,
-            "orders": 0,
-            "source_order": "20261215-0000109"
           },
           {
             "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
@@ -38996,7 +38970,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "주문/배송 > 전체 주문 조회 0건(주문일 2026-12-16)",
-        "refund_review_status": "환불·취소 완료건 미조회(12/17 09:37 Antigravity 앱 꺼짐, agy 결과 없음. codex도 대표님 지시로 조회 안 함). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음."
       },
       {
         "retailer": "4XR",
@@ -39080,7 +39054,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "영업관리 > 전체 주문 조회(쇼핑몰 전체·런업 포함, 13건: 한국어 쇼핑몰 11·런업 2) > 주문 상품 상세. 금액은 공급사 화면 비공개(****)로 대표님 제공 판매가(2026-12-14 이미지: Top 76,300 / Top SET 122,200) 적용. 실결제액 검증은 아님.",
-        "refund_review_status": "환불·취소 완료건 미조회(12/17 09:37 Antigravity 앱 꺼짐, agy 결과 없음. codex도 대표님 지시로 조회 안 함). 완료 환불 미차감, 확인 후 완료일 기준 반영.",
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음.",
         "paid_qty": 13,
         "qty_basis": "원본 13개(세트 4) 구성품 환산 17개",
         "items": [
@@ -39617,7 +39591,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "주문/배송 > 전체 주문 조회 1건(ORD20261217-8662740, 판매가 68,000 - 쿠폰 10,200 = 57,800)",
-        "refund_review_status": "환불·취소 완료건 미조회(12/18 agy 결과 파일 없음, Antigravity 앱 사용 중지). 완료 환불 미차감, 확인 후 완료일 기준 반영.",
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음.",
         "items": [
           {
             "name": "TECH SWEAT 피그먼트 소프트 빈티지 조거팬츠(베이직)",
@@ -39713,7 +39687,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "영업관리 > 전체 주문 조회(쇼핑몰 전체·런업 포함, 4건: 한국어 쇼핑몰 2·런업 2) > 주문 상품 상세. 금액은 공급사 화면 비공개(****)로 대표님 제공 판매가(2026-12-14 이미지: Top 76,300 / Top SET 122,200) 적용. 실결제액 검증은 아님.",
-        "refund_review_status": "환불·취소 완료건 미조회(12/18 agy 결과 파일 없음, Antigravity 앱 사용 중지). 완료 환불 미차감, 확인 후 완료일 기준 반영.",
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음.",
         "paid_qty": 5,
         "qty_basis": "원본 5개(세트 2) 구성품 환산 7개",
         "items": [
@@ -40259,7 +40233,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "주문/배송 > 전체 주문 조회 0건(2026-12-18~20 주문 6개 중 19일 없음)",
-        "refund_review_status": "주간 취합 대기(2026-12-21 주간 환불·취소 취합이 브라우저 미연결로 신규 조회 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음."
       },
       {
         "retailer": "4XR",
@@ -40343,7 +40317,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "영업관리 > 전체 주문 조회(쇼핑몰 전체·런업 선택, 18~20일 18건 중 19일 2건) > 주문 상품 상세. 금액은 공급사 화면 비공개(****)로 대표님 제공 판매가(Top 76,300 / Top SET 122,200 / Hoodie SET 102,700) 적용. 실결제액 검증은 아님.",
-        "refund_review_status": "주간 취합 대기(2026-12-21 주간 환불·취소 취합이 브라우저 미연결로 신규 조회 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영.",
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음.",
         "paid_qty": 2,
         "qty_basis": "원본 2개(세트 1) 구성품 환산 3개",
         "items": [
@@ -40719,7 +40693,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "주문/배송 > 전체 주문 조회 20일 2주문 3행(실판매액 = 판매가 - 쿠폰, 적립금 선할인 0)",
-        "refund_review_status": "주간 취합 대기(2026-12-21 주간 환불·취소 취합이 브라우저 미연결로 신규 조회 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영.",
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음.",
         "items": [
           {
             "name": "타이다잉 러닝삭스 블랙",
@@ -40835,7 +40809,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "영업관리 > 전체 주문 조회(쇼핑몰 전체·런업 선택, 20일 6건) > 주문 상품 상세. 금액은 공급사 화면 비공개(****)로 대표님 제공 판매가 적용. 20261220-0000125는 목록 상품명 \"외 1건\"이나 공급사 상세 1품목만 표시돼 1품목만 반영.",
-        "refund_review_status": "주간 취합 대기(2026-12-21 주간 환불·취소 취합이 브라우저 미연결로 신규 조회 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영.",
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음.",
         "paid_qty": 6,
         "qty_basis": "원본 6개(세트 4) 구성품 환산 10개",
         "items": [
@@ -41254,7 +41228,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "주문/배송 > 전체 주문 조회 18일 2주문 3행(실판매액 = 판매가 - 쿠폰, 적립금 별도)",
-        "refund_review_status": "주간 취합 대기(2026-12-21 주간 환불·취소 취합이 브라우저 미연결로 신규 조회 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영.",
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음.",
         "items": [
           {
             "name": "ESSENTIAL HEAT 기모 러닝팬츠",
@@ -41370,7 +41344,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "영업관리 > 전체 주문 조회(쇼핑몰 전체·런업 선택, 공급사 주문일 18일 10건: 한국어 쇼핑몰 7, 런업 3) > 주문 상품 상세. 금액은 공급사 화면 비공개(****)로 대표님 제공 판매가(Top 76,300 / Top SET 122,200 / Hoodie SET 102,700) 적용. 실결제액 검증은 아님.",
-        "refund_review_status": "주간 취합 대기(2026-12-21 주간 환불·취소 취합이 브라우저 미연결로 신규 조회 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영.",
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음.",
         "paid_qty": 10,
         "qty_basis": "원본 10개(세트 5) 구성품 환산 15개",
         "items": [
@@ -41809,7 +41783,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "주문/배송 > 전체 주문 조회 21일 2주문(실판매액). 취소 표시 ORD20261221-1558581(러닝탑 XL)은 수량·실판매액 0으로 반영 안 함.",
-        "refund_review_status": "주간 취합 대기(2026-12-21 주간 환불·취소 취합이 브라우저 미연결로 신규 조회 보류, 다음 주간 취합 2026-12-28). 완료 환불 미차감, 확인 후 완료일 기준 반영.",
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음.",
         "items": [
           {
             "name": "ESSENTIAL HEAT 기모 러닝팬츠",
@@ -41915,7 +41889,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "영업관리 > 전체 주문 조회(전체·기본몰·런업 선택, 21일 5건: 기본몰 5, 런업 0) > 주문 상품 상세. 금액은 공급사 화면 비공개로 대표님 제공 판매가(Top 76,300 / Top SET 122,200) 적용(2026-12-22 행사 연장 지시). 실결제액 검증은 아님.",
-        "refund_review_status": "주간 취합 대기(2026-12-21 주간 환불·취소 취합이 브라우저 미연결로 신규 조회 보류, 다음 주간 취합 2026-12-28). 완료 환불 미차감, 확인 후 완료일 기준 반영.",
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음.",
         "paid_qty": 5,
         "qty_basis": "원본 5개(세트 3) 구성품 환산 8개",
         "items": [
@@ -42043,15 +42017,15 @@
       "Codex 앱 대화 019e4330 자동화 취합(2026-12-23 10:06 KST 저장), 팀장이 같은 대화 브라우저 조회 원문과 1원 단위 대조.",
       "검사: 팀장(Claude) 직접(2026-12-10 대표님 지시).",
       "자사몰은 적립금 10,520·네이버포인트 228,200을 결제수단으로 보아 포함한 1,371,680(주문 상세 = 통계 결제합계).",
-      "자사몰 통계 환불 164,400은 원 주문 미확인으로 미차감.",
-      "자사몰·무신사 외 채널 환불·취소 완료건은 주간 취합 대기."
+      "자사몰·무신사 외 채널 환불·취소 완료건은 주간 취합 대기.",
+      "자사몰 통계 환불합계 164,400 = 20261209-0000054 82,200 + 20261210-0000062 82,200, 차감 완료(2026-12-31)."
     ],
     "not_completed_refunds_excluded": [],
     "retailers": [
       {
         "retailer": "자사몰",
-        "payment": 1371680,
-        "qty": 40,
+        "payment": 1207280,
+        "qty": 38,
         "gross": 2667800,
         "orders": 13,
         "items_verified": true,
@@ -42060,7 +42034,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "통계 > 매출분석 > 일별 매출(주문 13, 품목 32, 상품구매 2,667,800, 배송비 9,000, 할인 1,283,200, 쿠폰 21,920, 결제합계 1,371,680, 환불합계 164,400, 순매출 1,207,280) 및 결제일 전체 주문·주문 상세. 주문 상세 결제액(상품 할인 후 - 쿠폰 + 배송비)과 통계 결제합계 일치. 결제합계 = 실결제 1,132,960 + 적립금 10,520 + 네이버포인트 228,200(결제수단이라 매출에 포함).",
-        "refund_review_status": "통계 환불합계 164,400원은 원 주문 미확인으로 차감 안 함(추정 금지, 대표님께 보고). 완료 환불은 주간 취합 대기.",
+        "refund_review_status": "통계 환불합계 164,400 = 20261209-0000054 82,200 + 20261210-0000062 82,200, 차감 완료(2026-12-31).",
         "items": [
           {
             "name": "QUICKDRY 러닝 롱슬리브 블랙",
@@ -42521,6 +42495,46 @@
             "payment": -21920,
             "orders": 0,
             "source_order": null
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "L",
+            "qty": -1,
+            "gross": 0,
+            "payment": -87200,
+            "orders": 0,
+            "source_order": "20261209-0000054"
+          },
+          {
+            "name": "반품 환불 주문 쿠폰 환원 (상품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 0,
+            "payment": 5000,
+            "orders": 0,
+            "source_order": "20261209-0000054"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "2XL",
+            "qty": -1,
+            "gross": 0,
+            "payment": -87200,
+            "orders": 0,
+            "source_order": "20261210-0000062"
+          },
+          {
+            "name": "반품 환불 주문 쿠폰 환원 (상품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 0,
+            "payment": 5000,
+            "orders": 0,
+            "source_order": "20261210-0000062"
           }
         ]
       },
@@ -42623,8 +42637,8 @@
       },
       {
         "retailer": "29cm",
-        "payment": 242008,
-        "qty": 4,
+        "payment": 167888,
+        "qty": 3,
         "gross": 282300,
         "orders": 4,
         "items_verified": true,
@@ -42633,7 +42647,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "주문/배송 > 전체 주문 조회 22일 4주문(실판매액).",
-        "refund_review_status": "주간 취합 대기(다음 주간 환불·취소 취합 2026-12-28). 완료 환불 미차감, 확인 후 완료일 기준 반영.",
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료 반품 ORD20261213-5704340 차감 완료.",
         "items": [
           {
             "name": "TECH SWEAT 피그먼트 후드집업 차콜",
@@ -42674,6 +42688,16 @@
             "payment": 74120,
             "orders": 1,
             "source_order": "ORD20261222-1745796"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "M",
+            "qty": -1,
+            "gross": 0,
+            "payment": -74120,
+            "orders": 0,
+            "source_order": "ORD20261213-5704340"
           }
         ]
       },
@@ -42759,7 +42783,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "영업관리 > 전체 주문 조회(전체·기본몰·런업 선택, 22일 3건: 기본몰 3, 런업 0) > 주문 상품 상세. 금액은 공급사 화면 비공개로 대표님 제공 판매가(Top 76,300 / Running Pants 55,300) 적용. 실결제액 검증은 아님.",
-        "refund_review_status": "주간 취합 대기(다음 주간 환불·취소 취합 2026-12-28). 완료 환불 미차감, 확인 후 완료일 기준 반영.",
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음.",
         "items": [
           {
             "name": "ESSENTIAL HEAT 올인원 러닝탑",
@@ -42805,15 +42829,15 @@
       "Codex 앱 대화 019e4330 재취합(2026-12-28), 팀장이 같은 대화 브라우저 조회 원문과 1원 단위 대조.",
       "검사: 팀장(Claude) 직접(2026-12-10 대표님 지시).",
       "자사몰은 주문 상세 기준 1,457,600(통계 결제합계 1,460,600과 배송비 3,000 차이).",
-      "자사몰 통계 환불 88,900은 원 주문 미확인으로 미차감.",
-      "자사몰·무신사 외 채널 환불·취소 완료건은 주간 취합 대기."
+      "자사몰·무신사 외 채널 환불·취소 완료건은 주간 취합 대기.",
+      "자사몰 통계 환불합계 88,900 = 20261211-0000093 세트 반품, 차감 완료(2026-12-31)."
     ],
     "not_completed_refunds_excluded": [],
     "retailers": [
       {
         "retailer": "자사몰",
-        "payment": 1457600,
-        "qty": 44,
+        "payment": 1368700,
+        "qty": 42,
         "gross": 3144000,
         "orders": 15,
         "items_verified": true,
@@ -42822,7 +42846,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "통계 > 매출분석 > 일별 매출(주문 15, 품목 38, 상품구매 3,144,000, 배송비 6,000, 할인 1,649,400, 쿠폰 40,000, 결제합계 1,460,600, 환불합계 88,900, 순매출 1,371,700) 및 결제일 전체 주문·주문 상세. 적립금·네이버포인트 결제분 포함. 주문 상세 배송비 합계 3,000이 통계 6,000과 달라 상세 기준.",
-        "refund_review_status": "통계 환불합계 88,900원은 원 주문 미확인으로 차감 안 함(추정 금지, 대표님께 보고). 완료 환불은 주간 취합 대기.",
+        "refund_review_status": "통계 환불합계 88,900 = 20261211-0000093 세트 반품, 차감 완료(2026-12-31).",
         "items": [
           {
             "name": "ESSENTIAL HEAT 올인원 러닝탑",
@@ -43303,6 +43327,56 @@
             "payment": -40000,
             "orders": 0,
             "source_order": null
+          },
+          {
+            "name": "[4차 리오더] [SET] ESSENTIAL HEAT 기모 러닝 후드+ 팬츠 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 0,
+            "payment": -99900,
+            "orders": 0,
+            "source_order": "20261211-0000093"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝 후드",
+            "color": "",
+            "size": "L",
+            "qty": -1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261211-0000093"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "L",
+            "qty": -1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261211-0000093"
+          },
+          {
+            "name": "반품 환불 주문 쿠폰 환원 (상품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 0,
+            "payment": 5000,
+            "orders": 0,
+            "source_order": "20261211-0000093"
+          },
+          {
+            "name": "반품 배송비 공제 (환불 차감액)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 0,
+            "payment": 6000,
+            "orders": 0,
+            "source_order": "20261211-0000093"
           }
         ]
       },
@@ -43415,7 +43489,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "주문/배송 > 전체 주문 조회(실판매액).",
-        "refund_review_status": "주간 취합 대기(2026-12-28 주간 환불·취소 취합은 브라우저 미연결로 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영.",
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음.",
         "items": [
           {
             "name": "[헤비쮸리] TECH SWEAT 세미오버핏 후드",
@@ -43521,8 +43595,8 @@
       },
       {
         "retailer": "글로리어스워커",
-        "payment": 387000,
-        "qty": 7,
+        "payment": 142600,
+        "qty": 3,
         "gross": 593000,
         "orders": 3,
         "items_verified": true,
@@ -43531,7 +43605,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "영업관리 > 전체 주문 조회(5일간 12건: 한국어 쇼핑몰 11, 런업 1) > 주문 상품 상세. 금액은 공급사 화면 비공개로 대표님 확정 판매가 적용. 실결제액 검증은 아님.",
-        "refund_review_status": "주간 취합 대기(2026-12-28 주간 환불·취소 취합은 브라우저 미연결로 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영.",
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료 반품 20261213-0000202, 20261213-0000287 차감 완료.",
         "items": [
           {
             "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
@@ -43632,6 +43706,66 @@
             "payment": 39900,
             "orders": 0,
             "source_order": "20261223-0000156"
+          },
+          {
+            "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 0,
+            "payment": -122200,
+            "orders": 0,
+            "source_order": "20261213-0000202"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "S",
+            "qty": -1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261213-0000202"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "M",
+            "qty": -1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261213-0000202"
+          },
+          {
+            "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
+            "color": "",
+            "size": "",
+            "qty": 0,
+            "gross": 0,
+            "payment": -122200,
+            "orders": 0,
+            "source_order": "20261213-0000287"
+          },
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "XL",
+            "qty": -1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261213-0000287"
+          },
+          {
+            "name": "ESSENTIAL HEAT 기모 러닝팬츠",
+            "color": "",
+            "size": "XL",
+            "qty": -1,
+            "gross": 0,
+            "payment": 0,
+            "orders": 0,
+            "source_order": "20261213-0000287"
           }
         ]
       }
@@ -44017,7 +44151,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "주문/배송 > 전체 주문 조회(실판매액).",
-        "refund_review_status": "주간 취합 대기(2026-12-28 주간 환불·취소 취합은 브라우저 미연결로 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음."
       },
       {
         "retailer": "4XR",
@@ -44101,7 +44235,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "영업관리 > 전체 주문 조회(5일간 12건: 한국어 쇼핑몰 11, 런업 1) > 주문 상품 상세. 금액은 공급사 화면 비공개로 대표님 확정 판매가 적용. 실결제액 검증은 아님.",
-        "refund_review_status": "주간 취합 대기(2026-12-28 주간 환불·취소 취합은 브라우저 미연결로 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영.",
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음.",
         "items": [
           {
             "name": "ESSENTIAL HEAT 올인원 러닝탑",
@@ -44525,7 +44659,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "주문/배송 > 전체 주문 조회(실판매액).",
-        "refund_review_status": "주간 취합 대기(2026-12-28 주간 환불·취소 취합은 브라우저 미연결로 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영.",
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음.",
         "items": [
           {
             "name": "퀵드라이 5MILE 티셔츠 블랙",
@@ -44621,7 +44755,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "영업관리 > 전체 주문 조회(5일간 12건: 한국어 쇼핑몰 11, 런업 1) > 주문 상품 상세. 금액은 공급사 화면 비공개로 대표님 확정 판매가 적용. 실결제액 검증은 아님.",
-        "refund_review_status": "주간 취합 대기(2026-12-28 주간 환불·취소 취합은 브라우저 미연결로 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영.",
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음.",
         "items": [
           {
             "name": "ESSENTIAL HEAT 올인원 러닝탑",
@@ -44946,7 +45080,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "주문/배송 > 전체 주문 조회(실판매액).",
-        "refund_review_status": "주간 취합 대기(2026-12-28 주간 환불·취소 취합은 브라우저 미연결로 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음."
       },
       {
         "retailer": "4XR",
@@ -45030,7 +45164,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "영업관리 > 전체 주문 조회(5일간 12건: 한국어 쇼핑몰 11, 런업 1) > 주문 상품 상세. 금액은 공급사 화면 비공개로 대표님 확정 판매가 적용. 실결제액 검증은 아님.",
-        "refund_review_status": "주간 취합 대기(2026-12-28 주간 환불·취소 취합은 브라우저 미연결로 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영.",
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음.",
         "items": [
           {
             "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
@@ -45355,7 +45489,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "주문/배송 > 전체 주문 조회(실판매액).",
-        "refund_review_status": "주간 취합 대기(2026-12-28 주간 환불·취소 취합은 브라우저 미연결로 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영.",
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음.",
         "items": [
           {
             "name": "퀵드라이 세미 오버핏 티셔츠",
@@ -45471,7 +45605,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "영업관리 > 전체 주문 조회(5일간 12건: 한국어 쇼핑몰 11, 런업 1) > 주문 상품 상세. 금액은 공급사 화면 비공개로 대표님 확정 판매가 적용. 실결제액 검증은 아님.",
-        "refund_review_status": "주간 취합 대기(2026-12-28 주간 환불·취소 취합은 브라우저 미연결로 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영.",
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음.",
         "items": [
           {
             "name": "Essential Heat All-in-one Running Top SET_Black 세트 결제액 (구성품 배분 제외)",
@@ -45534,7 +45668,7 @@
     "pending_details": [
       {
         "retailer": "자사몰",
-        "reason": "통계 환불합계 204,900의 원 주문·구성 미확인, 미차감"
+        "reason": "통계 환불 204,900 중 49,900의 원 주문 미확인, 미차감"
       }
     ],
     "refund_review_status": "weekly_refund_pending",
@@ -45542,7 +45676,7 @@
       "Codex 앱 대화 019e4330 2026-12-29 09:17 KST 취합, 팀장 원문 대조.",
       "검사: 팀장(Claude) 직접(2026-12-10 대표님 지시).",
       "자사몰은 주문 상세 기준 152,600(통계 결제합계 158,600, 배송비 6,000 차이).",
-      "자사몰 통계 환불 204,900은 원 주문·구성 미확인으로 미차감. 20261226-0000028(155,000)은 재차감 금지."
+      "자사몰 통계 환불합계 204,900 = 20261226-0000028 155,000(12/26에서 이미 제외, 재차감 금지) + 원 주문 미확인 49,900(미차감, 카페24 환불 목록에 없음)."
     ],
     "not_completed_refunds_excluded": [],
     "retailers": [
@@ -45558,7 +45692,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "통계 > 매출분석 > 일별 매출(주문 1, 품목 2, 상품구매 218,000, 배송비 6,000, 할인 65,400, 쿠폰 0, 결제합계 158,600, 환불합계 204,900, 순매출 -46,300) 및 주문 상세. 주문 상세 결제합계 152,600(배송비 0) 기준 반영.",
-        "refund_review_status": "통계 환불합계 204,900: 원 주문·구성 미확인이라 미차감(보고). 20261226-0000028(155,000)은 12/26 매출에서 이미 제외돼 재차감 금지.",
+        "refund_review_status": "통계 환불합계 204,900 = 20261226-0000028 155,000(12/26에서 이미 제외, 재차감 금지) + 원 주문 미확인 49,900(미차감, 카페24 환불 목록에 없음).",
         "items": [
           {
             "name": "ESSENTIAL HEAT 올인원 러닝탑 X 명코치",
@@ -45661,8 +45795,8 @@
       },
       {
         "retailer": "29cm",
-        "payment": 0,
-        "qty": 0,
+        "payment": -53820,
+        "qty": -2,
         "gross": 0,
         "orders": 0,
         "items_verified": true,
@@ -45671,7 +45805,29 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "12/28 주문 조회 0건",
-        "refund_review_status": "주간 취합 대기(2026-12-28 주간 환불·취소 취합은 브라우저 미연결로 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료 반품 ORD20261212-5534067 차감 완료.",
+        "items": [
+          {
+            "name": "TECH SWEAT 릴렉스드 반바지",
+            "color": "블랙",
+            "size": "M",
+            "qty": -1,
+            "gross": 0,
+            "payment": -26910,
+            "orders": 0,
+            "source_order": "ORD20261212-5534067"
+          },
+          {
+            "name": "TECH SWEAT 릴렉스드 반바지",
+            "color": "블랙",
+            "size": "L",
+            "qty": -1,
+            "gross": 0,
+            "payment": -26910,
+            "orders": 0,
+            "source_order": "ORD20261212-5534067"
+          }
+        ]
       },
       {
         "retailer": "4XR",
@@ -45755,7 +45911,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "12/28 주문 조회 0건 (전체·한국어 쇼핑몰·런업 선택)",
-        "refund_review_status": "주간 취합 대기(2026-12-28 주간 환불·취소 취합은 브라우저 미연결로 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음."
       }
     ]
   },
@@ -46283,7 +46439,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "12/29 주문 조회 0건",
-        "refund_review_status": "주간 취합 대기(2026-12-30 대표님 지시로 환불·취소 조회 제외). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음."
       },
       {
         "retailer": "4XR",
@@ -46367,7 +46523,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "영업관리 > 전체 주문 조회(전체·한국어 쇼핑몰·런업 선택: 한국어 1, 런업 0) > 주문 상품 상세. 금액은 공급사 화면 비공개로 대표님 확정 판매가 적용. 실결제액 검증은 아님.",
-        "refund_review_status": "주간 취합 대기(2026-12-30 대표님 지시로 환불·취소 조회 제외). 완료 환불 미차감, 확인 후 완료일 기준 반영.",
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음.",
         "items": [
           {
             "name": "ESSENTIAL HEAT 올인원 러닝탑",
@@ -46469,7 +46625,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "주문/배송 > 전체 주문 조회(실판매액).",
-        "refund_review_status": "주간 취합 대기(대표님 2026-12-30 지시로 환불·취소 조회 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영.",
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음.",
         "items": [
           {
             "name": "ESSENTIAL HEAT 올인원 러닝탑",
@@ -46585,7 +46741,7 @@
         "qty_verified": true,
         "item_payments_verified": true,
         "source": "12/30 주문 조회 0건 (전체·한국어 쇼핑몰·런업 선택)",
-        "refund_review_status": "주간 취합 대기(대표님 2026-12-30 지시로 환불·취소 조회 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+        "refund_review_status": "2026-12-31 조회: 완료일 12/01~30 전체 확인. 이 날짜 완료일 반품 없음."
       }
     ]
   }
