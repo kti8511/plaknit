@@ -46382,5 +46382,211 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "status": "sales_updated",
+    "excluded_retailers": [],
+    "pending_details": [],
+    "refund_review_status": "weekly_refund_pending",
+    "notes": [
+      "Codex 앱 대화 019e4330 2026-12-31 09:21 KST 취합, 팀장 원문 대조.",
+      "검사: 팀장(Claude) 직접(2026-12-10 대표님 지시).",
+      "자사몰·무신사 외 채널 환불·취소 완료건은 주간 취합 대기."
+    ],
+    "not_completed_refunds_excluded": [],
+    "retailers": [
+      {
+        "retailer": "자사몰",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "결제일 12/30·전체 결제업체 주문 조회 0건. 일별 매출 통계(적립금·예치금·네이버포인트 포함) 검색 결과 없음.",
+        "refund_review_status": "통계 환불 금액 행 없음. 완료 환불은 주간 취합 대기."
+      },
+      {
+        "retailer": "무신사",
+        "payment": 94170,
+        "qty": 3,
+        "gross": 0,
+        "orders": 3,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "상품별 매출통계 과세 열(합계 94,170, 결제금액 열 91,630) 및 같은 세션 주문내역 3건.",
+        "refund_review_status": "통계 음수 행 없음. 통계가 이미 뺀 환불은 재차감 금지.",
+        "gross_verified": false,
+        "items": [
+          {
+            "name": "ICE LITE 세미오버핏 맨투맨",
+            "color": "블랙",
+            "size": "M",
+            "qty": 1,
+            "gross": 0,
+            "payment": 27890,
+            "orders": 1,
+            "source_order": "202612302213110002"
+          },
+          {
+            "name": "[헤비쮸리] TECH SWEAT 피그먼트 빈티지 조거팬츠 (베이직)",
+            "color": "빈티지차콜",
+            "size": "L",
+            "qty": 1,
+            "gross": 0,
+            "payment": 36380,
+            "orders": 1,
+            "source_order": "202612302111280003"
+          },
+          {
+            "name": "퀵드라이 9 탱크",
+            "color": "레드",
+            "size": "L",
+            "qty": 1,
+            "gross": 0,
+            "payment": 29900,
+            "orders": 1,
+            "source_order": "202612301920330001"
+          }
+        ]
+      },
+      {
+        "retailer": "29cm",
+        "payment": 121230,
+        "qty": 3,
+        "gross": 142620,
+        "orders": 2,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "주문/배송 > 전체 주문 조회(실판매액).",
+        "refund_review_status": "주간 취합 대기(대표님 2026-12-30 지시로 환불·취소 조회 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영.",
+        "items": [
+          {
+            "name": "ESSENTIAL HEAT 올인원 러닝탑",
+            "color": "",
+            "size": "L",
+            "qty": 1,
+            "gross": 87200,
+            "payment": 74120,
+            "orders": 1,
+            "source_order": "ORD20261230-6612333"
+          },
+          {
+            "name": "퀵드라이 세미 오버핏 티셔츠",
+            "color": "블랙",
+            "size": "XXL",
+            "qty": 1,
+            "gross": 25520,
+            "payment": 21693,
+            "orders": 1,
+            "source_order": "ORD20261230-6481450"
+          },
+          {
+            "name": "퀵드라이 마운틴 세미오버핏 반팔티",
+            "color": "라이트블루",
+            "size": "2XL",
+            "qty": 1,
+            "gross": 29900,
+            "payment": 25417,
+            "orders": 0,
+            "source_order": null
+          }
+        ]
+      },
+      {
+        "retailer": "4XR",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "12/30 주문 조회 0건",
+        "refund_review_status": "주간 취합 대기(대표님 2026-12-30 지시로 환불·취소 조회 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "애슬러",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "12/30 주문 조회 0건",
+        "refund_review_status": "주간 취합 대기(대표님 2026-12-30 지시로 환불·취소 조회 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "ABC마트",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "12/30 주문 조회 0건",
+        "refund_review_status": "주간 취합 대기(대표님 2026-12-30 지시로 환불·취소 조회 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "롯데온",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "12/30 주문 조회 0건",
+        "refund_review_status": "주간 취합 대기(대표님 2026-12-30 지시로 환불·취소 조회 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "러너블",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "12/30 주문 조회 0건",
+        "refund_review_status": "주간 취합 대기(대표님 2026-12-30 지시로 환불·취소 조회 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      },
+      {
+        "retailer": "글로리어스워커",
+        "payment": 0,
+        "qty": 0,
+        "gross": 0,
+        "orders": 0,
+        "items_verified": true,
+        "paid_qty_verified": true,
+        "options_verified": true,
+        "qty_verified": true,
+        "item_payments_verified": true,
+        "source": "12/30 주문 조회 0건 (전체·한국어 쇼핑몰·런업 선택)",
+        "refund_review_status": "주간 취합 대기(대표님 2026-12-30 지시로 환불·취소 조회 보류). 완료 환불 미차감, 확인 후 완료일 기준 반영."
+      }
+    ]
   }
 ]
